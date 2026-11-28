@@ -40,8 +40,14 @@ Esempio completo già fatto: corso `cg` («Controllo di gestione delle imprese d
    0,9 / 2,2 / 2,7 s: sono già nel codice per ogni corso con sigla (`CHIARO` in `video/lezione.py`).
    L'utente vuole una voce «meno robotica, più reale»: se nel log compaiono Piper o Kokoro (voce di riserva),
    quella lezione va rigenerata.
-4. **Appunti diversi dalla lezione.** Sono un riassunto che «rende l'idea»: definizioni, formule, schemi con frecce,
-   tabelle di confronto, 2-3 pagine per capitolo. Mai frasi copiate dal parlato.
+4. **Appunti legati alla lezione, ma diversi e più riassunti, per scriverci sopra.** Parole dell'utente: «documenti riferiti
+   alle video lezioni che prendono dagli appunti, ma non devono essere le stesse cose dette nella lezione: diverse,
+   un pochino più riassunte, così da prenderci appunti sopra». Quindi:
+   - stessi argomenti e stesso ordine della lezione (titoli h2 numerati come le slide), così si seguono mentre si guarda il video;
+   - contenuto preso dal PDF dell'utente (regola A), ma scritto in forma diversa dal parlato: definizioni brevi, formule,
+     schemi con frecce, tabelle di confronto, punti da esame; mai frasi copiate dalla lezione;
+   - più corti della lezione: 2-3 pagine per capitolo, lasciano la spiegazione al video;
+   - margine destro largo e vuoto (55 mm, `MARGINE_NOTE` in `studio/cartelle.py`) per le note a mano: non riempirlo.
 5. **Stile classico.** Fondo bianco, carattere da libro, linee nere sottili, niente colori o grafica moderna
    («troppo moderno»: l'utente ha rifiutato la prima versione per questo). Lo stile è già in `studio/cartelle.py`.
 6. **Niente nel repository di quello che è dell'utente o pesante:** il PDF degli appunti, il testo estratto, i video,

@@ -213,7 +213,7 @@ def breve(c):
 def html_appunti(c):
     """Appunti riassunti: l'idea del capitolo, le formule, e per ogni argomento solo i punti (niente parlato della lezione)."""
     if c["n"] in APPUNTI:   # appunti scritti a mano: parole e struttura diverse dalla lezione
-        return f"""<!doctype html><html lang=it><meta charset=utf-8><style>{TESTO_CSS}{APPUNTI_CSS}
+        return f"""<!doctype html><html lang=it><meta charset=utf-8><style>{TESTO_CSS}{APPUNTI_CSS}@page{{margin:22mm {MARGINE_NOTE} 20mm 18mm}}
 .blocchi td{{width:50%}} .d{{font-size:9pt;color:#333}} .calc{{font-family:'Liberation Mono',monospace;font-size:9.6pt}}</style><body>
 <div class="sopra">{CORSO} · Capitolo {c['n']} · appunti</div><h1>{md(c['titolo'])}</h1><hr class="linea">
 {breve(c)}{APPUNTI[c['n']]}</body></html>"""
@@ -232,7 +232,7 @@ def html_appunti(c):
             L = "ol" if s["tipo"] == "flusso" else "ul"
             corpo.append(f'{h}<{L} class="n">{"".join(f"<li>{nota(v[0])}</li>" for v in s["voci"])}</{L}>')
     f = "".join(f'<div class="f">{esc(x)}</div>' for x in FORMULE.get(c["n"], []))
-    return f"""<!doctype html><html lang=it><meta charset=utf-8><style>{TESTO_CSS}{APPUNTI_CSS}</style><body>
+    return f"""<!doctype html><html lang=it><meta charset=utf-8><style>{TESTO_CSS}{APPUNTI_CSS}@page{{margin:22mm {MARGINE_NOTE} 20mm 18mm}}</style><body>
 <div class="sopra">{CORSO} · Capitolo {c['n']} · appunti</div><h1>{md(c['titolo'])}</h1><hr class="linea">
 {breve(c)}
 <div class="formule"><div class="tit">Formule e regole da sapere</div>{f}</div>{''.join(corpo)}</body></html>"""
@@ -253,6 +253,9 @@ def html_domande(c):
 <h2>Domande aperte</h2>{d}<h2>Esercizi</h2>{e}</body></html>"""
 
 
+MARGINE_NOTE = "55mm"   # spazio libero a destra negli appunti, per le note a mano
+
+
 def nome_cartella(c):
     t = re.sub(r"[:/\\?*\"<>|]", "", c["titolo"]).strip()
     return f"Capitolo {c['n']:02d} - {t}"
@@ -263,6 +266,9 @@ def main():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
     piede = '<div style="width:100%;font-size:8pt;font-family:serif;text-align:center;color:#000"><span class="pageNumber"></span></div>'
+    # appunti: margine destro largo e vuoto per scriverci sopra a mano (richiesta dell'utente: «così da prenderci appunti sopra»)
+    piede_note = ('<div style="width:100%;font-size:8pt;font-family:serif;color:#000;position:relative;height:20mm">'
+                  '<span style="position:absolute;left:18mm;right:' + MARGINE_NOTE + ';text-align:center;top:6mm"><span class="pageNumber"></span></span></div>')
     with sync_playwright() as pw:
         b = pw.chromium.launch(executable_path="/opt/pw-browsers/chromium")
         pg = b.new_page()
@@ -275,11 +281,12 @@ def main():
             pg.set_content(html_mappa(c))
             pg.wait_for_function("document.body.dataset.pronto==='1'")
             pg.pdf(path=str(d / "2 - Mappa concettuale.pdf"), width="297mm", height="210mm", print_background=True)
-            for nome, fn in (("3 - Appunti.pdf", html_appunti), ("4 - Domande ed esercizi.pdf", html_domande)):
+            for nome, fn, destro in (("3 - Appunti.pdf", html_appunti, MARGINE_NOTE), ("4 - Domande ed esercizi.pdf", html_domande, "22mm")):
                 pg.set_content(fn(c))
                 pg.evaluate("document.fonts.ready")
                 pg.pdf(path=str(d / nome), format="A4", print_background=True, display_header_footer=True,
-                       header_template="<div></div>", footer_template=piede, margin={"top": "22mm", "bottom": "20mm", "left": "22mm", "right": "22mm"})
+                       header_template="<div></div>", footer_template=piede if fn is html_domande else piede_note,
+                       margin={"top": "22mm", "bottom": "20mm", "left": "18mm" if fn is html_appunti else "22mm", "right": destro})
             print(d.name)
         b.close()
     if ARGS.zip:

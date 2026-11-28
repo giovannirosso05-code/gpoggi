@@ -15,11 +15,13 @@ NS.RALLENTA = 1.0            # il -3% vale per i video del canale, non per le le
 NS.VOCE = os.environ.get("VOCE_TTS") or "it-IT-IsabellaNeural"   # voce piu' chiara per spiegare (solo lezioni); VOCE_TTS per provarne altre
 VELOCITA = "+14%"
 AUDIO_KBPS = "80k"
-CORSO = os.environ.get("LEZIONE_CORSO", "")   # "cg" = Controllo di gestione e bilancio nelle imprese di trasporto (testi in lezione_testi_cg/)
-PKG = "lezione_testi_cg" if CORSO == "cg" else "lezione_testi"
-ETICHETTA = "Capitolo" if CORSO == "cg" else "Argomento"
-NOME_CORSO = "Controllo di gestione" if CORSO == "cg" else "Diritto dei trasporti"
-SOTTO_TR = "Univ. Genova" if CORSO == "cg" else "slide 2026-27"
+CORSO = os.environ.get("LEZIONE_CORSO", "")   # sigla del corso: testi in lezione_testi_<sigla>/ (es. "cg" = Controllo di gestione); vuoto = Diritto dei trasporti (lezione_testi/)
+CHIARO = bool(CORSO)   # tutti i corsi con sigla: slide chiare, ritmo da lezione, sigle del corso (vedi .claude/skills/lezioni-universitarie)
+PKG = f"lezione_testi_{CORSO}" if CORSO else "lezione_testi"
+_INFO = importlib.import_module(PKG) if CORSO else None   # __init__.py del corso: NOME_CORSO, SOTTO, ETICHETTA
+ETICHETTA = getattr(_INFO, "ETICHETTA", "Capitolo") if CHIARO else "Argomento"
+NOME_CORSO = getattr(_INFO, "NOME_CORSO", CORSO) if CHIARO else "Diritto dei trasporti"
+SOTTO_TR = getattr(_INFO, "SOTTO", "") if CHIARO else "slide 2026-27"
 AULA = bool(os.environ.get("LEZIONE_AULA"))   # --aula: professore al leggio e slide sullo schermo di un'aula
 FPS = 6
 RIASSUNTO = bool(os.environ.get("LEZIONE_RIASSUNTO"))   # --riassunto: versione breve di tutti gli argomenti           # prima 28k: audio impastato
@@ -27,7 +29,7 @@ W, H = 1920, 1080
 SPAZIO = 0.35        # pausa tra le battute (s)
 SPAZIO_SLIDE = 0.9   # pausa a fine schermata
 SPAZIO_ARG = 1.4     # pausa dopo la chiusura di un argomento
-if CORSO == "cg":   # ritmo da professore: chi ascolta prende appunti (voce un po' più lenta, pause lunghe tra i punti e tra le slide)
+if CHIARO:   # ritmo da professore: chi ascolta prende appunti (voce un po' più lenta, pause lunghe tra i punti e tra le slide)
     VELOCITA = "+16%"   # 20% più veloce di prima (era -3%), richiesta del 27 novembre 2026
     SPAZIO, SPAZIO_SLIDE, SPAZIO_ARG = 0.9, 2.2, 2.7   # pause ridotte nella stessa misura
 
@@ -61,8 +63,11 @@ SIGLE = {
     # restano lette lettera per lettera (non hanno un nome esteso nel documento)
     "COA": "ci o a", "CIV": "ci i vu", "CIM": "ci i emme", "SGHA": "esse gi acca a", "COM": "ci o emme", "AI": "ei ai", "TEN-T": "ten ti",
 }
-if CORSO == "cg":   # per questo corso le sigle sono quelle del controllo di gestione (CE = conto economico, non Comunità europea)
-    from lezione_testi_cg.sigle import SIGLE_CG as SIGLE
+if CHIARO:   # ogni corso ha le sue sigle (in controllo di gestione CE = conto economico, non Comunità europea): lezione_testi_<sigla>/sigle.py, SIGLE
+    try:
+        SIGLE = importlib.import_module(PKG + ".sigle").SIGLE
+    except ModuleNotFoundError:
+        pass
 _RE_SIGLE = re.compile(r"(?<![\w-])(" + "|".join(re.escape(k) for k in sorted(SIGLE, key=len, reverse=True)) + r")(?![\w-])")
 
 
@@ -84,7 +89,7 @@ def pagine(sl, per_pagina=None):
     """Spezza una schermata con troppe voci (o troppo testo) in più schermate dello stesso titolo, così nulla esce dallo schermo."""
     per = per_pagina or {"lista": 5, "flusso": 5, "mappa": 7, "tabella": 4, "ricorda": 6}[sl["tipo"]]
     budget = {"lista": 620, "flusso": 620, "mappa": 560, "tabella": 900, "ricorda": 620}[sl["tipo"]]
-    if CORSO == "cg":   # slide chiare con riquadri a tutta larghezza: più testo per schermata, meno schermate con una sola riga
+    if CHIARO:   # slide chiare con riquadri a tutta larghezza: più testo per schermata, meno schermate con una sola riga
         per = per_pagina or {"lista": 4, "flusso": 4, "mappa": 6, "tabella": 6, "ricorda": 5}[sl["tipo"]]
         budget = {"lista": 800, "flusso": 700, "mappa": 640, "tabella": 1500, "ricorda": 800}[sl["tipo"]]
     def spezza(per):
@@ -99,7 +104,7 @@ def pagine(sl, per_pagina=None):
         out.append(cur)
         return out
     out = spezza(per)
-    if CORSO == "cg" and len(out) > 1:   # pagine bilanciate (5 voci = 3 + 2, non 4 + 1)
+    if CHIARO and len(out) > 1:   # pagine bilanciate (5 voci = 3 + 2, non 4 + 1)
         voci = sum(1 for v, _ in sl["beats"] if v is not None)
         eq = spezza(-(-voci // len(out)))
         if len(eq) <= len(out):
@@ -172,7 +177,7 @@ tr.on td{{background:{GIALLO};border-color:{GIALLO}}}
 .mr .c{{position:relative;margin-left:0}}
 .vt{{position:absolute;left:70px;right:70px;top:210px;font:500 38px/1.3 Inter;color:#3a3a52}}
 """
-if CORSO == "cg":
+if CHIARO:
     CSS = CSS_CHIARO
 
 
@@ -200,7 +205,7 @@ def pagina(arg, sl, k, progresso):
         centro = vis[0] if vis else ""
         ram = "".join(f"<div class='c{' on' if i == len(vis) - 2 else ''}'>{card(v)}</div>" for i, v in enumerate(vis[1:]))
         cA, _, cB = centro.partition("|")
-        corpo = f"<div class=mp><div class=mc>{evid(cA)}" + (f"<div style='font:500 30px/1.3 Inter;margin-top:16px;color:{"#e9e2ff" if CORSO == "cg" else "#2a3a5a"}'>{evid(cB)}</div>" if cB else "") + f"</div><div class=mr>{ram}</div></div>"
+        corpo = f"<div class=mp><div class=mc>{evid(cA)}" + (f"<div style='font:500 30px/1.3 Inter;margin-top:16px;color:{"#e9e2ff" if CHIARO else "#2a3a5a"}'>{evid(cB)}</div>" if cB else "") + f"</div><div class=mr>{ram}</div></div>"
     elif tipo == "tabella":
         cols = sl["colonne"]
         corpo = "<table><tr>" + "".join(f"<th>{html.escape(c)}</th>" for c in cols) + "</tr>"
@@ -208,8 +213,8 @@ def pagina(arg, sl, k, progresso):
             celle = v.split("|")
             corpo += f"<tr class='{'on' if i == len(vis) - 1 else ''}'>" + "".join(f"<td>{evid(c)}</td>" for c in celle) + "</tr>"
         corpo += "</table>"
-    num = f"<div class=num>{arg['n']}</div>" if CORSO == "cg" else ""   # numero grande, solo contorno (tema chiaro)
-    acc = VIOLA if CORSO == "cg" else "#f5b301"
+    num = f"<div class=num>{arg['n']}</div>" if CHIARO else ""   # numero grande, solo contorno (tema chiaro)
+    acc = VIOLA if CHIARO else "#f5b301"
     if sl.get("vt"):   # schermata di transizione: titolo grande
         return (f"<!doctype html><meta charset=utf-8><style>{CSS.replace('{TOP}', '0')}</style><div class=top><span class=arg>{NOME_CORSO}</span><span>{SOTTO_TR}</span></div>"
                 f"<div style='position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 160px'>"
@@ -371,9 +376,10 @@ def main():
     solo = {int(x) for x in a.solo.split(",")} if a.solo else None
     cap = asyncio.run(genera(carica(solo), a.uscita, a.prova))
     if a.invia and not a.prova:   # le prove non vanno mai sul Telegram
-        if CORSO == "cg":
-            titolo = "video lezione, capitolo " + a.solo if a.solo and "," not in a.solo else f"video lezione (capitoli 1-{len(list(QUI.glob(PKG + '/arg[0-9]*.py')))})"
-            invia_telegram(a.uscita, cap, titolo, "🎓 Controllo di gestione, "); return
+        if CHIARO:
+            et = ETICHETTA.lower()
+            titolo = f"video lezione, {et} " + a.solo if a.solo and "," not in a.solo else f"video lezione ({et} 1-{len(list(QUI.glob(PKG + '/arg[0-9]*.py')))})"
+            invia_telegram(a.uscita, cap, titolo, f"🎓 {NOME_CORSO}, "); return
         titolo = ("riassunto lampo (argomenti 1-8)" if RIASSUNTO else ("video lezione, argomento " + a.solo if a.solo and "," not in a.solo else "video lezione (argomenti 1-8)"))
         invia_telegram(a.uscita, cap, titolo + (" · aula" if AULA else ""))
 

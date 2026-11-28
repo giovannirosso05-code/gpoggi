@@ -16,3 +16,5 @@ SIGLE_CG = {
     "Rn": "erre enne", "Ro": "erre o", "Ko": "cappa o", "Of": "o effe", "Ld": "elle di", "K": "cappa", "N": "enne", "F": "effe", "C": "ci", "V": "vu",
     "TCE": "ti ci i", "AIDA": "Aida",
 }
+
+SIGLE = SIGLE_CG   # nome comune a tutti i corsi (lezione.py legge SIGLE)

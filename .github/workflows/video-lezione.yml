@@ -14,7 +14,7 @@ on:
         description: 'si = riassunto lampo di 10 minuti di tutti gli argomenti'
         default: ''
       corso:
-        description: 'cg = Controllo di gestione e bilancio nelle imprese di trasporto (12 capitoli, slide chiare, ritmo da lezione); vuoto = Diritto dei trasporti'
+        description: 'sigla del corso (testi in video/lezione_testi_<sigla>/, es. cg = Controllo di gestione): slide chiare, ritmo da lezione; vuoto = Diritto dei trasporti'
         default: ''
       prova:
         description: 'solo le prime N battute (prova veloce; vuoto = tutto)'

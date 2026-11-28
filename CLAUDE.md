@@ -95,6 +95,8 @@ Decise con il proprietario del canale (TikTok @gp.oggi, sito gpoggi.it). Valgono
 - Nessuna foto ESPN che parli della notizia: si usa la foto dell'articolo stesso (og:image della pagina, credito alla testata) e, per le foto, solo gli articoli di altre testate che condividono almeno 3 parole del titolo; alternata al ritratto del pilota più nominato. Il foglio di controllo su Telegram dice sempre da dove viene ogni foto.
 
 ## Video lezioni universitarie (`video/lezione.py`, corso `cg`)
+- Procedura completa (appunti dell'utente → cartelle per capitolo con video lezione, mappa, appunti, domande ed esercizi): skill `.claude/skills/lezioni-universitarie/SKILL.md`. Strumenti in `studio/`, dati dei corsi in `studio/corsi/<sigla>/`, testi delle lezioni in `video/lezione_testi_<sigla>/`.
+- Solo contenuti degli appunti dell'utente (regola A): niente informazioni nuove, numeri inventati dichiarati, errori del PDF detti apertamente. Voce Giuseppe (`it-IT-GiuseppeMultilingualNeural`).
 - Un video per capitolo (workflow «Video lezione», input `corso` e `solo`), slide chiare (bianco, viola, giallo).
 - Lezioni articolate: oltre alla teoria, esempi svolti con i numeri, come si commenta il risultato all'esame, errori tipici (richiesta del 27 novembre 2026).
 - Velocità: voce `+16%` e pause ridotte (20% più veloci della prima versione).

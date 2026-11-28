@@ -1,7 +1,7 @@
 {
  "serie": "Formula 2",
  "anno": 2026,
- "aggiornato": "2026-11-28T14:56:26+00:00",
+ "aggiornato": "2026-11-28T23:20:14+00:00",
  "fonte": "https://en.wikipedia.org/wiki/2026_FIA_Formula_2_Championship",
  "licenza": "CC BY-SA 4.0",
  "piloti": [
@@ -15,43 +15,43 @@
    "pos": 2,
    "nome": "Nikola Tsolov",
    "team": "Campos Racing",
-   "punti": 200.0
+   "punti": 205.0
   },
   {
    "pos": 3,
    "nome": "Alex Dunne",
    "team": "Rodin Motorsport",
-   "punti": 189.0
+   "punti": 193.0
   },
   {
    "pos": 4,
    "nome": "Gabriele Minì",
    "team": "MP Motorsport",
-   "punti": 163.0
+   "punti": 165.0
   },
   {
    "pos": 5,
+   "nome": "Noel León",
+   "team": "Campos Racing",
+   "punti": 139.0
+  },
+  {
+   "pos": 6,
    "nome": "Dino Beganovic",
    "team": "DAMS Lucas Oil",
    "punti": 137.0
   },
   {
-   "pos": 6,
-   "nome": "Noel León",
-   "team": "Campos Racing",
-   "punti": 133.0
-  },
-  {
    "pos": 7,
    "nome": "Martinius Stenshorne",
    "team": "Rodin Motorsport",
-   "punti": 107.0
+   "punti": 118.0
   },
   {
    "pos": 8,
    "nome": "Joshua Dürksen",
    "team": "Invicta Racing",
-   "punti": 90.0
+   "punti": 98.0
   },
   {
    "pos": 9,
@@ -81,19 +81,19 @@
    "pos": 13,
    "nome": "Rafael Villagómez",
    "team": "Van Amersfoort Racing",
-   "punti": 42.0
+   "punti": 43.0
   },
   {
    "pos": 14,
-   "nome": "John Bennett",
-   "team": "Trident",
-   "punti": 38.0
+   "nome": "Oliver Goethe",
+   "team": "MP Motorsport",
+   "punti": 40.0
   },
   {
    "pos": 15,
-   "nome": "Oliver Goethe",
-   "team": "MP Motorsport",
-   "punti": 37.0
+   "nome": "John Bennett",
+   "team": "Trident",
+   "punti": 38.0
   },
   {
    "pos": 16,
@@ -148,28 +148,40 @@
    "nome": "Ugo Ugochukwu",
    "team": null,
    "punti": 2.0
+  },
+  {
+   "pos": 25,
+   "nome": "Nicola Lacorte",
+   "team": null,
+   "punti": 0.0
+  },
+  {
+   "pos": 26,
+   "nome": "Nico Pino",
+   "team": null,
+   "punti": 0.0
   }
  ],
  "team": [
   {
    "pos": 1,
    "team": "Campos Racing",
-   "punti": 333.0
+   "punti": 344.0
   },
   {
    "pos": 2,
-   "team": "Invicta Racing",
-   "punti": 297.0
+   "team": "Rodin Motorsport",
+   "punti": 311.0
   },
   {
    "pos": 3,
-   "team": "Rodin Motorsport",
-   "punti": 296.0
+   "team": "Invicta Racing",
+   "punti": 305.0
   },
   {
    "pos": 4,
    "team": "MP Motorsport",
-   "punti": 200.0
+   "punti": 205.0
   },
   {
    "pos": 5,
@@ -194,7 +206,7 @@
   {
    "pos": 9,
    "team": "Van Amersfoort Racing",
-   "punti": 61.0
+   "punti": 62.0
   },
   {
    "pos": 10,

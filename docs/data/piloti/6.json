@@ -281,6 +281,17 @@
     "pos": 15,
     "stato": null
    }
+  },
+  {
+   "id": 1301,
+   "nome": "Gran Premio del Qatar",
+   "inizio": "2026-11-27T13:30:00+00:00",
+   "qualifiche": {
+    "pos": 5,
+    "stato": null
+   },
+   "sprint": null,
+   "gara": null
   }
  ],
  "vittorie": 0,

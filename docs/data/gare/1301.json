@@ -515,7 +515,250 @@
    "tipo": "Practice 3",
    "inizio": "2026-11-28T14:30:00+00:00",
    "fine": "2026-11-28T15:30:00+00:00",
-   "risultati": null
+   "risultati": [
+    {
+     "pos": 1,
+     "numero": 12,
+     "acronimo": "ANT",
+     "nome": "Kimi Antonelli",
+     "team": "Mercedes",
+     "giri": 14,
+     "stato": null,
+     "tempo": "1:22.400",
+     "distacco": null
+    },
+    {
+     "pos": 2,
+     "numero": 63,
+     "acronimo": "RUS",
+     "nome": "George Russell",
+     "team": "Mercedes",
+     "giri": 16,
+     "stato": null,
+     "tempo": "1:22.649",
+     "distacco": "+0.249"
+    },
+    {
+     "pos": 3,
+     "numero": 3,
+     "acronimo": "VER",
+     "nome": "Max Verstappen",
+     "team": "Red Bull Racing",
+     "giri": 14,
+     "stato": null,
+     "tempo": "1:22.910",
+     "distacco": "+0.510"
+    },
+    {
+     "pos": 4,
+     "numero": 6,
+     "acronimo": "HAD",
+     "nome": "Isack Hadjar",
+     "team": "Red Bull Racing",
+     "giri": 15,
+     "stato": null,
+     "tempo": "1:23.087",
+     "distacco": "+0.687"
+    },
+    {
+     "pos": 5,
+     "numero": 16,
+     "acronimo": "LEC",
+     "nome": "Charles Leclerc",
+     "team": "Ferrari",
+     "giri": 22,
+     "stato": null,
+     "tempo": "1:23.208",
+     "distacco": "+0.808"
+    },
+    {
+     "pos": 6,
+     "numero": 1,
+     "acronimo": "NOR",
+     "nome": "Lando Norris",
+     "team": "McLaren",
+     "giri": 14,
+     "stato": null,
+     "tempo": "1:23.268",
+     "distacco": "+0.868"
+    },
+    {
+     "pos": 7,
+     "numero": 81,
+     "acronimo": "PIA",
+     "nome": "Oscar Piastri",
+     "team": "McLaren",
+     "giri": 16,
+     "stato": null,
+     "tempo": "1:23.289",
+     "distacco": "+0.889"
+    },
+    {
+     "pos": 8,
+     "numero": 41,
+     "acronimo": "LIN",
+     "nome": "Arvid Lindblad",
+     "team": "Racing Bulls",
+     "giri": 23,
+     "stato": null,
+     "tempo": "1:23.651",
+     "distacco": "+1.251"
+    },
+    {
+     "pos": 9,
+     "numero": 44,
+     "acronimo": "HAM",
+     "nome": "Lewis Hamilton",
+     "team": "Ferrari",
+     "giri": 20,
+     "stato": null,
+     "tempo": "1:23.776",
+     "distacco": "+1.376"
+    },
+    {
+     "pos": 10,
+     "numero": 30,
+     "acronimo": "LAW",
+     "nome": "Liam Lawson",
+     "team": "Racing Bulls",
+     "giri": 22,
+     "stato": null,
+     "tempo": "1:24.059",
+     "distacco": "+1.659"
+    },
+    {
+     "pos": 11,
+     "numero": 27,
+     "acronimo": "HUL",
+     "nome": "Nico Hulkenberg",
+     "team": "Audi",
+     "giri": 14,
+     "stato": null,
+     "tempo": "1:24.197",
+     "distacco": "+1.797"
+    },
+    {
+     "pos": 12,
+     "numero": 5,
+     "acronimo": "BOR",
+     "nome": "Gabriel Bortoleto",
+     "team": "Audi",
+     "giri": 14,
+     "stato": null,
+     "tempo": "1:24.231",
+     "distacco": "+1.831"
+    },
+    {
+     "pos": 13,
+     "numero": 87,
+     "acronimo": "BEA",
+     "nome": "Oliver Bearman",
+     "team": "Haas F1 Team",
+     "giri": 18,
+     "stato": null,
+     "tempo": "1:24.343",
+     "distacco": "+1.943"
+    },
+    {
+     "pos": 14,
+     "numero": 10,
+     "acronimo": "GAS",
+     "nome": "Pierre Gasly",
+     "team": "Alpine",
+     "giri": 26,
+     "stato": null,
+     "tempo": "1:24.381",
+     "distacco": "+1.981"
+    },
+    {
+     "pos": 15,
+     "numero": 51,
+     "acronimo": "CAM",
+     "nome": "Rafael Camara",
+     "team": "Haas F1 Team",
+     "giri": 17,
+     "stato": null,
+     "tempo": "1:24.630",
+     "distacco": "+2.230"
+    },
+    {
+     "pos": 16,
+     "numero": 43,
+     "acronimo": "COL",
+     "nome": "Franco Colapinto",
+     "team": "Alpine",
+     "giri": 22,
+     "stato": null,
+     "tempo": "1:24.638",
+     "distacco": "+2.238"
+    },
+    {
+     "pos": 17,
+     "numero": 14,
+     "acronimo": "ALO",
+     "nome": "Fernando Alonso",
+     "team": "Aston Martin",
+     "giri": 17,
+     "stato": null,
+     "tempo": "1:25.096",
+     "distacco": "+2.696"
+    },
+    {
+     "pos": 18,
+     "numero": 55,
+     "acronimo": "SAI",
+     "nome": "Carlos Sainz",
+     "team": "Williams",
+     "giri": 20,
+     "stato": null,
+     "tempo": "1:25.177",
+     "distacco": "+2.777"
+    },
+    {
+     "pos": 19,
+     "numero": 23,
+     "acronimo": "ALB",
+     "nome": "Alexander Albon",
+     "team": "Williams",
+     "giri": 15,
+     "stato": null,
+     "tempo": "1:25.321",
+     "distacco": "+2.921"
+    },
+    {
+     "pos": 20,
+     "numero": 18,
+     "acronimo": "STR",
+     "nome": "Lance Stroll",
+     "team": "Aston Martin",
+     "giri": 19,
+     "stato": null,
+     "tempo": "1:25.765",
+     "distacco": "+3.365"
+    },
+    {
+     "pos": 21,
+     "numero": 77,
+     "acronimo": "BOT",
+     "nome": "Valtteri Bottas",
+     "team": "Cadillac",
+     "giri": 20,
+     "stato": null,
+     "tempo": "1:26.257",
+     "distacco": "+3.857"
+    },
+    {
+     "pos": 22,
+     "numero": 11,
+     "acronimo": "PER",
+     "nome": "Sergio Perez",
+     "team": "Cadillac",
+     "giri": 17,
+     "stato": null,
+     "tempo": "1:26.906",
+     "distacco": "+4.506"
+    }
+   ]
   },
   {
    "key": 11424,
@@ -523,7 +766,250 @@
    "tipo": "Qualifying",
    "inizio": "2026-11-28T18:00:00+00:00",
    "fine": "2026-11-28T19:00:00+00:00",
-   "risultati": null
+   "risultati": [
+    {
+     "pos": 1,
+     "numero": 63,
+     "acronimo": "RUS",
+     "nome": "George Russell",
+     "team": "Mercedes",
+     "giri": 12,
+     "stato": null,
+     "tempo": "1:21.695",
+     "distacco": null
+    },
+    {
+     "pos": 2,
+     "numero": 12,
+     "acronimo": "ANT",
+     "nome": "Kimi Antonelli",
+     "team": "Mercedes",
+     "giri": 15,
+     "stato": null,
+     "tempo": "1:21.823",
+     "distacco": "+0.128"
+    },
+    {
+     "pos": 3,
+     "numero": 1,
+     "acronimo": "NOR",
+     "nome": "Lando Norris",
+     "team": "McLaren",
+     "giri": 15,
+     "stato": null,
+     "tempo": "1:22.175",
+     "distacco": "+0.480"
+    },
+    {
+     "pos": 4,
+     "numero": 81,
+     "acronimo": "PIA",
+     "nome": "Oscar Piastri",
+     "team": "McLaren",
+     "giri": 15,
+     "stato": null,
+     "tempo": "1:22.245",
+     "distacco": "+0.550"
+    },
+    {
+     "pos": 5,
+     "numero": 6,
+     "acronimo": "HAD",
+     "nome": "Isack Hadjar",
+     "team": "Red Bull Racing",
+     "giri": 12,
+     "stato": null,
+     "tempo": "1:22.291",
+     "distacco": "+0.596"
+    },
+    {
+     "pos": 6,
+     "numero": 3,
+     "acronimo": "VER",
+     "nome": "Max Verstappen",
+     "team": "Red Bull Racing",
+     "giri": 12,
+     "stato": null,
+     "tempo": "1:22.332",
+     "distacco": "+0.637"
+    },
+    {
+     "pos": 7,
+     "numero": 16,
+     "acronimo": "LEC",
+     "nome": "Charles Leclerc",
+     "team": "Ferrari",
+     "giri": 18,
+     "stato": null,
+     "tempo": "1:22.955",
+     "distacco": "+1.260"
+    },
+    {
+     "pos": 8,
+     "numero": 41,
+     "acronimo": "LIN",
+     "nome": "Arvid Lindblad",
+     "team": "Racing Bulls",
+     "giri": 15,
+     "stato": null,
+     "tempo": "1:23.032",
+     "distacco": "+1.337"
+    },
+    {
+     "pos": 9,
+     "numero": 44,
+     "acronimo": "HAM",
+     "nome": "Lewis Hamilton",
+     "team": "Ferrari",
+     "giri": 18,
+     "stato": null,
+     "tempo": "1:23.108",
+     "distacco": "+1.413"
+    },
+    {
+     "pos": 10,
+     "numero": 30,
+     "acronimo": "LAW",
+     "nome": "Liam Lawson",
+     "team": "Racing Bulls",
+     "giri": 15,
+     "stato": null,
+     "tempo": "1:23.134",
+     "distacco": "+1.439"
+    },
+    {
+     "pos": 11,
+     "numero": 87,
+     "acronimo": "BEA",
+     "nome": "Oliver Bearman",
+     "team": "Haas F1 Team",
+     "giri": 12,
+     "stato": null,
+     "tempo": "1:23.367",
+     "distacco": "+1.288"
+    },
+    {
+     "pos": 12,
+     "numero": 10,
+     "acronimo": "GAS",
+     "nome": "Pierre Gasly",
+     "team": "Alpine",
+     "giri": 12,
+     "stato": null,
+     "tempo": "1:23.568",
+     "distacco": "+1.489"
+    },
+    {
+     "pos": 13,
+     "numero": 5,
+     "acronimo": "BOR",
+     "nome": "Gabriel Bortoleto",
+     "team": "Audi",
+     "giri": 12,
+     "stato": null,
+     "tempo": "1:23.654",
+     "distacco": "+1.575"
+    },
+    {
+     "pos": 14,
+     "numero": 43,
+     "acronimo": "COL",
+     "nome": "Franco Colapinto",
+     "team": "Alpine",
+     "giri": 12,
+     "stato": null,
+     "tempo": "1:23.659",
+     "distacco": "+1.580"
+    },
+    {
+     "pos": 15,
+     "numero": 51,
+     "acronimo": "CAM",
+     "nome": "Rafael Camara",
+     "team": "Haas F1 Team",
+     "giri": 15,
+     "stato": null,
+     "tempo": "1:23.863",
+     "distacco": "+1.784"
+    },
+    {
+     "pos": 16,
+     "numero": 27,
+     "acronimo": "HUL",
+     "nome": "Nico Hulkenberg",
+     "team": "Audi",
+     "giri": 12,
+     "stato": null,
+     "tempo": "1:23.899",
+     "distacco": "+1.820"
+    },
+    {
+     "pos": 17,
+     "numero": 55,
+     "acronimo": "SAI",
+     "nome": "Carlos Sainz",
+     "team": "Williams",
+     "giri": 9,
+     "stato": null,
+     "tempo": "1:24.370",
+     "distacco": "+1.813"
+    },
+    {
+     "pos": 18,
+     "numero": 23,
+     "acronimo": "ALB",
+     "nome": "Alexander Albon",
+     "team": "Williams",
+     "giri": 9,
+     "stato": null,
+     "tempo": "1:24.552",
+     "distacco": "+1.995"
+    },
+    {
+     "pos": 19,
+     "numero": 14,
+     "acronimo": "ALO",
+     "nome": "Fernando Alonso",
+     "team": "Aston Martin",
+     "giri": 9,
+     "stato": null,
+     "tempo": "1:24.710",
+     "distacco": "+2.153"
+    },
+    {
+     "pos": 20,
+     "numero": 18,
+     "acronimo": "STR",
+     "nome": "Lance Stroll",
+     "team": "Aston Martin",
+     "giri": 9,
+     "stato": null,
+     "tempo": "1:25.250",
+     "distacco": "+2.693"
+    },
+    {
+     "pos": 21,
+     "numero": 77,
+     "acronimo": "BOT",
+     "nome": "Valtteri Bottas",
+     "team": "Cadillac",
+     "giri": 9,
+     "stato": null,
+     "tempo": "1:25.363",
+     "distacco": "+2.806"
+    },
+    {
+     "pos": 22,
+     "numero": 11,
+     "acronimo": "PER",
+     "nome": "Sergio Perez",
+     "team": "Cadillac",
+     "giri": 9,
+     "stato": null,
+     "tempo": "1:25.799",
+     "distacco": "+3.242"
+    }
+   ]
   },
   {
    "key": 11428,

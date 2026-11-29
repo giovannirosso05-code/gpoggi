@@ -1,0 +1,145 @@
+{
+ "giri": 57,
+ "griglia": {
+  "63": 1,
+  "12": 2,
+  "1": 3,
+  "81": 4,
+  "6": 5,
+  "3": 6,
+  "16": 7,
+  "41": 8,
+  "44": 9,
+  "30": 10,
+  "87": 11,
+  "10": 12,
+  "5": 13,
+  "43": 14,
+  "27": 15,
+  "55": 16,
+  "23": 17,
+  "51": 18,
+  "14": 19,
+  "18": 20,
+  "77": 21,
+  "11": 22
+ },
+ "giro_veloce": 12,
+ "voci": [
+  {
+   "giro": 1,
+   "tipo": "via",
+   "testo": "Parte la gara alle 17:03 (ora italiana); rischio pioggia indicato al 0%."
+  },
+  {
+   "giro": 3,
+   "tipo": "incidente",
+   "testo": "**Incidente tra Lindblad e Lawson.**"
+  },
+  {
+   "giro": 11,
+   "tipo": "safety",
+   "testo": "**Virtual safety car.**"
+  },
+  {
+   "giro": 11,
+   "tipo": "pit",
+   "testo": "Ai box: Russell, Antonelli, Piastri, Verstappen, Norris."
+  },
+  {
+   "giro": 12,
+   "tipo": "safety",
+   "testo": "Termina la virtual safety car."
+  },
+  {
+   "giro": 12,
+   "tipo": "comando",
+   "testo": "**Leclerc passa al comando.**"
+  },
+  {
+   "giro": 13,
+   "tipo": "ritiro",
+   "testo": "**Arvid Lindblad si ritira** (12 giri completati su 57)."
+  },
+  {
+   "giro": 14,
+   "tipo": "comando",
+   "testo": "**Russell passa al comando.**"
+  },
+  {
+   "giro": 14,
+   "tipo": "sorpasso",
+   "testo": "**Antonelli supera Lawson** e sale al 4° posto."
+  },
+  {
+   "giro": 14,
+   "tipo": "sorpasso",
+   "testo": "**Piastri supera Lawson** e sale al 5° posto."
+  },
+  {
+   "giro": 16,
+   "tipo": "pit",
+   "testo": "Ai box: Hamilton."
+  },
+  {
+   "giro": 26,
+   "tipo": "ritiro",
+   "testo": "**Lance Stroll si ritira** (25 giri completati su 57)."
+  },
+  {
+   "giro": 31,
+   "tipo": "pit",
+   "testo": "Ai box: Verstappen."
+  },
+  {
+   "giro": 33,
+   "tipo": "pit",
+   "testo": "Ai box: Piastri."
+  },
+  {
+   "giro": 34,
+   "tipo": "comando",
+   "testo": "**Antonelli passa al comando.**"
+  },
+  {
+   "giro": 34,
+   "tipo": "pit",
+   "testo": "Ai box: Russell."
+  },
+  {
+   "giro": 35,
+   "tipo": "ritiro",
+   "testo": "**Fernando Alonso si ritira** (34 giri completati su 57)."
+  },
+  {
+   "giro": 35,
+   "tipo": "pit",
+   "testo": "Ai box: Antonelli."
+  },
+  {
+   "giro": 36,
+   "tipo": "comando",
+   "testo": "**Norris passa al comando.**"
+  },
+  {
+   "giro": 37,
+   "tipo": "pit",
+   "testo": "Ai box: Hamilton."
+  },
+  {
+   "giro": 38,
+   "tipo": "comando",
+   "testo": "**Antonelli passa al comando.**"
+  },
+  {
+   "giro": 38,
+   "tipo": "pit",
+   "testo": "Ai box: Norris."
+  },
+  {
+   "giro": 57,
+   "tipo": "arrivo",
+   "testo": "**Bandiera a scacchi: vince Kimi Antonelli** (Mercedes), davanti a George Russell e Oscar Piastri."
+  }
+ ]
+}

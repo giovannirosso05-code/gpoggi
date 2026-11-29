@@ -1,5 +1,19 @@
 [
  {
+  "id": 1301,
+  "nome": "Gran Premio del Qatar",
+  "circuito": "Lusail",
+  "paese": "Qatar",
+  "data": "2026-11-29T18:00:00+00:00",
+  "titolo": "Kimi Antonelli vince il Gran Premio del Qatar",
+  "paragrafi": [
+   "Kimi Antonelli (Mercedes) vince il Gran Premio del Qatar in 1:23:58.209, davanti a George Russell (+31.476) e a Oscar Piastri (+33.017).",
+   "La pole position era stata di George Russell con 1:21.695.",
+   "Si sono ritirati 3 piloti: Fernando Alonso, Lance Stroll, Arvid Lindblad.",
+   "Dopo la gara guida il campionato piloti Kimi Antonelli con 427 punti; tra i costruttori è primo Mercedes con 709."
+  ]
+ },
+ {
   "id": 1300,
   "nome": "Gran Premio di Las Vegas",
   "circuito": "Las Vegas",

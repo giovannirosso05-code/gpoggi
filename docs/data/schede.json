@@ -2758,6 +2758,143 @@
    "fonte": "https://en.wikipedia.org/wiki/Johann_Zarco"
   }
  },
+ "moto:9a441928-d1af-452d-afce-fa028c044932": {
+  "nascita": "1997-09-01",
+  "luogo": "Palma de Mallorca, Spain",
+  "altezza": 181,
+  "peso": 69,
+  "debutto": 2016,
+  "carriera": [
+   {
+    "anno": 2016,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "Leopard Racing",
+      "numero": 36
+     }
+    ]
+   },
+   {
+    "anno": 2017,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "Leopard Racing",
+      "numero": 36
+     }
+    ]
+   },
+   {
+    "anno": 2018,
+    "classi": [
+     {
+      "categoria": "Moto2",
+      "team": "Team SUZUKI ECSTAR",
+      "numero": 0
+     }
+    ]
+   },
+   {
+    "anno": 2019,
+    "classi": [
+     {
+      "categoria": "MotoGP",
+      "team": "Team SUZUKI ECSTAR",
+      "numero": 36
+     }
+    ]
+   },
+   {
+    "anno": 2020,
+    "classi": [
+     {
+      "categoria": "MotoGP",
+      "team": "Team SUZUKI ECSTAR",
+      "numero": 36
+     }
+    ]
+   },
+   {
+    "anno": 2021,
+    "classi": [
+     {
+      "categoria": "MotoGP",
+      "team": "Team SUZUKI ECSTAR",
+      "numero": 36
+     }
+    ]
+   },
+   {
+    "anno": 2022,
+    "classi": [
+     {
+      "categoria": "MotoGP",
+      "team": "Team SUZUKI ECSTAR",
+      "numero": 36
+     }
+    ]
+   },
+   {
+    "anno": 2023,
+    "classi": [
+     {
+      "categoria": "MotoGP",
+      "team": "Honda HRC Castrol",
+      "numero": 36
+     }
+    ]
+   },
+   {
+    "anno": 2024,
+    "classi": [
+     {
+      "categoria": "MotoGP",
+      "team": "Honda HRC Castrol",
+      "numero": 36
+     }
+    ]
+   },
+   {
+    "anno": 2025,
+    "classi": [
+     {
+      "categoria": "MotoGP",
+      "team": "Honda HRC Castrol",
+      "numero": 36
+     }
+    ]
+   },
+   {
+    "anno": 2026,
+    "classi": [
+     {
+      "categoria": "MotoGP",
+      "team": "Honda HRC Castrol",
+      "numero": 36
+     }
+    ]
+   }
+  ],
+  "totali": {
+   "gare": 185,
+   "vittorie": 12,
+   "podi": 35,
+   "pole": 2,
+   "giri_veloci": 7,
+   "titoli": 2,
+   "motogp": {
+    "gare": 130,
+    "vittorie": 1,
+    "podi": 15,
+    "pole": 0,
+    "giri_veloci": 1,
+    "titoli": 1
+   },
+   "immagine": "Joan Mir at the 2025 Malaysian Grand Prix.jpg",
+   "fonte": "https://en.wikipedia.org/wiki/Joan_Mir"
+  }
+ },
  "moto:6e940243-5167-4cc3-a343-a74337369b94": {
   "nascita": "1995-01-18",
   "luogo": "Townsville, Australia",
@@ -2933,143 +3070,6 @@
    },
    "immagine": "Jack Miller at the 2025 Malaysian Grand Prix.jpg",
    "fonte": "https://en.wikipedia.org/wiki/Jack_Miller_(motorcyclist)"
-  }
- },
- "moto:9a441928-d1af-452d-afce-fa028c044932": {
-  "nascita": "1997-09-01",
-  "luogo": "Palma de Mallorca, Spain",
-  "altezza": 181,
-  "peso": 69,
-  "debutto": 2016,
-  "carriera": [
-   {
-    "anno": 2016,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "Leopard Racing",
-      "numero": 36
-     }
-    ]
-   },
-   {
-    "anno": 2017,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "Leopard Racing",
-      "numero": 36
-     }
-    ]
-   },
-   {
-    "anno": 2018,
-    "classi": [
-     {
-      "categoria": "Moto2",
-      "team": "Team SUZUKI ECSTAR",
-      "numero": 0
-     }
-    ]
-   },
-   {
-    "anno": 2019,
-    "classi": [
-     {
-      "categoria": "MotoGP",
-      "team": "Team SUZUKI ECSTAR",
-      "numero": 36
-     }
-    ]
-   },
-   {
-    "anno": 2020,
-    "classi": [
-     {
-      "categoria": "MotoGP",
-      "team": "Team SUZUKI ECSTAR",
-      "numero": 36
-     }
-    ]
-   },
-   {
-    "anno": 2021,
-    "classi": [
-     {
-      "categoria": "MotoGP",
-      "team": "Team SUZUKI ECSTAR",
-      "numero": 36
-     }
-    ]
-   },
-   {
-    "anno": 2022,
-    "classi": [
-     {
-      "categoria": "MotoGP",
-      "team": "Team SUZUKI ECSTAR",
-      "numero": 36
-     }
-    ]
-   },
-   {
-    "anno": 2023,
-    "classi": [
-     {
-      "categoria": "MotoGP",
-      "team": "Honda HRC Castrol",
-      "numero": 36
-     }
-    ]
-   },
-   {
-    "anno": 2024,
-    "classi": [
-     {
-      "categoria": "MotoGP",
-      "team": "Honda HRC Castrol",
-      "numero": 36
-     }
-    ]
-   },
-   {
-    "anno": 2025,
-    "classi": [
-     {
-      "categoria": "MotoGP",
-      "team": "Honda HRC Castrol",
-      "numero": 36
-     }
-    ]
-   },
-   {
-    "anno": 2026,
-    "classi": [
-     {
-      "categoria": "MotoGP",
-      "team": "Honda HRC Castrol",
-      "numero": 36
-     }
-    ]
-   }
-  ],
-  "totali": {
-   "gare": 185,
-   "vittorie": 12,
-   "podi": 35,
-   "pole": 2,
-   "giri_veloci": 7,
-   "titoli": 2,
-   "motogp": {
-    "gare": 130,
-    "vittorie": 1,
-    "podi": 15,
-    "pole": 0,
-    "giri_veloci": 1,
-    "titoli": 1
-   },
-   "immagine": "Joan Mir at the 2025 Malaysian Grand Prix.jpg",
-   "fonte": "https://en.wikipedia.org/wiki/Joan_Mir"
   }
  },
  "moto:56475aa3-f3d1-485a-b6db-ca1149e1b6fa": {
@@ -9063,43 +9063,6 @@
    "fonte": "https://en.wikipedia.org/wiki/Adri%C3%A1n_Fern%C3%A1ndez_(motorcyclist)"
   }
  },
- "moto:4540b4b4-43ca-46a9-bbca-68ade8c5ced2": {
-  "nascita": "2008-11-23",
-  "luogo": "Gunungkidul Regency, Indonesia",
-  "altezza": null,
-  "peso": null,
-  "debutto": 2025,
-  "carriera": [
-   {
-    "anno": 2026,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "Honda Team Asia",
-      "numero": 9
-     }
-    ]
-   }
-  ],
-  "totali": {
-   "gare": 15,
-   "vittorie": 0,
-   "podi": 2,
-   "pole": 0,
-   "giri_veloci": 1,
-   "titoli": 0,
-   "motogp": {
-    "gare": 0,
-    "vittorie": 0,
-    "podi": 0,
-    "pole": 0,
-    "giri_veloci": 0,
-    "titoli": 0
-   },
-   "immagine": "Veda Pratama at Merdeka Palace (2025-09-30).jpg",
-   "fonte": "https://en.wikipedia.org/wiki/Veda_Pratama"
-  }
- },
  "moto:eff84411-d39e-49c1-8447-a42160daf173": {
   "nascita": "2007-07-03",
   "luogo": "Barcelona, Argentina",
@@ -9147,40 +9110,30 @@
    "fonte": "https://en.wikipedia.org/wiki/Marco_Morelli_(motorcyclist)"
   }
  },
- "moto:f69ef365-138a-4727-a992-b8857bc5bb52": {
-  "nascita": "2007-12-28",
-  "luogo": "Barcelona, Argentina",
-  "altezza": 171,
-  "peso": 57,
-  "debutto": 2024,
+ "moto:4540b4b4-43ca-46a9-bbca-68ade8c5ced2": {
+  "nascita": "2008-11-23",
+  "luogo": "Gunungkidul Regency, Indonesia",
+  "altezza": null,
+  "peso": null,
+  "debutto": 2025,
   "carriera": [
-   {
-    "anno": 2025,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "Red Bull KTM Tech3",
-      "numero": 73
-     }
-    ]
-   },
    {
     "anno": 2026,
     "classi": [
      {
       "categoria": "Moto3",
-      "team": "Red Bull KTM Tech3",
-      "numero": 73
+      "team": "Honda Team Asia",
+      "numero": 9
      }
     ]
    }
   ],
   "totali": {
-   "gare": 36,
+   "gare": 15,
    "vittorie": 0,
-   "podi": 4,
-   "pole": 3,
-   "giri_veloci": 2,
+   "podi": 2,
+   "pole": 0,
+   "giri_veloci": 1,
    "titoli": 0,
    "motogp": {
     "gare": 0,
@@ -9190,8 +9143,8 @@
     "giri_veloci": 0,
     "titoli": 0
    },
-   "immagine": "Valentín Perrone recorrió las obras del Gálvez 1 (cropped).jpg",
-   "fonte": "https://en.wikipedia.org/wiki/Valentin_Perrone"
+   "immagine": "Veda Pratama at Merdeka Palace (2025-09-30).jpg",
+   "fonte": "https://en.wikipedia.org/wiki/Veda_Pratama"
   }
  },
  "moto:b187512c-fb56-46b1-b00d-62b46a7c65aa": {
@@ -9244,6 +9197,53 @@
    },
    "immagine": "Hakim Danish at the 2026 San Marino and Rimini Riviera motorcycle Grand Prix (cropped).jpg",
    "fonte": "https://en.wikipedia.org/wiki/Hakim_Danish_(motorcyclist)"
+  }
+ },
+ "moto:f69ef365-138a-4727-a992-b8857bc5bb52": {
+  "nascita": "2007-12-28",
+  "luogo": "Barcelona, Argentina",
+  "altezza": 171,
+  "peso": 57,
+  "debutto": 2024,
+  "carriera": [
+   {
+    "anno": 2025,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "Red Bull KTM Tech3",
+      "numero": 73
+     }
+    ]
+   },
+   {
+    "anno": 2026,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "Red Bull KTM Tech3",
+      "numero": 73
+     }
+    ]
+   }
+  ],
+  "totali": {
+   "gare": 36,
+   "vittorie": 0,
+   "podi": 4,
+   "pole": 3,
+   "giri_veloci": 2,
+   "titoli": 0,
+   "motogp": {
+    "gare": 0,
+    "vittorie": 0,
+    "podi": 0,
+    "pole": 0,
+    "giri_veloci": 0,
+    "titoli": 0
+   },
+   "immagine": "Valentín Perrone recorrió las obras del Gálvez 1 (cropped).jpg",
+   "fonte": "https://en.wikipedia.org/wiki/Valentin_Perrone"
   }
  },
  "moto:f3dd914c-72cf-446a-a135-12c05a0eebde": {
@@ -9404,93 +9404,6 @@
    "fonte": "https://en.wikipedia.org/wiki/Guido_Pini"
   }
  },
- "moto:8d4c8c88-f989-4d86-8cfd-702237b8083b": {
-  "nascita": "2003-06-12",
-  "luogo": "Nambour QLD, Australia",
-  "altezza": 163,
-  "peso": 59,
-  "debutto": 2021,
-  "carriera": [
-   {
-    "anno": 2021,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "CIP Green Power",
-      "numero": 66
-     }
-    ]
-   },
-   {
-    "anno": 2022,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "CIP Green Power",
-      "numero": 66
-     }
-    ]
-   },
-   {
-    "anno": 2023,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "CFMOTO Racing PruestelGP",
-      "numero": 66
-     }
-    ]
-   },
-   {
-    "anno": 2024,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "CODE Motorsports",
-      "numero": 66
-     }
-    ]
-   },
-   {
-    "anno": 2025,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "LEVEL UP - MTA",
-      "numero": 66
-     }
-    ]
-   },
-   {
-    "anno": 2026,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "GRYD Racing",
-      "numero": 66
-     }
-    ]
-   }
-  ],
-  "totali": {
-   "gare": 96,
-   "vittorie": 0,
-   "podi": 5,
-   "pole": 3,
-   "giri_veloci": 1,
-   "titoli": 0,
-   "motogp": {
-    "gare": 0,
-    "vittorie": 0,
-    "podi": 0,
-    "pole": 0,
-    "giri_veloci": 0,
-    "titoli": 0
-   },
-   "immagine": null,
-   "fonte": "https://en.wikipedia.org/wiki/Joel_Kelso"
-  }
- },
  "moto:aa5b1925-1b45-4cf1-8b0d-7d2726e99415": {
   "nascita": "2006-08-09",
   "luogo": "Valencia, Spain",
@@ -9590,6 +9503,93 @@
    },
    "immagine": null,
    "fonte": "https://en.wikipedia.org/wiki/Joel_Esteban"
+  }
+ },
+ "moto:8d4c8c88-f989-4d86-8cfd-702237b8083b": {
+  "nascita": "2003-06-12",
+  "luogo": "Nambour QLD, Australia",
+  "altezza": 163,
+  "peso": 59,
+  "debutto": 2021,
+  "carriera": [
+   {
+    "anno": 2021,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "CIP Green Power",
+      "numero": 66
+     }
+    ]
+   },
+   {
+    "anno": 2022,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "CIP Green Power",
+      "numero": 66
+     }
+    ]
+   },
+   {
+    "anno": 2023,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "CFMOTO Racing PruestelGP",
+      "numero": 66
+     }
+    ]
+   },
+   {
+    "anno": 2024,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "CODE Motorsports",
+      "numero": 66
+     }
+    ]
+   },
+   {
+    "anno": 2025,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "LEVEL UP - MTA",
+      "numero": 66
+     }
+    ]
+   },
+   {
+    "anno": 2026,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "GRYD Racing",
+      "numero": 66
+     }
+    ]
+   }
+  ],
+  "totali": {
+   "gare": 96,
+   "vittorie": 0,
+   "podi": 5,
+   "pole": 3,
+   "giri_veloci": 1,
+   "titoli": 0,
+   "motogp": {
+    "gare": 0,
+    "vittorie": 0,
+    "podi": 0,
+    "pole": 0,
+    "giri_veloci": 0,
+    "titoli": 0
+   },
+   "immagine": null,
+   "fonte": "https://en.wikipedia.org/wiki/Joel_Kelso"
   }
  },
  "moto:ed6ebad8-3f85-48db-8539-5cf755de6c30": {
@@ -9778,6 +9778,53 @@
    "fonte": "https://en.wikipedia.org/wiki/Eddie_O%27Shea"
   }
  },
+ "moto:f7138283-ea5f-475a-bd40-cb1fcb02c6aa": {
+  "nascita": "2007-10-29",
+  "luogo": "Marbella, Spain",
+  "altezza": null,
+  "peso": null,
+  "debutto": 2025,
+  "carriera": [
+   {
+    "anno": 2025,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "Rivacold Snipers Team",
+      "numero": 45
+     }
+    ]
+   },
+   {
+    "anno": 2026,
+    "classi": [
+     {
+      "categoria": "Moto3",
+      "team": "Rivacold Snipers Team",
+      "numero": 54
+     }
+    ]
+   }
+  ],
+  "totali": {
+   "gare": 0,
+   "vittorie": 0,
+   "podi": 0,
+   "pole": 0,
+   "giri_veloci": 0,
+   "titoli": 0,
+   "motogp": {
+    "gare": 0,
+    "vittorie": 0,
+    "podi": 0,
+    "pole": 0,
+    "giri_veloci": 0,
+    "titoli": 0
+   },
+   "immagine": null,
+   "fonte": "https://en.wikipedia.org/wiki/Marco_Morelli"
+  }
+ },
  "moto:9de28705-315e-4370-a304-308147bf8203": {
   "nascita": "2001-11-06",
   "luogo": "Yotsukaido, Japan",
@@ -9888,53 +9935,6 @@
    },
    "immagine": "Ryusei Yamanaka. GP de la Comunitat Valenciana 2020 (cropped).jpg",
    "fonte": "https://en.wikipedia.org/wiki/Ryusei_Yamanaka"
-  }
- },
- "moto:f7138283-ea5f-475a-bd40-cb1fcb02c6aa": {
-  "nascita": "2007-10-29",
-  "luogo": "Marbella, Spain",
-  "altezza": null,
-  "peso": null,
-  "debutto": 2025,
-  "carriera": [
-   {
-    "anno": 2025,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "Rivacold Snipers Team",
-      "numero": 45
-     }
-    ]
-   },
-   {
-    "anno": 2026,
-    "classi": [
-     {
-      "categoria": "Moto3",
-      "team": "Rivacold Snipers Team",
-      "numero": 54
-     }
-    ]
-   }
-  ],
-  "totali": {
-   "gare": 0,
-   "vittorie": 0,
-   "podi": 0,
-   "pole": 0,
-   "giri_veloci": 0,
-   "titoli": 0,
-   "motogp": {
-    "gare": 0,
-    "vittorie": 0,
-    "podi": 0,
-    "pole": 0,
-    "giri_veloci": 0,
-    "titoli": 0
-   },
-   "immagine": null,
-   "fonte": "https://en.wikipedia.org/wiki/Marco_Morelli"
   }
  },
  "moto:4331b1bc-b5f4-4649-b787-485f762639cb": {
@@ -10996,15 +10996,15 @@
   "descrizione": "pilota motociclistico francese",
   "pagina": "https://it.wikipedia.org/wiki/Johann_Zarco"
  },
- "nome:Jack Miller": {
-  "testo": "Jack Peter Miller è un pilota motociclistico australiano.",
-  "descrizione": "pilota motociclistico australiano",
-  "pagina": "https://it.wikipedia.org/wiki/Jack_Miller"
- },
  "nome:Joan Mir": {
   "testo": "Joan Mir Mayrata è un pilota motociclistico spagnolo, campione del mondo Moto3 nel 2017 e MotoGP nel 2020.",
   "descrizione": "pilota motociclistico spagnolo",
   "pagina": "https://it.wikipedia.org/wiki/Joan_Mir"
+ },
+ "nome:Jack Miller": {
+  "testo": "Jack Peter Miller è un pilota motociclistico australiano.",
+  "descrizione": "pilota motociclistico australiano",
+  "pagina": "https://it.wikipedia.org/wiki/Jack_Miller"
  },
  "nome:Alex Rins": {
   "testo": "Alejandro Rins Navarro è un pilota motociclistico spagnolo.",

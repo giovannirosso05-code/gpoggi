@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-11-29T12:48:03+00:00",
+ "generato_il": "2026-11-29T14:58:08+00:00",
  "weekend": [
   {
    "nome": "GP Portogallo",
@@ -1630,7 +1630,7 @@
     {
      "nome": "Prove libere 1",
      "codice": "FP1",
-     "inizio": "2026-11-27T09:45:00+00:00",
+     "inizio": null,
      "risultati": [
       {
        "pos": 1,
@@ -1857,7 +1857,7 @@
     {
      "nome": "Practice",
      "codice": "PR",
-     "inizio": "2026-11-27T14:00:00+00:00",
+     "inizio": null,
      "risultati": [
       {
        "pos": 1,
@@ -2084,7 +2084,7 @@
     {
      "nome": "Prove libere 2",
      "codice": "FP2",
-     "inizio": "2026-11-28T09:10:00+00:00",
+     "inizio": null,
      "risultati": [
       {
        "pos": 1,
@@ -2311,7 +2311,7 @@
     {
      "nome": "Qualifiche 1",
      "codice": "Q1",
-     "inizio": "2026-11-28T09:50:00+00:00",
+     "inizio": null,
      "risultati": [
       {
        "pos": 1,
@@ -2438,7 +2438,7 @@
     {
      "nome": "Qualifiche 2",
      "codice": "Q2",
-     "inizio": "2026-11-28T10:15:00+00:00",
+     "inizio": null,
      "risultati": [
       {
        "pos": 1,
@@ -2565,7 +2565,7 @@
     {
      "nome": "Sprint",
      "codice": "SPR",
-     "inizio": "2026-11-28T14:00:00+00:00",
+     "inizio": null,
      "risultati": [
       {
        "pos": 1,
@@ -2792,7 +2792,7 @@
     {
      "nome": "Warm up",
      "codice": "WUP",
-     "inizio": "2026-11-29T08:40:00+00:00",
+     "inizio": null,
      "risultati": [
       {
        "pos": 1,
@@ -3002,6 +3002,223 @@
        "tempo": "",
        "distacco": "0.000",
        "giri": 0,
+       "stato": "OUTSTND"
+      }
+     ]
+    },
+    {
+     "nome": "Gara",
+     "codice": "RAC",
+     "inizio": null,
+     "risultati": [
+      {
+       "pos": 1,
+       "nome": "Raul Fernandez",
+       "numero": 25,
+       "team": "SuperFile Trackhouse MotoGP Team",
+       "tempo": "40:46.900",
+       "distacco": "0.000",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 2,
+       "nome": "Marc Marquez",
+       "numero": 93,
+       "team": "Ducati Lenovo Team",
+       "tempo": "40:49.100",
+       "distacco": "2.200",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 3,
+       "nome": "Pedro Acosta",
+       "numero": 37,
+       "team": "Red Bull KTM Factory Racing",
+       "tempo": "40:49.318",
+       "distacco": "2.418",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 4,
+       "nome": "Marco Bezzecchi",
+       "numero": 72,
+       "team": "Aprilia Racing",
+       "tempo": "40:50.560",
+       "distacco": "3.660",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 5,
+       "nome": "Jorge Martin",
+       "numero": 89,
+       "team": "Aprilia Racing",
+       "tempo": "40:54.455",
+       "distacco": "7.555",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 6,
+       "nome": "Ai Ogura",
+       "numero": 79,
+       "team": "SuperFile Trackhouse MotoGP Team",
+       "tempo": "40:57.209",
+       "distacco": "10.309",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 7,
+       "nome": "Fermin Aldeguer",
+       "numero": 54,
+       "team": "BK8 Gresini Racing MotoGP",
+       "tempo": "40:58.587",
+       "distacco": "11.687",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 8,
+       "nome": "Enea Bastianini",
+       "numero": 23,
+       "team": "Red Bull KTM Tech3",
+       "tempo": "41:03.174",
+       "distacco": "16.274",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 9,
+       "nome": "Fabio Di Giannantonio",
+       "numero": 49,
+       "team": "Pertamina Enduro VR46 Racing Team",
+       "tempo": "41:05.493",
+       "distacco": "18.593",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 10,
+       "nome": "Joan Mir",
+       "numero": 36,
+       "team": "Honda HRC Castrol",
+       "tempo": "41:07.208",
+       "distacco": "20.308",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 11,
+       "nome": "Pol Espargaro",
+       "numero": 44,
+       "team": "Red Bull KTM Tech3",
+       "tempo": "41:10.444",
+       "distacco": "23.544",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 12,
+       "nome": "Diogo Moreira",
+       "numero": 11,
+       "team": "Pro Honda LCR",
+       "tempo": "41:11.171",
+       "distacco": "24.271",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 13,
+       "nome": "Johann Zarco",
+       "numero": 5,
+       "team": "Castrol Honda LCR",
+       "tempo": "41:11.587",
+       "distacco": "24.687",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 14,
+       "nome": "Fabio Quartararo",
+       "numero": 20,
+       "team": "Monster Energy Yamaha MotoGP Team",
+       "tempo": "41:11.676",
+       "distacco": "24.776",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 15,
+       "nome": "Luca Marini",
+       "numero": 10,
+       "team": "Honda HRC Castrol",
+       "tempo": "41:15.210",
+       "distacco": "28.310",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 16,
+       "nome": "Franco Morbidelli",
+       "numero": 21,
+       "team": "Pertamina Enduro VR46 Racing Team",
+       "tempo": "41:19.948",
+       "distacco": "33.048",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 17,
+       "nome": "Brad Binder",
+       "numero": 33,
+       "team": "Red Bull KTM Factory Racing",
+       "tempo": "41:23.066",
+       "distacco": "36.166",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 18,
+       "nome": "Alex Rins",
+       "numero": 42,
+       "team": "Monster Energy Yamaha MotoGP Team",
+       "tempo": "41:29.880",
+       "distacco": "42.980",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 19,
+       "nome": "Augusto Fernandez",
+       "numero": 47,
+       "team": "Prima Pramac Yamaha MotoGP",
+       "tempo": "41:30.220",
+       "distacco": "43.320",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": 20,
+       "nome": "Jack Miller",
+       "numero": 43,
+       "team": "Prima Pramac Yamaha MotoGP",
+       "tempo": "41:45.264",
+       "distacco": "58.364",
+       "giri": 27,
+       "stato": "INSTND"
+      },
+      {
+       "pos": null,
+       "nome": "Iker Lecuona",
+       "numero": 27,
+       "team": "Ducati Lenovo Team",
+       "tempo": "8:30.404",
+       "distacco": "0.000",
+       "giri": 5,
        "stato": "OUTSTND"
       }
      ]

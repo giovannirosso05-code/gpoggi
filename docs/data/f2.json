@@ -1,39 +1,39 @@
 {
  "serie": "Formula 2",
  "anno": 2026,
- "aggiornato": "2026-11-29T05:06:11+00:00",
+ "aggiornato": "2026-11-29T14:59:27+00:00",
  "fonte": "https://en.wikipedia.org/wiki/2026_FIA_Formula_2_Championship",
  "licenza": "CC BY-SA 4.0",
  "piloti": [
   {
    "pos": 1,
-   "nome": "Rafael Câmara",
-   "team": "Invicta Racing",
-   "punti": 207.0
+   "nome": "Alex Dunne",
+   "team": "Rodin Motorsport",
+   "punti": 219.0
   },
   {
    "pos": 2,
    "nome": "Nikola Tsolov",
    "team": "Campos Racing",
-   "punti": 205.0
+   "punti": 213.0
   },
   {
    "pos": 3,
-   "nome": "Alex Dunne",
-   "team": "Rodin Motorsport",
-   "punti": 193.0
+   "nome": "Rafael Câmara",
+   "team": "Invicta Racing",
+   "punti": 207.0
   },
   {
    "pos": 4,
    "nome": "Gabriele Minì",
    "team": "MP Motorsport",
-   "punti": 165.0
+   "punti": 175.0
   },
   {
    "pos": 5,
    "nome": "Noel León",
    "team": "Campos Racing",
-   "punti": 139.0
+   "punti": 157.0
   },
   {
    "pos": 6,
@@ -51,43 +51,43 @@
    "pos": 8,
    "nome": "Joshua Dürksen",
    "team": "Invicta Racing",
-   "punti": 98.0
+   "punti": 100.0
   },
   {
    "pos": 9,
-   "nome": "Kush Maini",
-   "team": "ART Grand Prix",
-   "punti": 90.0
+   "nome": "Laurens van Hoepen",
+   "team": "Trident",
+   "punti": 96.0
   },
   {
    "pos": 10,
-   "nome": "Laurens van Hoepen",
-   "team": "Trident",
-   "punti": 90.0
+   "nome": "Kush Maini",
+   "team": "ART Grand Prix",
+   "punti": 94.0
   },
   {
    "pos": 11,
+   "nome": "Ritomo Miyata",
+   "team": "Hitech",
+   "punti": 82.0
+  },
+  {
+   "pos": 12,
    "nome": "Tasanapol Inthraphuvasak",
    "team": "ART Grand Prix",
    "punti": 71.0
   },
   {
-   "pos": 12,
-   "nome": "Ritomo Miyata",
-   "team": "Hitech",
-   "punti": 70.0
-  },
-  {
    "pos": 13,
-   "nome": "Rafael Villagómez",
-   "team": "Van Amersfoort Racing",
-   "punti": 43.0
+   "nome": "Oliver Goethe",
+   "team": "MP Motorsport",
+   "punti": 55.0
   },
   {
    "pos": 14,
-   "nome": "Oliver Goethe",
-   "team": "MP Motorsport",
-   "punti": 40.0
+   "nome": "Rafael Villagómez",
+   "team": "Van Amersfoort Racing",
+   "punti": 43.0
   },
   {
    "pos": 15,
@@ -105,7 +105,7 @@
    "pos": 17,
    "nome": "Sebastián Montoya",
    "team": "Prema Racing",
-   "punti": 30.0
+   "punti": 31.0
   },
   {
    "pos": 18,
@@ -151,12 +151,18 @@
   },
   {
    "pos": 25,
-   "nome": "Nicola Lacorte",
+   "nome": "Freddie Slater",
    "team": null,
    "punti": 0.0
   },
   {
    "pos": 26,
+   "nome": "Nicola Lacorte",
+   "team": null,
+   "punti": 0.0
+  },
+  {
+   "pos": 27,
    "nome": "Nico Pino",
    "team": null,
    "punti": 0.0
@@ -166,42 +172,42 @@
   {
    "pos": 1,
    "team": "Campos Racing",
-   "punti": 344.0
+   "punti": 370.0
   },
   {
    "pos": 2,
    "team": "Rodin Motorsport",
-   "punti": 311.0
+   "punti": 337.0
   },
   {
    "pos": 3,
    "team": "Invicta Racing",
-   "punti": 305.0
+   "punti": 307.0
   },
   {
    "pos": 4,
    "team": "MP Motorsport",
-   "punti": 205.0
+   "punti": 230.0
   },
   {
    "pos": 5,
    "team": "DAMS Lucas Oil",
-   "punti": 173.0
+   "punti": 174.0
   },
   {
    "pos": 6,
    "team": "ART Grand Prix",
-   "punti": 161.0
+   "punti": 165.0
   },
   {
    "pos": 7,
    "team": "Trident",
-   "punti": 128.0
+   "punti": 134.0
   },
   {
    "pos": 8,
    "team": "Hitech",
-   "punti": 96.0
+   "punti": 108.0
   },
   {
    "pos": 9,

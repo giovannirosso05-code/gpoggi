@@ -1,7 +1,7 @@
 {
  "serie": "Formula 2",
  "anno": 2026,
- "aggiornato": "2026-11-29T14:59:27+00:00",
+ "aggiornato": "2026-11-29T23:43:24+00:00",
  "fonte": "https://en.wikipedia.org/wiki/2026_FIA_Formula_2_Championship",
  "licenza": "CC BY-SA 4.0",
  "piloti": [
@@ -151,19 +151,19 @@
   },
   {
    "pos": 25,
-   "nome": "Freddie Slater",
-   "team": null,
-   "punti": 0.0
-  },
-  {
-   "pos": 26,
    "nome": "Nicola Lacorte",
    "team": null,
    "punti": 0.0
   },
   {
-   "pos": 27,
+   "pos": 26,
    "nome": "Nico Pino",
+   "team": null,
+   "punti": 0.0
+  },
+  {
+   "pos": 27,
+   "nome": "Freddie Slater",
    "team": null,
    "punti": 0.0
   }

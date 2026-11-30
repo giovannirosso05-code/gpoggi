@@ -1,0 +1,103 @@
+{
+ "serie": "MotoGP",
+ "titolo_breve": "Valencia: la pagella",
+ "fonte": "risultati ufficiali, calcolo GP Oggi",
+ "velocita": "+31%",
+ "scene": [
+  {
+   "foto": "Jack Miller",
+   "hook": true,
+   "hook_titolo": "Miller tra i peggiori",
+   "testo": "[Miller] tra i peggiori del weekend."
+  },
+  {
+   "foto": "Jack Miller",
+   "testo": "[Miller]: ventesimo in qualifica, sedicesimo nella sprint e ventesimo in gara. Voto *cinque*."
+  },
+  {
+   "foto": "Brad Binder",
+   "testo": "[Binder]: tredicesimo in qualifica, ottavo nella sprint e diciassettesimo in gara, partendo tredicesimo. Per lui oggi *cinque*."
+  },
+  {
+   "foto": "Pedro Acosta",
+   "alt": "pista",
+   "pista": true,
+   "testo": "[Acosta]: decimo in qualifica, settimo nella sprint e terzo in gara, partendo decimo. Si prende *sette e mezzo*."
+  },
+  {
+   "foto": "Marc Marquez",
+   "alt": "pista",
+   "pista": true,
+   "testo": "[Marc Marquez]: secondo in qualifica, tredicesimo nella sprint e secondo in gara. Gli diamo *otto*."
+  },
+  {
+   "foto": "Marco Bezzecchi",
+   "alt": "pista",
+   "pista": true,
+   "testo": "[Bezzecchi]: primo in qualifica, primo nella sprint e quarto in gara, partendo primo. Voto *otto e mezzo*."
+  },
+  {
+   "foto": "Raul Fernandez",
+   "alt": "pista",
+   "pista": true,
+   "testo": "E poi il migliore: [Fernandez]. Terzo in qualifica, ventunesimo nella sprint e primo in gara. Una prova da applausi. Voto *otto e mezzo*."
+  },
+  {
+   "foto": "Raul Fernandez",
+   "pista": true,
+   "classifica": {
+    "titolo": "I nostri voti",
+    "righe": [
+     {
+      "pos": "",
+      "colore": "7b2c8f",
+      "nome": "Fernandez",
+      "voto": "8,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "7b2c8f",
+      "nome": "Bezzecchi",
+      "voto": "8,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "e1251b",
+      "nome": "M. Marquez",
+      "voto": "8",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "f26a1b",
+      "nome": "Acosta",
+      "voto": "7,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "f26a1b",
+      "nome": "Binder",
+      "voto": "5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "1d4fa3",
+      "nome": "Miller",
+      "voto": "5",
+      "nota": " "
+     }
+    ]
+   },
+   "sub_top": 1360,
+   "testo": "Ecco la pagella completa."
+  }
+ ],
+ "finale": {
+  "foto": "Raul Fernandez",
+  "domanda": "Che voto dai tu a Valencia?"
+ }
+}

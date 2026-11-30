@@ -1,0 +1,118 @@
+{
+ "serie": "F1",
+ "titolo_breve": "Qatar: la pagella",
+ "fonte": "risultati ufficiali, calcolo GP Oggi",
+ "velocita": "+31%",
+ "scene": [
+  {
+   "foto": "Valtteri Bottas",
+   "hook": true,
+   "hook_titolo": "Bottas tra i peggiori",
+   "testo": "[Bottas] tra i peggiori del weekend."
+  },
+  {
+   "foto": "Valtteri Bottas",
+   "testo": "[Bottas]: ventunesimo in qualifica e diciannovesimo in gara. Voto *cinque*."
+  },
+  {
+   "foto": "Charles Leclerc",
+   "alt": "pista_cina",
+   "pista": true,
+   "testo": "[Leclerc]: settimo in qualifica e settimo in gara. Per lui oggi *sei*."
+  },
+  {
+   "foto": "Lewis Hamilton",
+   "alt": "pista_suzuka",
+   "pista": true,
+   "testo": "[Hamilton]: nono in qualifica e sesto in gara, partendo nono. Si prende *sei e mezzo*."
+  },
+  {
+   "foto": "Max Verstappen",
+   "alt": "pista_cina",
+   "pista": true,
+   "testo": "[Verstappen]: sesto in qualifica e quarto in gara. Gli diamo *sette e mezzo*."
+  },
+  {
+   "foto": "Oscar Piastri",
+   "alt": "pista_suzuka",
+   "pista": true,
+   "testo": "[Piastri]: quarto in qualifica e terzo in gara. Voto *otto*."
+  },
+  {
+   "foto": "George Russell",
+   "alt": "pista_suzuka",
+   "pista": true,
+   "testo": "[Russell]: primo in qualifica e secondo in gara. Per lui oggi *nove*."
+  },
+  {
+   "foto": "Kimi Antonelli",
+   "alt": "pista_suzuka",
+   "pista": true,
+   "testo": "E poi il migliore: [Antonelli]. Secondo in qualifica e primo in gara. Una prova da applausi. Voto *nove e mezzo*."
+  },
+  {
+   "foto": "Kimi Antonelli",
+   "pista": true,
+   "classifica": {
+    "titolo": "I nostri voti",
+    "righe": [
+     {
+      "pos": "",
+      "colore": "00D7B6",
+      "nome": "Antonelli",
+      "voto": "9,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "00D7B6",
+      "nome": "Russell",
+      "voto": "9",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "F47600",
+      "nome": "Piastri",
+      "voto": "8",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "4781D7",
+      "nome": "Verstappen",
+      "voto": "7,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "ED1131",
+      "nome": "Hamilton",
+      "voto": "6,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "ED1131",
+      "nome": "Leclerc",
+      "voto": "6",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "909090",
+      "nome": "Bottas",
+      "voto": "5",
+      "nota": " "
+     }
+    ]
+   },
+   "sub_top": 1360,
+   "testo": "Ecco la pagella completa."
+  }
+ ],
+ "finale": {
+  "foto": "Kimi Antonelli",
+  "domanda": "Che voto dai tu a Qatar?"
+ }
+}

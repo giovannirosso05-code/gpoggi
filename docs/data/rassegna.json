@@ -1,6 +1,54 @@
 {
- "generato_il": "2026-11-30T02:59:27+00:00",
+ "generato_il": "2026-11-30T05:40:23+00:00",
  "articoli": [
+  {
+   "titolo": "Kimi X diventa Re Magnanimo",
+   "estratto": "La Mercedes torna astronave e Antonelli alla vittoria, 10ª stagionale come Schumacher, Vettel, Hamilton e Verstappen. E offrendola pure al compagno rallentato da un danno",
+   "fonte": "Tuttosport",
+   "serie": "F1",
+   "url": "https://www.tuttosport.com/news/formula-1/2026/11/30-152940989/kimi_x_diventa_re_magnanimo/",
+   "pubblicato": "2026-11-30T05:30:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 12.0,
+   "testate": 1
+  },
+  {
+   "titolo": "F1, i promossi e bocciati del GP del Qatar 2026. Antonelli fornisce il titolo, è da 10 e lode!",
+   "estratto": "Il Gran Premio del Qatar di F1 è passato agli archivi e il Circus si appresta a vivere il proprio atto conclusivo nella vicina Abu Dhabi. Tuttavia, prima di dedicarci alla competizione conclusiva del…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/11/f1-i-promossi-e-bocciati-del-gp-del-qatar-2026-antonelli-fornisce-il-titolo-e-da-10-e-lode/",
+   "pubblicato": "2026-11-30T05:00:37+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 21.8,
+   "testate": 2
+  },
+  {
+   "titolo": "Hamilton: “Il sorpasso su Leclerc? Non c’era un piano per rallentare se usciva di pista”",
+   "estratto": "Il campione inglese ha risposto alle frasi di Leclerc via radio",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/hamilton-il-sorpasso-su-leclerc-non-cera-un-piano-per-rallentare-se-usciva-di-pista",
+   "pubblicato": "2026-11-30T05:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 18.8,
+   "testate": 2
+  },
+  {
+   "titolo": "F1, GP Abu Dhabi 2026: programma, orari, tv, streaming",
+   "estratto": "Sarà il circuito Yas Marina ad ospitare da venerdì 4 a domenica 6 dicembre l’ultima tappa del Mondiale di Formula Uno 2026. Nonostante i punti interrogativi degli ultimi mesi per l’instabilità…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/11/f1-gp-abu-dhabi-2026-programma-orari-tv-streaming/",
+   "pubblicato": "2026-11-30T04:05:29+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -8.4,
+   "testate": 1
+  },
   {
    "titolo": "Massimo Rivola: “Ci presentiamo al 2027 da campioni del mondo, ma non ho dimenticato Brno”",
    "estratto": "La conquista del titolo mondiale Costruttori ha regalato all’Aprilia Racing una giornata di festa, coronando il lavoro svolto dalla squadra di Noale nel corso della stagione. Un successo che porta la…",
@@ -10,7 +58,7 @@
    "pubblicato": "2026-11-29T21:32:48+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.6,
+   "punteggio": 17.0,
    "testate": 2
   },
   {
@@ -22,7 +70,7 @@
    "pubblicato": "2026-11-29T20:50:05+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 35.5,
+   "punteggio": 34.8,
    "testate": 3
   },
   {
@@ -34,7 +82,7 @@
    "pubblicato": "2026-11-29T20:29:49+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.4,
+   "punteggio": 9.7,
    "testate": 1
   },
   {
@@ -46,7 +94,7 @@
    "pubblicato": "2026-11-29T20:06:50+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.3,
+   "punteggio": 6.6,
    "testate": 1
   },
   {
@@ -58,7 +106,7 @@
    "pubblicato": "2026-11-29T20:03:45+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.3,
+   "punteggio": 14.6,
    "testate": 1
   },
   {
@@ -70,7 +118,7 @@
    "pubblicato": "2026-11-29T19:55:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 20.2,
+   "punteggio": 19.6,
    "testate": 2
   },
   {
@@ -82,7 +130,7 @@
    "pubblicato": "2026-11-29T19:50:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 35.2,
+   "punteggio": 34.5,
    "testate": 3
   },
   {
@@ -94,7 +142,7 @@
    "pubblicato": "2026-11-29T19:37:53+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.2,
+   "punteggio": 16.5,
    "testate": 2
   },
   {
@@ -106,7 +154,7 @@
    "pubblicato": "2026-11-29T19:32:36+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.1,
+   "punteggio": 14.5,
    "testate": 1
   },
   {
@@ -118,7 +166,7 @@
    "pubblicato": "2026-11-29T19:32:02+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.1,
+   "punteggio": 6.5,
    "testate": 1
   },
   {
@@ -130,7 +178,7 @@
    "pubblicato": "2026-11-29T19:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 25.1,
+   "punteggio": 24.5,
    "testate": 2
   },
   {
@@ -142,7 +190,7 @@
    "pubblicato": "2026-11-29T19:19:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 25.1,
+   "punteggio": 24.4,
    "testate": 2
   },
   {
@@ -154,7 +202,7 @@
    "pubblicato": "2026-11-29T19:15:26+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.1,
+   "punteggio": 14.4,
    "testate": 1
   },
   {
@@ -166,7 +214,7 @@
    "pubblicato": "2026-11-29T19:14:34+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.1,
+   "punteggio": 6.4,
    "testate": 1
   },
   {
@@ -178,7 +226,7 @@
    "pubblicato": "2026-11-29T19:10:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 35.0,
+   "punteggio": 34.4,
    "testate": 3
   },
   {
@@ -190,7 +238,7 @@
    "pubblicato": "2026-11-29T19:00:35+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 12.0,
+   "punteggio": 11.3,
    "testate": 2
   },
   {
@@ -202,7 +250,7 @@
    "pubblicato": "2026-11-29T18:57:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.0,
+   "punteggio": 9.3,
    "testate": 1
   },
   {
@@ -214,7 +262,7 @@
    "pubblicato": "2026-11-29T18:53:18+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 25.0,
+   "punteggio": 24.3,
    "testate": 2
   },
   {
@@ -226,7 +274,7 @@
    "pubblicato": "2026-11-29T18:50:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 25.0,
+   "punteggio": 24.3,
    "testate": 2
   },
   {
@@ -238,7 +286,7 @@
    "pubblicato": "2026-11-29T18:38:37+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 24.9,
+   "punteggio": 24.2,
    "testate": 2
   },
   {
@@ -250,7 +298,7 @@
    "pubblicato": "2026-11-29T18:19:55+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.8,
+   "punteggio": 14.2,
    "testate": 1
   },
   {
@@ -262,7 +310,7 @@
    "pubblicato": "2026-11-29T18:15:07+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 24.8,
+   "punteggio": 24.1,
    "testate": 2
   },
   {
@@ -274,7 +322,7 @@
    "pubblicato": "2026-11-29T18:12:37+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 24.8,
+   "punteggio": 24.1,
    "testate": 2
   },
   {
@@ -286,7 +334,7 @@
    "pubblicato": "2026-11-29T18:05:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 29.8,
+   "punteggio": 29.1,
    "testate": 3
   },
   {
@@ -298,7 +346,7 @@
    "pubblicato": "2026-11-29T17:55:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.7,
+   "punteggio": 14.1,
    "testate": 1
   },
   {
@@ -310,7 +358,7 @@
    "pubblicato": "2026-11-29T17:53:04+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.7,
+   "punteggio": 14.1,
    "testate": 1
   },
   {
@@ -322,7 +370,7 @@
    "pubblicato": "2026-11-29T17:51:39+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 29.7,
+   "punteggio": 29.0,
    "testate": 3
   },
   {
@@ -334,7 +382,7 @@
    "pubblicato": "2026-11-29T17:51:29+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 39.7,
+   "punteggio": 39.0,
    "testate": 4
   },
   {
@@ -346,7 +394,7 @@
    "pubblicato": "2026-11-29T17:50:28+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.7,
+   "punteggio": 17.0,
    "testate": 3
   },
   {
@@ -358,7 +406,7 @@
    "pubblicato": "2026-11-29T17:49:09+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 29.7,
+   "punteggio": 29.0,
    "testate": 3
   },
   {
@@ -370,7 +418,7 @@
    "pubblicato": "2026-11-29T17:47:51+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.7,
+   "punteggio": 6.0,
    "testate": 1
   },
   {
@@ -382,7 +430,7 @@
    "pubblicato": "2026-11-29T17:47:51+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.7,
+   "punteggio": 7.0,
    "testate": 2
   },
   {
@@ -394,7 +442,7 @@
    "pubblicato": "2026-11-29T17:47:48+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.7,
+   "punteggio": 14.0,
    "testate": 1
   },
   {
@@ -406,7 +454,7 @@
    "pubblicato": "2026-11-29T17:44:47+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.7,
+   "punteggio": 6.0,
    "testate": 1
   },
   {
@@ -418,7 +466,7 @@
    "pubblicato": "2026-11-29T17:44:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 39.7,
+   "punteggio": 39.0,
    "testate": 4
   },
   {
@@ -430,7 +478,7 @@
    "pubblicato": "2026-11-29T17:43:13+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 39.7,
+   "punteggio": 39.0,
    "testate": 4
   },
   {
@@ -442,7 +490,7 @@
    "pubblicato": "2026-11-29T17:41:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 39.7,
+   "punteggio": 39.0,
    "testate": 4
   },
   {
@@ -454,7 +502,7 @@
    "pubblicato": "2026-11-29T17:40:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.3,
+   "punteggio": -1.0,
    "testate": 2
   },
   {
@@ -466,7 +514,7 @@
    "pubblicato": "2026-11-29T17:37:20+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 39.7,
+   "punteggio": 39.0,
    "testate": 4
   },
   {
@@ -478,7 +526,7 @@
    "pubblicato": "2026-11-29T17:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.6,
+   "punteggio": 11.0,
    "testate": 2
   },
   {
@@ -490,7 +538,7 @@
    "pubblicato": "2026-11-29T17:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.4,
+   "punteggio": -1.0,
    "testate": 2
   },
   {
@@ -502,7 +550,7 @@
    "pubblicato": "2026-11-29T17:28:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.6,
+   "punteggio": 0.9,
    "testate": 1
   },
   {
@@ -514,7 +562,7 @@
    "pubblicato": "2026-11-29T17:27:28+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 39.6,
+   "punteggio": 38.9,
    "testate": 4
   },
   {
@@ -526,7 +574,7 @@
    "pubblicato": "2026-11-29T17:16:59+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 24.6,
+   "punteggio": 23.9,
    "testate": 2
   },
   {
@@ -538,7 +586,7 @@
    "pubblicato": "2026-11-29T17:05:31+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.5,
+   "punteggio": 15.9,
    "testate": 2
   },
   {
@@ -550,7 +598,7 @@
    "pubblicato": "2026-11-29T16:32:20+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.4,
+   "punteggio": 5.7,
    "testate": 1
   },
   {
@@ -562,7 +610,7 @@
    "pubblicato": "2026-11-29T15:50:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 17.2,
+   "punteggio": 16.5,
    "testate": 2
   },
   {
@@ -574,7 +622,7 @@
    "pubblicato": "2026-11-29T15:48:44+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.2,
+   "punteggio": 5.5,
    "testate": 1
   },
   {
@@ -586,7 +634,7 @@
    "pubblicato": "2026-11-29T15:21:01+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.1,
+   "punteggio": 15.4,
    "testate": 2
   },
   {
@@ -598,7 +646,7 @@
    "pubblicato": "2026-11-29T15:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.0,
+   "punteggio": 15.3,
    "testate": 2
   },
   {
@@ -610,7 +658,7 @@
    "pubblicato": "2026-11-29T14:48:22+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 24.0,
+   "punteggio": 23.3,
    "testate": 2
   },
   {
@@ -622,7 +670,7 @@
    "pubblicato": "2026-11-29T14:45:40+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 25.9,
+   "punteggio": 25.3,
    "testate": 3
   },
   {
@@ -634,7 +682,7 @@
    "pubblicato": "2026-11-29T14:45:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.9,
+   "punteggio": 5.3,
    "testate": 1
   },
   {
@@ -646,7 +694,7 @@
    "pubblicato": "2026-11-29T14:44:07+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.9,
+   "punteggio": 15.3,
    "testate": 2
   },
   {
@@ -658,7 +706,7 @@
    "pubblicato": "2026-11-29T14:36:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 25.9,
+   "punteggio": 25.2,
    "testate": 3
   },
   {
@@ -670,7 +718,7 @@
    "pubblicato": "2026-11-29T14:30:09+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 20.9,
+   "punteggio": 20.2,
    "testate": 3
   },
   {
@@ -682,7 +730,7 @@
    "pubblicato": "2026-11-29T14:30:08+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 16.9,
+   "punteggio": 16.2,
    "testate": 3
   },
   {
@@ -694,7 +742,7 @@
    "pubblicato": "2026-11-29T14:11:23+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.8,
+   "punteggio": 13.1,
    "testate": 1
   },
   {
@@ -706,7 +754,7 @@
    "pubblicato": "2026-11-29T14:11:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.8,
+   "punteggio": 28.1,
    "testate": 3
   },
   {
@@ -718,7 +766,7 @@
    "pubblicato": "2026-11-29T14:09:20+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.8,
+   "punteggio": 28.1,
    "testate": 3
   },
   {
@@ -730,7 +778,7 @@
    "pubblicato": "2026-11-29T14:07:55+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.8,
+   "punteggio": 15.1,
    "testate": 2
   },
   {
@@ -742,7 +790,7 @@
    "pubblicato": "2026-11-29T13:59:59+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.8,
+   "punteggio": 28.1,
    "testate": 3
   },
   {
@@ -754,7 +802,7 @@
    "pubblicato": "2026-11-29T13:55:08+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.7,
+   "punteggio": 28.1,
    "testate": 3
   },
   {
@@ -766,7 +814,7 @@
    "pubblicato": "2026-11-29T13:49:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.7,
+   "punteggio": 28.0,
    "testate": 3
   },
   {
@@ -778,7 +826,7 @@
    "pubblicato": "2026-11-29T13:45:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.7,
+   "punteggio": 8.0,
    "testate": 3
   },
   {
@@ -790,7 +838,7 @@
    "pubblicato": "2026-11-29T13:44:16+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.7,
+   "punteggio": 28.0,
    "testate": 3
   },
   {
@@ -802,7 +850,7 @@
    "pubblicato": "2026-11-29T13:43:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 18.7,
+   "punteggio": 18.0,
    "testate": 2
   },
   {
@@ -814,7 +862,7 @@
    "pubblicato": "2026-11-29T13:30:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.6,
+   "punteggio": -0.0,
    "testate": 1
   },
   {
@@ -826,7 +874,7 @@
    "pubblicato": "2026-11-29T13:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.6,
+   "punteggio": 10.0,
    "testate": 2
   },
   {
@@ -838,7 +886,7 @@
    "pubblicato": "2026-11-29T13:27:22+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.6,
+   "punteggio": -0.1,
    "testate": 1
   },
   {
@@ -850,7 +898,7 @@
    "pubblicato": "2026-11-29T12:52:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 23.5,
+   "punteggio": 22.8,
    "testate": 2
   },
   {
@@ -862,7 +910,7 @@
    "pubblicato": "2026-11-29T12:30:42+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.6,
+   "punteggio": -2.3,
    "testate": 2
   },
   {
@@ -874,7 +922,7 @@
    "pubblicato": "2026-11-29T12:28:50+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.4,
+   "punteggio": -0.3,
    "testate": 1
   },
   {
@@ -886,7 +934,7 @@
    "pubblicato": "2026-11-29T12:13:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.3,
+   "punteggio": -0.4,
    "testate": 1
   },
   {
@@ -898,7 +946,7 @@
    "pubblicato": "2026-11-29T12:00:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.3,
+   "punteggio": -0.4,
    "testate": 1
   },
   {
@@ -910,7 +958,7 @@
    "pubblicato": "2026-11-29T11:50:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 14.2,
+   "punteggio": 13.5,
    "testate": 1
   },
   {
@@ -922,7 +970,7 @@
    "pubblicato": "2026-11-29T11:35:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.1,
+   "punteggio": -0.5,
    "testate": 1
   },
   {
@@ -934,7 +982,7 @@
    "pubblicato": "2026-11-29T11:31:57+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.1,
+   "punteggio": 4.5,
    "testate": 1
   },
   {
@@ -946,7 +994,7 @@
    "pubblicato": "2026-11-29T11:30:56+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.9,
+   "punteggio": -12.5,
    "testate": 1
   },
   {
@@ -958,7 +1006,7 @@
    "pubblicato": "2026-11-29T11:12:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.9,
+   "punteggio": -12.6,
    "testate": 1
   },
   {
@@ -970,7 +1018,7 @@
    "pubblicato": "2026-11-29T11:10:02+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.0,
+   "punteggio": 4.4,
    "testate": 1
   },
   {
@@ -982,7 +1030,7 @@
    "pubblicato": "2026-11-29T10:50:22+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 33.0,
+   "punteggio": 32.3,
    "testate": 3
   },
   {
@@ -994,7 +1042,7 @@
    "pubblicato": "2026-11-29T10:42:44+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.1,
+   "punteggio": -0.7,
    "testate": 1
   },
   {
@@ -1006,7 +1054,7 @@
    "pubblicato": "2026-11-29T10:30:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.1,
+   "punteggio": -0.8,
    "testate": 1
   },
   {
@@ -1018,7 +1066,7 @@
    "pubblicato": "2026-11-29T10:00:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.2,
+   "punteggio": -0.9,
    "testate": 1
   },
   {
@@ -1030,7 +1078,7 @@
    "pubblicato": "2026-11-29T09:42:05+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.7,
+   "punteggio": 12.0,
    "testate": 1
   },
   {
@@ -1042,7 +1090,7 @@
    "pubblicato": "2026-11-29T09:30:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.6,
+   "punteggio": 17.0,
    "testate": 2
   },
   {
@@ -1054,7 +1102,7 @@
    "pubblicato": "2026-11-29T09:25:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.6,
+   "punteggio": 11.9,
    "testate": 1
   },
   {
@@ -1066,7 +1114,7 @@
    "pubblicato": "2026-11-29T09:12:16+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 27.6,
+   "punteggio": 26.9,
    "testate": 3
   },
   {
@@ -1078,7 +1126,7 @@
    "pubblicato": "2026-11-29T09:08:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.5,
+   "punteggio": 11.9,
    "testate": 1
   },
   {
@@ -1090,7 +1138,7 @@
    "pubblicato": "2026-11-29T08:57:09+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 27.5,
+   "punteggio": 26.8,
    "testate": 3
   },
   {
@@ -1102,7 +1150,7 @@
    "pubblicato": "2026-11-29T08:50:46+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.5,
+   "punteggio": 13.8,
    "testate": 2
   },
   {
@@ -1114,7 +1162,7 @@
    "pubblicato": "2026-11-29T08:49:49+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.5,
+   "punteggio": 6.8,
    "testate": 1
   },
   {
@@ -1126,7 +1174,7 @@
    "pubblicato": "2026-11-29T08:25:35+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.4,
+   "punteggio": 13.7,
    "testate": 2
   },
   {
@@ -1138,7 +1186,7 @@
    "pubblicato": "2026-11-29T08:20:43+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 19.3,
+   "punteggio": 18.7,
    "testate": 3
   },
   {
@@ -1150,7 +1198,7 @@
    "pubblicato": "2026-11-29T07:58:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 27.2,
+   "punteggio": 26.6,
    "testate": 3
   },
   {
@@ -1162,19 +1210,7 @@
    "pubblicato": "2026-11-29T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.0,
-   "testate": 1
-  },
-  {
-   "titolo": "Qatar, Ferrari è la vera anomalia: un disastro che stavolta va oltre il motore",
-   "estratto": "Russell vola con una Mercedes-astronave. Sulla SF26 non funziona praticamente nulla, ed è una sorpresa enorme vista la pista. Proviamo a capire il perché",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/tracollo-ferrari-qatar-qualifiche-telemetria-sf26-motore-power-unit-non-basta-spiegare-disastro",
-   "pubblicato": "2026-11-29T07:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 7.0,
+   "punteggio": -1.7,
    "testate": 1
   },
   {
@@ -1186,7 +1222,7 @@
    "pubblicato": "2026-11-29T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.0,
+   "punteggio": 11.3,
    "testate": 1
   },
   {
@@ -1198,7 +1234,7 @@
    "pubblicato": "2026-11-29T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.0,
+   "punteggio": 11.3,
    "testate": 1
   },
   {
@@ -1210,7 +1246,7 @@
    "pubblicato": "2026-11-29T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.0,
+   "punteggio": -3.7,
    "testate": 2
   },
   {
@@ -1222,7 +1258,7 @@
    "pubblicato": "2026-11-29T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.0,
+   "punteggio": -1.7,
    "testate": 1
   },
   {
@@ -1234,32 +1270,8 @@
    "pubblicato": "2026-11-29T06:09:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.8,
+   "punteggio": 8.1,
    "testate": 2
-  },
-  {
-   "titolo": "Dove vedere la F1 oggi in tv, GP Qatar 2026: orario gara, streaming, differita in chiaro",
-   "estratto": "Oggi, domenica 29 novembre, andrà in scena il GP del Qatar, penultimo appuntamento del Mondiale 2026 di F1. Sul circuito di Lusail si prospetta una gara molto interessante e aperta a ogni risultato…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/11/f1-oggi-in-tv-gp-qatar-2026-orario-gara-streaming-programma-sky-e-tv8/",
-   "pubblicato": "2026-11-29T06:08:58+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -3.2,
-   "testate": 2
-  },
-  {
-   "titolo": "Quando MotoGP e F1 oggi (domenica 29 novembre): orari gare, streaming, differita TV8",
-   "estratto": "Tutto pronto per l’ultima vera scorpacciata di motorsport del 2026 in questa domenica 29 novembre che vede di scena il Motomondiale al circuito Ricardo Tormo di Cheste per il round conclusivo della…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/11/quando-motogp-e-f1-oggi-29-novembre-orari-gare-streaming-diretta-sky-differita-tv8/",
-   "pubblicato": "2026-11-29T06:05:01+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -13.2,
-   "testate": 1
   },
   {
    "titolo": "Quando MotoGP e F1 oggi (domenica 29 novembre): orari gare, streaming, differita TV8",
@@ -1270,7 +1282,7 @@
    "pubblicato": "2026-11-29T06:05:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.2,
+   "punteggio": -13.9,
    "testate": 1
   },
   {
@@ -1282,7 +1294,7 @@
    "pubblicato": "2026-11-29T06:04:59+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.8,
+   "punteggio": 6.1,
    "testate": 3
   },
   {
@@ -1294,7 +1306,7 @@
    "pubblicato": "2026-11-29T06:03:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.8,
+   "punteggio": 6.1,
    "testate": 3
   },
   {
@@ -1306,7 +1318,7 @@
    "pubblicato": "2026-11-29T05:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.6,
+   "punteggio": 6.0,
    "testate": 1
   },
   {
@@ -1318,7 +1330,7 @@
    "pubblicato": "2026-11-28T20:50:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.5,
+   "punteggio": -4.2,
    "testate": 1
   },
   {
@@ -1330,7 +1342,7 @@
    "pubblicato": "2026-11-28T20:41:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 19.4,
+   "punteggio": 18.8,
    "testate": 2
   },
   {
@@ -1342,7 +1354,7 @@
    "pubblicato": "2026-11-28T20:31:26+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 10.4,
+   "punteggio": 9.7,
    "testate": 1
   },
   {
@@ -1354,7 +1366,7 @@
    "pubblicato": "2026-11-28T20:19:34+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 9.3,
+   "punteggio": 8.7,
    "testate": 1
   },
   {
@@ -1366,7 +1378,7 @@
    "pubblicato": "2026-11-28T19:59:22+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 9.2,
+   "punteggio": 8.6,
    "testate": 1
   },
   {
@@ -1378,7 +1390,7 @@
    "pubblicato": "2026-11-28T19:12:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 14.1,
+   "punteggio": 13.4,
    "testate": 2
   },
   {
@@ -1390,7 +1402,7 @@
    "pubblicato": "2026-11-28T18:36:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.9,
+   "punteggio": 0.2,
    "testate": 1
   },
   {
@@ -1402,7 +1414,7 @@
    "pubblicato": "2026-11-28T17:22:38+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.6,
+   "punteggio": 7.9,
    "testate": 1
   },
   {
@@ -1414,7 +1426,7 @@
    "pubblicato": "2026-11-28T16:53:54+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.5,
+   "punteggio": 7.8,
    "testate": 1
   },
   {
@@ -1426,20 +1438,8 @@
    "pubblicato": "2026-11-28T16:39:51+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 18.4,
+   "punteggio": 17.7,
    "testate": 2
-  },
-  {
-   "titolo": "MotoGP | Marquez: \"La prendo con ironia perché il titolo è già deciso, magari cambierà il regolamento!\"",
-   "estratto": "Marc Márquez non ha certo avuto un’ultima gara Sprint tranquilla come pilota di MotoGP. Il dieci volte Campione del Mondo sembrava avere tutte le carte in regola per fare bene, partendo dalla seconda…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp-marquez-la-prendo-con-ironia-perche-il-titolo-e-gia-deciso-ma-credo-che-cambiera-il-regolame/10878675/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-11-28T16:33:19+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 0.4,
-   "testate": 1
   }
  ]
 }

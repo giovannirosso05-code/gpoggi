@@ -1,6 +1,534 @@
 {
- "generato_il": "2026-12-01T08:31:27+00:00",
+ "generato_il": "2026-12-01T23:42:35+00:00",
  "articoli": [
+  {
+   "titolo": "Bagnaia si presenta con un discorso ai meccanici in Aprilia: “Avevo voglia di ripartire da zero”",
+   "estratto": "Nel 2027 comincia una nuova era della MotoGP, che ripartirà tra pochi mesi con una griglia rivoluzionata (tra ritiri, trasferimenti ed il debutto di vari rookie) e con tante novità regolamentari…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/bagnaia-si-presenta-con-un-discorso-ai-meccanici-in-aprilia-avevo-voglia-di-ripartire-da-zero/",
+   "pubblicato": "2026-12-01T21:32:58+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 22.5,
+   "testate": 2
+  },
+  {
+   "titolo": "Aldeguer: “Mi sono divertito, bellissimo approccio con il team VR46”",
+   "estratto": "Grandi sorrisi in casa VR46",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/vr46-miglior-ducati-aldeguer-test-valencia-bulega",
+   "pubblicato": "2026-12-01T20:10:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 12.1,
+   "testate": 1
+  },
+  {
+   "titolo": "Riccardo Savin (Ducati): “Marc Marquez ci ha dato ottime indicazioni per il futuro in ottica sviluppo”",
+   "estratto": "Il 10 volte iridato ha siglato il quinto crono assoluto nei test di Valencia",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/ducati-marquez-dato-ottime-indicazioni-futuro-ottica-sviluppo-acosta-test-valencia",
+   "pubblicato": "2026-12-01T20:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 32.1,
+   "testate": 3
+  },
+  {
+   "titolo": "MotoGP, Fermin Aldeguer: “Sono molto contento, abbiamo una buona base. Tutti vorrebbero vestirsi di rosso…”",
+   "estratto": "Bilancio più che soddisfacente in casa VR46 ed in particolare per Fermin Aldeguer al termine della giornata odierna di test andata in scena al circuito Ricardo Tormo di Valencia verso il Mondiale…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/motogp-fermin-aldeguer-sono-molto-contento-abbiamo-una-buona-base-tutti-vorrebbero-vestirsi-di-rosso/",
+   "pubblicato": "2026-12-01T19:54:01+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 12.0,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Bezzecchi: \"La 850cc è divertente e un po' più agile. Pecco mi è sembrato contento\"",
+   "estratto": "Marco Bezzecchi era uno dei pochissimi piloti della griglia della MotoGP a non dover cambiare box in questa prima giornata di test collettivi con le 850cc, antipasto di una stagione 2027 che si…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-bezzecchi-la-850cc-e-divertente-e-un-po-piu-agile-pecco-mi-e-sembrato-contento/10879748/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T18:37:45+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 11.7,
+   "testate": 1
+  },
+  {
+   "titolo": "Quartararo e Acosta subito protagonisti, Aprilia nascosta: i verdetti del test di Valencia | Ultimo Giro",
+   "estratto": "",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/quartararo-e-acosta-subito-protagonisti-aprilia-nascosta-i-verdetti-del-test-di-valencia-ultimo-giro",
+   "pubblicato": "2026-12-01T18:17:32+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 18.6,
+   "testate": 3
+  },
+  {
+   "titolo": "Fernando Alonso: “Da lunedì penserò alla Dakar, avrò una vettura più robusta di quella in F1…”",
+   "estratto": "Un solo Gran Premio e poi la sabbia. Fernando Alonso ha già il pensiero rivolto al deserto, ma prima di salutare la F1 c’è ancora Abu Dhabi da archiviare. Al termine della gara del Qatar il due volte…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/fernando-alonso-da-lunedi-pensero-alla-dakar-avro-una-vettura-piu-robusta-di-quella-in-f1/",
+   "pubblicato": "2026-12-01T18:08:36+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 13.6,
+   "testate": 2
+  },
+  {
+   "titolo": "MotoGP | Bulega: \"Approccio positivo, con ogni gomma ho migliorato. E voglio solo parlare di VR46\"",
+   "estratto": "Nicolò Bulega ha esordito da titolare di MotoGP nei test di fine stagione a Valencia, dove è tornato in sella alla Ducati 850cc, ma in veste di pilota della VR46. D'altra parte, per il Campione…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-bulega-approccio-positivo-con-ogni-gomma-ho-migliorato-e-voglio-solo-parlare-di-vr46-/10879746/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T17:55:37+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 11.6,
+   "testate": 1
+  },
+  {
+   "titolo": "Davide Tardozzi: “Tanti piloti si sono proposti in Ducati, noi non abbiamo chiamato nessuno”",
+   "estratto": "A Valencia, nel giorno che inaugura l’era delle MotoGP da 850 cc e degli pneumatici Pirelli, il tema dominante non è tecnico. Pesa l’addio di Marc Márquez, che pure ha scelto di salire in sella per…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/davide-tardozzi-tanti-piloti-si-sono-proposti-in-ducati-noi-non-abbiamo-chiamato-nessuno/",
+   "pubblicato": "2026-12-01T17:23:50+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 21.4,
+   "testate": 2
+  },
+  {
+   "titolo": "MotoGP | Honda: nell'anteriore c'è un complesso alare, ma piace la grande carena che va in controtendenza",
+   "estratto": "La Honda rompe con il passato più recente. La cesura della Casa giapponese con la deludente chiusura dell’era mille è evidente: ha cambiato i due piloti del team HRC con l’ingaggio di Fabio…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-honda-nellanteriore-ce-un-complesso-alare-ma-piace-la-grande-carena-che-va-in-controtendenza/10879690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T17:12:22+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -1.6,
+   "testate": 1
+  },
+  {
+   "titolo": "Nicolò Bulega: “C’è grande soddisfazione per il test. Sostituto di Marquez? Penso alla squadra in cui sono ora”",
+   "estratto": "Giornata di grande sostanza e ottime risposte cronometriche per Nicolò Bulega, sceso in pista a Valencia per il suo primo vero test ufficiale da pilota titolare della top class in vista della nuova…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/nicolo-bulega-ce-grande-soddisfazione-per-il-test-sostituto-di-marquez-penso-alla-squadra-in-cui-sono-ora/",
+   "pubblicato": "2026-12-01T16:58:19+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 3.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Bezzecchi: “Felice dell’inizio. La 850 è agile e bella da guidare”",
+   "estratto": "Le parole di Marco Bezzecchi dopo la giornata di test MotoGP sulle 850 cc: il romagnolo li chiude al 9° posto ma senza cercare il time attack",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/test-valencia-bezzecchi-felice-dellinizio-la-850-e-bella-da-guidare-aprilia-bagnaia",
+   "pubblicato": "2026-12-01T16:55:16+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 11.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Marco Bezzecchi soddisfatto: “Andato bene l’inizio di questo nuovo progetto, ho cercato di adattarmi”",
+   "estratto": "Si è chiusa con segnali decisamente incoraggianti la prima giornata di test ufficiali a Valencia per Marco Bezzecchi, protagonista dell’attesissimo debutto delle nuove MotoGP da 850cc gommate…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/marco-bezzecchi-soddisfatto-andato-bene-linizio-di-questo-nuovo-progetto-ho-cercato-di-adattarmi/",
+   "pubblicato": "2026-12-01T16:49:45+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 11.3,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Quartararo porta la Honda 850 davanti a tutti nei test di Valencia, poi le Ducati di Aldeguer e Acosta",
+   "estratto": "Mamma mia \"El Diablo\"! Così cantavano i Litfiba ormai tanti anni fa. Oggi il ritornello della loro canzone è tornato idealmente a farsi sentire in stereofonia nel box Honda. Fabio Quartararo ha…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-quartararo-porta-la-honda-850-davanti-a-tutti-nei-test-di-valencia-poi-le-ducati-di-aldeguer/10879720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T16:34:42+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 26.2,
+   "testate": 3
+  },
+  {
+   "titolo": "LIVE MotoGP, Test Valencia 2026 in DIRETTA: Quartararo con il miglior tempo, sorprendono Aldeguer e Bulega, esordio non semplice per Bagnaia",
+   "estratto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 17.14 Vi ringraziamo per aver seguito questa lunga giornata di test di MotoGP qui con noi su OA Sport, vi aspettiamo per i prossimi appuntamenti. Un buon…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/live-motogp-test-valencia-2026-in-diretta-attesa-per-le-moto-2027-bagnaia-debutta-con-laprilia/",
+   "pubblicato": "2026-12-01T16:13:03+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 26.1,
+   "testate": 3
+  },
+  {
+   "titolo": "MotoGP, Fabio Quartararo rivede la luce con una super Honda nei Test di Valencia. Benissimo la Ducati",
+   "estratto": "Si è aperta ufficialmente oggi al Circuit Ricardo Tormo di Valencia la nuova era della MotoGP: dalle 10:00 alle 17:15 piloti e squadre sono scesi in pista per i primi test ufficiali in vista del…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/motogp-fabio-quartararo-rivede-la-luce-con-una-super-honda-nei-test-di-valencia-benissimo-la-ducati/",
+   "pubblicato": "2026-12-01T16:11:21+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 26.1,
+   "testate": 3
+  },
+  {
+   "titolo": "Test Valencia 2026, classifica: mamma mia il Diablo! Quartararo comanda sulla Honda, poi Aldeguer e Acosta. Aprilia non spinge: Bez 9°, Pecco 12°",
+   "estratto": "La classifica dei test MotoGP di Valencia, i primi sulle 850 cc: Quartararo risorge con la Honda, poi le Ducati",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-risultati/test-valencia-classifica-quartararo-honda-comanda-acosta-ducati-marquez-bezzecchi-bagnaia-aprilia",
+   "pubblicato": "2026-12-01T16:09:14+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 14.1,
+   "testate": 3
+  },
+  {
+   "titolo": "Imola si prepara a celebrare Kimi Antonelli il 19 dicembre",
+   "estratto": "Il neo campione del mondo aveva già annunciato i festeggiamenti a San Marino, con tappa a Imola per l'abbraccio con i tifosi. Maxischermo per l'ultima di Abu Dhabi",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/imola-si-prepara-a-celebrare-kimi-antonelli-il-19-dicembre",
+   "pubblicato": "2026-12-01T16:07:11+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 6.1,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Tardozzi: \"Molti piloti hanno bussato alla porta della Ducati, noi non abbiamo contattato nessuno\"",
+   "estratto": "Il test MotoGP di Valencia, primo giorno ufficiale delle moto da 850 cc e degli pneumatici Pirelli, è stato segnato, com’era inevitabile, dal ritiro di Marc Márquez, nonostante il dieci volte…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-tardozzi-molti-piloti-hanno-bussato-alla-porta-della-ducati-noi-non-abbiamo-contattato-nessu/10879705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T15:46:50+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 21.0,
+   "testate": 2
+  },
+  {
+   "titolo": "Pirelli in MotoGP, ecco le gomme (e i colori) per il 2027",
+   "estratto": "A Valencia la Pirelli ha presentato e fatto esordire le gomme che saranno utilizzate nella stagione 2027",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/pirelli-in-motogp-ecco-le-gomme-e-i-colori-per-il-2027",
+   "pubblicato": "2026-12-01T15:33:50+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 8.0,
+   "testate": 2
+  },
+  {
+   "titolo": "Ducati cerca il dopo-Marquez, ma Trackhouse chiude la porta: “Raul Fernandez è sotto contratto con noi”",
+   "estratto": "È una giornata di test cruciale a Valencia per il futuro della MotoGP, che inaugura ufficialmente l’era delle moto da 850cc e delle gomme Pirelli, ma sul circuito Ricardo Tormo a tenere banco non è…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/ducati-cerca-il-dopo-marquez-ma-trackhouse-chiude-la-porta-raul-fernandez-e-sotto-contratto-con-noi/",
+   "pubblicato": "2026-12-01T15:21:14+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 20.9,
+   "testate": 2
+  },
+  {
+   "titolo": "Alex Marquez: “Sono asmatico e ho un virus. Non sono al 100%, mi mancava l’aria in moto”",
+   "estratto": "I test MotoGP di Alex Marquez durano solo qualche ora: il pilota spagnolo ha ancora difficoltà respiratorie e non è al 100%",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/alex-marquez-sono-asmatico-domenica-non-mi-alzavo-dal-letto-non-sono-al-100-mi-mancava-aria",
+   "pubblicato": "2026-12-01T15:07:58+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 2.9,
+   "testate": 1
+  },
+  {
+   "titolo": "Frederic Vasseur: “Hamilton-Leclerc? Non facile gestirli, ma hanno dei valori eccezionali”",
+   "estratto": "La mossa a sorpresa di Frédéric Vasseur. Il team principal della Ferrari, dopo settimane dove ha cercato di far da paciere fra Lewis Hamilton e Charles Leclerc, cercando di “domare” i galli nel…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/f1-vasseur-hamilton-leclerc-non-facile-gestirli-ma-hanno-dei-valori-eccezionali/",
+   "pubblicato": "2026-12-01T14:57:11+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 10.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Bastianini cambia tutto: nuova moto e vecchio numero, torna al 33",
+   "estratto": "Il riminese per la prima volta in MotoGP potrà utilizzare il suo numero preferito, che lo aveva 'accompagnato' nella conquista del titolo di Moto2",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/bastianini-cambia-tutto-nuova-moto-e-vecchio-numero-torna-al-33",
+   "pubblicato": "2026-12-01T14:54:26+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -2.2,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Spunta l'ipotesi Raúl Fernández come sostituto di Marc Márquez in Ducati",
+   "estratto": "Marc Márquez ha annunciato il suo ritiro venerdì mattina, pochi minuti prima dell’inizio delle Libere 1 del GP di Valencia, facendolo a sorpresa e in modo spettacolare, lasciando tutti sotto shock…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-spunta-ipotesi-raul-fernandez-come-sostituto-di-marc-marquez-in-ducati/10879678/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T14:34:26+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 15.7,
+   "testate": 2
+  },
+  {
+   "titolo": "Suggestione Fernandez-Ducati, Guidotti ferma tutto: “Raul guida per noi, punto. Il resto sono solo rumors”",
+   "estratto": "La casa di Borgo Panigale avrebbe sondato la possibilità di ingaggiare il pilota spagnolo della Trackhouse come sostituto di Marc Marquez",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/suggestione-fernandez-ducati-guidotti-ferma-tutto-raul-guida-per-noi-punto-il-resto-sono-solo-rumors",
+   "pubblicato": "2026-12-01T14:26:42+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 20.7,
+   "testate": 2
+  },
+  {
+   "titolo": "Martin in Ducati, Pavesio smentisce: “Jorge e Ogura vogliono affrontare la sfida Yamaha”",
+   "estratto": "Il responsabile progetto MotoGP Yamaha ha smentito le indiscrezioni di mercato che volevano Martin tornare clamorosamente in Ducati al posto di Marquez",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/martin-in-ducati-pavesio-smentisce-jorge-e-ogura-vogliono-affrontare-la-sfida-yamaha",
+   "pubblicato": "2026-12-01T13:53:48+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 10.5,
+   "testate": 1
+  },
+  {
+   "titolo": "Successore Marquez, Pablo Nieto (VR46): “Al 99% rimarremo con Aldeguer e Bulega”",
+   "estratto": "Il team manager della scuderia di Tavullia non si aspetta ribaltoni",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/successore-marquez-ducati-vr46-99-restano-aldeguer-bulega",
+   "pubblicato": "2026-12-01T13:50:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 10.5,
+   "testate": 1
+  },
+  {
+   "titolo": "Bezzecchi risponde via radio al suo capotecnico: “Non male eh?” – VIDEO",
+   "estratto": "La MotoGP sembra pronta a 'copiare' la F1 sotto questo aspetto",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/motogp-copia-f1-ecco-team-radio-anche-dei-piloti-in-moto-bezzecchi-video",
+   "pubblicato": "2026-12-01T13:30:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 10.4,
+   "testate": 1
+  },
+  {
+   "titolo": "La Ferrari chiude ancora una volta un anno con poche certezze ma nuovi record negativi difficili da accettare",
+   "estratto": "Il Mondiale di Formula Uno 2026 sta per concludersi. Non rimane, infatti, che il Gran Premio di Abu Dhabi, ventitreesimo ed ultimo appuntamento del campionato, per dare ufficialmente l’arrivederci…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/la-ferrari-chiude-ancora-una-volta-un-anno-con-poche-certezze-ma-nuovi-record-negativi-difficili-da-accettare/",
+   "pubblicato": "2026-12-01T12:23:42+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 5.2,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | KTM: appare il duct tipo Aprilia per il raffreddamento del motore e cambia la filosofia aero",
+   "estratto": "È iniziata la nuova era della MotoGP: chiuso il capitolo delle moto con motori 1000, si apre il ciclo dell’850 cc con la giornata di test a Valencia, due giorni dopo l’ultima gara del mondiale 2026…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-ktm-appare-il-duct-per-il-raffreddamento-del-motore-dellaprilia-e-cambia-la-filosofia-aero-/10879634/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T12:21:47+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -2.8,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP, Ducati prova a sbloccare Raul Fernandez per il post-Marc Marquez",
+   "estratto": "Mentre si stanno svolgendo gli attesissimi test della MotoGP con le moto in edizione 2027 e, di conseguenza, con tutte le novità a livello di line-up messe in mostra sul tracciato di Valencia, la…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/motogp-ducati-prova-a-sbloccare-raul-fernandez-per-il-post-marc-marquez/",
+   "pubblicato": "2026-12-01T12:04:50+00:00",
+   "tipo": "social",
+   "citazione": true,
+   "punteggio": 33.1,
+   "testate": 3
+  },
+  {
+   "titolo": "Test Valencia 2026, la classifica della mattinata: Aldeguer al top, 3° Bezzecchi",
+   "estratto": "Il pilota Ducati VR46 è stato il più veloce davanti a Raul Fernandez",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-risultati/classifica-mattina-test-valencia-2026-aldeguer-ducati-aprilia-bezzecchi-motogp-motore-850-gomme-pirelli",
+   "pubblicato": "2026-12-01T12:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 13.1,
+   "testate": 3
+  },
+  {
+   "titolo": "I primi giri di Martin in sella alla Yamaha 850 – FOTO",
+   "estratto": "L'ex Aprilia ha iniziato la sua avventura in sella alla M1",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/test-valencia-jorge-martin-debutta-sella-yamaha-850-foto-m1",
+   "pubblicato": "2026-12-01T10:45:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -3.2,
+   "testate": 1
+  },
+  {
+   "titolo": "Quartararo in pista con la Honda 850 – FOTO",
+   "estratto": "Il campione del mondo nel 2021 ha debuttato in sella alla moto della casa dell'ala dorata nei test di Valencia",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/test-valencia-2026-esordio-quartararo-honda-850-foto",
+   "pubblicato": "2026-12-01T10:38:49+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -3.3,
+   "testate": 1
+  },
+  {
+   "titolo": "F1 | Alonso scherza, ma non troppo: \"Alla Dakar avrò una vettura più robusta della AMR26\"",
+   "estratto": "Ormai da tempo Fernando Alonso ha dato il via al conto alla rovescia che lo separa dal termine della stagione 2026 di Formula 1 e avere aderito al progetto Dakar di Aston Martin ha velocizzato un…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-alonso-scherza-ma-non-troppo-alla-dakar-avro-una-vettura-piu-robusta-della-amr26/10879486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T10:33:15+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 11.7,
+   "testate": 2
+  },
+  {
+   "titolo": "Ecco la Ducati 850 di Pedro Acosta – FOTO e VIDEO",
+   "estratto": "Inizia la nuova era per l'ex KTM che raccoglie in Ducati l'eredità di Marc Marquez",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/test-valencia-2026-motogp-ecco-nuova-ducati-850-pedro-acosta-foto",
+   "pubblicato": "2026-12-01T10:30:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 4.7,
+   "testate": 1
+  },
+  {
+   "titolo": "Di Giannantonio, dal giallo all’arancio: l’esordio in KTM – FOTO",
+   "estratto": "Inizia una nuova fase nella carriera del pilota romano, al suo esordio da pilota 'factory' dopo tante stagioni trascorse tra Gresini e VR46",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/di-giannantonio-dal-giallo-arancio-esordio-in-ktm-foto",
+   "pubblicato": "2026-12-01T10:22:46+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 4.7,
+   "testate": 1
+  },
+  {
+   "titolo": "Bagnaia debutta sull’Aprilia 850 – FOTO e VIDEO",
+   "estratto": "Il tre volte iridato inizia la sua nuova avventura dopo otto anni da pilota Ducati",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/test-valencia-motogp-2026-bagnaia-debutta-sella-aprilia-850-foto",
+   "pubblicato": "2026-12-01T10:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 14.6,
+   "testate": 2
+  },
+  {
+   "titolo": "F1 | Ferrari: Vasseur difende il valore di una coppia difficile da gestire",
+   "estratto": "La Ferrari ha conquistato con una gara d'anticipo la certezza aritmetica del secondo posto nella classifica Costruttori. Un risultato che non può essere celebrato come il raggiungimento…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-ferrari-vasseur-difende-il-valore-di-una-coppia-difficile-da-gestire/10879343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T09:45:47+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 9.5,
+   "testate": 1
+  },
+  {
+   "titolo": "Carica Bagnaia al debutto in Aprilia, intona ‘Mi fido di te’ e incita il team: “Ho voglia di fare il cu*o a tutti”",
+   "estratto": "Il campione di Chivasso ha tantissima voglia di fare bene nella sua nuova avventura con la Casa di Noale",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/carica-bagnaia-debutto-aprilia-intona-mi-fido-di-te-incita-team-ho-voglio-fare-culo-a-tutti",
+   "pubblicato": "2026-12-01T09:39:54+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 19.5,
+   "testate": 2
+  },
+  {
+   "titolo": "MotoGP | Il ritiro di Marc Marquez è un vero terremoto: quali ripercussioni avrà?",
+   "estratto": "A quattro giorni dall’annuncio a sorpresa del ritiro di Marc Márquez, che ha colto di sorpresa il mondo intero, il paddock della MotoGP sta gradualmente uscendo dallo stato di shock. Lo stesso vale…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/il-ritiro-di-marc-marquez-un-vero-terremoto-quali-ripercussioni-avra-sulla-motogp/10879402/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T09:21:47+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 14.4,
+   "testate": 2
+  },
+  {
+   "titolo": "MotoGP | Ecco la prima foto dell'Aprilia RS-GP 850cc di Bagnaia",
+   "estratto": "Non sappiamo quali sensazioni stia provando Francesco Bagnaia, ma guardando la sua nuova moto una cosa è certa: il cambiamento totale è iniziato. Poco fa, dal box Aprilia Racing, è uscita la RS-GP…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-ecco-la-prima-foto-dellaprilia-rs-gp-850cc-di-bagnaia/10879573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-01T09:11:16+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 24.4,
+   "testate": 3
+  },
+  {
+   "titolo": "Hamilton, rinnovo al ribasso: nel 2027 guadagnerà 20 milioni di euro in meno. E nel 2028…",
+   "estratto": "Il fatto che la Ferrari non abbia vinto il titolo Costruttori nelle ultime due stagioni impatterà sulle finanze del campione britannico",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/hamilton-rinnovo-al-ribasso-nel-2027-guadagnera-20-milioni-di-euro-in-meno-e-nel-2028",
+   "pubblicato": "2026-12-01T08:54:42+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 4.3,
+   "testate": 1
+  },
   {
    "titolo": "MotoGP, quali sono i cambiamenti regolamentari del 2027? Motori, aerodinamica e pneumatici. Con il paradosso delle regole sportive in senso opposto",
    "estratto": "Il Mondiale di MotoGP 2027 coinciderà con una vera e propria rivoluzione regolamentare. Di fatto, il Gran Premio della Comunità Valenciana ha chiuso un’epoca. Ora, ingegneri e piloti andranno a…",
@@ -10,7 +538,7 @@
    "pubblicato": "2026-12-01T08:15:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.1,
+   "punteggio": -3.9,
    "testate": 1
   },
   {
@@ -22,7 +550,7 @@
    "pubblicato": "2026-12-01T08:00:20+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.9,
+   "punteggio": 4.1,
    "testate": 1
   },
   {
@@ -34,31 +562,43 @@
    "pubblicato": "2026-12-01T08:00:16+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.9,
+   "punteggio": 4.1,
    "testate": 1
   },
   {
-   "titolo": "Test Valencia 2026 in DIRETTA dalle 10:00: il dopo Marquez riparte da… Marquez. Esordio con le 850cc per Bagnaia (Aprilia), Martin (Yamaha) e Quartararo (Honda)",
+   "titolo": "Crollo Ferrari in Qatar: tra asfalto, gomme e sviluppi si cercano risposte",
+   "estratto": "L’asfalto, l’aerodinamica, le gomme: la Ferrari cerca una spiegazione al disastro del Qatar per correggere il tiro nel 2027",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/crollo-ferrari-tra-asfalto-gomme-sviluppi-si-cercano-risposte",
+   "pubblicato": "2026-12-01T08:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 4.1,
+   "testate": 1
+  },
+  {
+   "titolo": "Test Valencia 2026, la cronaca minuto per minuto",
    "estratto": "La cronaca minuto per minuto dei test MotoGP a Valencia: un primo assaggio del 2027 e del dopo Marquez",
    "fonte": "FormulaPassion",
    "serie": "MotoGP",
    "url": "https://www.formulapassion.it/motogp/motogp-live/test-valencia-2026-diretta-parte-dopo-marquez-esordio-850cc-bagnaia-aprilia-martin-yamaha-quartararo-honda",
+   "pubblicato": "2026-12-01T08:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 6.1,
+   "testate": 2
+  },
+  {
+   "titolo": "GP Abu Dhabi 2026: orari Sky/Now e TV8",
+   "estratto": "I dettagli della programmazione televisiva del gran finale di Yas Marina",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-orari/orari-tv-gp-abu-dhabi-2026-yasmarina-televisione-programmazione-diretta-sky-differita-tv8-dove-vederla-ferrari-hamilton-leclerc-sf26",
    "pubblicato": "2026-12-01T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 27.6,
-   "testate": 3
-  },
-  {
-   "titolo": "LIVE MotoGP, Test Valencia 2026 in DIRETTA: Bagnaia debutta con l’Aprilia, Quartararo in Honda, Martin in Yamaha!",
-   "estratto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE Buongiorno amici e amiche di OA Sport, benvenuti alla Diretta Live testuale dei test per la stagione 2027 di MotoGP. Numerose novità attendono il prossimo…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/12/live-motogp-test-valencia-2026-in-diretta-attesa-per-le-moto-2027-bagnaia-debutta-con-laprilia/",
-   "pubblicato": "2026-12-01T06:55:03+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 27.6,
+   "punteggio": 3.8,
    "testate": 3
   },
   {
@@ -70,7 +610,7 @@
    "pubblicato": "2026-11-30T20:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.9,
+   "punteggio": 2.1,
    "testate": 1
   },
   {
@@ -82,19 +622,7 @@
    "pubblicato": "2026-11-30T19:47:46+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 20.8,
-   "testate": 3
-  },
-  {
-   "titolo": "Melandri: “Tutti vogliono la moto di Marquez, ci sono voci su salti mortali di Martin e anche Fernandez vuole provare quella strada lì”",
-   "estratto": "Ducati non ha chiuso la questione oggi, dunque resta aperto qualsiasi scenario",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/clamoroso-melandri-martin-salti-mortali-ducati-fernandez-vuole-provare-quella-strada-marquez",
-   "pubblicato": "2026-11-30T18:50:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 23.6,
+   "punteggio": 7.0,
    "testate": 2
   },
   {
@@ -106,19 +634,7 @@
    "pubblicato": "2026-11-30T18:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.5,
-   "testate": 1
-  },
-  {
-   "titolo": "Successore Marquez, Tardozzi: “Riunioni la prossima settimana, ci sono ‘enne’ nomi, valuteremo pro e contro”",
-   "estratto": "Ducati non ha fretta, restano dunque aperti tutti gli scenari",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/tutto-aperto-dopo-marquez-ducati-tardozzi-ci-sono-enne-idee-valutazioni-borgo-panigale-prossima-settimana",
-   "pubblicato": "2026-11-30T18:30:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 13.5,
+   "punteggio": -3.3,
    "testate": 1
   },
   {
@@ -130,7 +646,7 @@
    "pubblicato": "2026-11-30T18:15:08+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.4,
+   "punteggio": 9.6,
    "testate": 1
   },
   {
@@ -142,7 +658,7 @@
    "pubblicato": "2026-11-30T18:02:30+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.4,
+   "punteggio": 4.6,
    "testate": 1
   },
   {
@@ -154,7 +670,7 @@
    "pubblicato": "2026-11-30T18:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.4,
+   "punteggio": 1.6,
    "testate": 1
   },
   {
@@ -166,7 +682,7 @@
    "pubblicato": "2026-11-30T17:56:30+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.4,
+   "punteggio": 24.6,
    "testate": 3
   },
   {
@@ -178,7 +694,7 @@
    "pubblicato": "2026-11-30T17:45:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.3,
+   "punteggio": 1.5,
    "testate": 1
   },
   {
@@ -190,7 +706,7 @@
    "pubblicato": "2026-11-30T17:34:41+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.3,
+   "punteggio": -3.5,
    "testate": 1
   },
   {
@@ -202,7 +718,7 @@
    "pubblicato": "2026-11-30T17:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.2,
+   "punteggio": 1.4,
    "testate": 1
   },
   {
@@ -214,7 +730,7 @@
    "pubblicato": "2026-11-30T17:20:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 20.2,
+   "punteggio": 16.4,
    "testate": 3
   },
   {
@@ -226,20 +742,8 @@
    "pubblicato": "2026-11-30T17:20:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.2,
+   "punteggio": 6.4,
    "testate": 2
-  },
-  {
-   "titolo": "Ufficiale, Marquez partecipa ai test di Valencia",
-   "estratto": "Marc Marquez saluterà la Ducati disputando i test MotoGP di Valencia, il primo assaggio delle nuove moto 850 cc che esordiranno nel 2027",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/ufficiale-marquez-partecipa-ai-test-di-valencia-ducati-bagnaia-850-cc",
-   "pubblicato": "2026-11-30T17:03:18+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 28.1,
-   "testate": 3
   },
   {
    "titolo": "F1 | Aston Martin in allarme: Stroll ha il mal di schiena e potrebbe debuttare il terzo pilota Crawford",
@@ -250,7 +754,7 @@
    "pubblicato": "2026-11-30T17:01:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.1,
+   "punteggio": -3.7,
    "testate": 1
   },
   {
@@ -262,7 +766,7 @@
    "pubblicato": "2026-11-30T17:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 33.1,
+   "punteggio": 29.3,
    "testate": 3
   },
   {
@@ -274,8 +778,8 @@
    "pubblicato": "2026-11-30T16:58:51+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 20.1,
-   "testate": 3
+   "punteggio": 6.3,
+   "testate": 2
   },
   {
    "titolo": "Francesco Bagnaia sarà ai test di Valencia: via libera dai medici, prima volta con l’Aprilia",
@@ -286,7 +790,7 @@
    "pubblicato": "2026-11-30T16:38:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.0,
+   "punteggio": 24.2,
    "testate": 3
   },
   {
@@ -298,7 +802,7 @@
    "pubblicato": "2026-11-30T16:30:32+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.0,
+   "punteggio": -3.8,
    "testate": 1
   },
   {
@@ -310,7 +814,7 @@
    "pubblicato": "2026-11-30T16:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.0,
+   "punteggio": 1.2,
    "testate": 1
   },
   {
@@ -322,8 +826,8 @@
    "pubblicato": "2026-11-30T16:19:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.0,
-   "testate": 3
+   "punteggio": -5.8,
+   "testate": 2
   },
   {
    "titolo": "Qatar 2026, l’altro podio",
@@ -334,7 +838,7 @@
    "pubblicato": "2026-11-30T16:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.1,
+   "punteggio": -3.9,
    "testate": 1
   },
   {
@@ -346,8 +850,8 @@
    "pubblicato": "2026-11-30T15:58:49+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 19.9,
-   "testate": 3
+   "punteggio": 6.1,
+   "testate": 2
   },
   {
    "titolo": "MotoGP | Ultimo ballo per Marquez: Marc farà il test di Valencia con la Ducati 850cc",
@@ -358,7 +862,7 @@
    "pubblicato": "2026-11-30T15:24:22+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 27.7,
+   "punteggio": 23.9,
    "testate": 3
   },
   {
@@ -370,7 +874,7 @@
    "pubblicato": "2026-11-30T15:06:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 27.6,
+   "punteggio": 23.8,
    "testate": 3
   },
   {
@@ -382,7 +886,7 @@
    "pubblicato": "2026-11-30T15:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.6,
+   "punteggio": 0.8,
    "testate": 1
   },
   {
@@ -394,7 +898,7 @@
    "pubblicato": "2026-11-30T14:54:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.6,
+   "punteggio": 13.8,
    "testate": 2
   },
   {
@@ -406,7 +910,7 @@
    "pubblicato": "2026-11-30T14:43:40+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.6,
+   "punteggio": 0.8,
    "testate": 1
   },
   {
@@ -418,7 +922,7 @@
    "pubblicato": "2026-11-30T14:02:38+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 13.4,
+   "punteggio": 9.6,
    "testate": 1
   },
   {
@@ -430,7 +934,7 @@
    "pubblicato": "2026-11-30T14:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.6,
+   "punteggio": -4.4,
    "testate": 1
   },
   {
@@ -442,7 +946,7 @@
    "pubblicato": "2026-11-30T13:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.1,
+   "punteggio": 0.3,
    "testate": 1
   },
   {
@@ -454,20 +958,8 @@
    "pubblicato": "2026-11-30T12:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.9,
+   "punteggio": 10.1,
    "testate": 2
-  },
-  {
-   "titolo": "Martin: “Non sarò io il successore di Marquez in Ducati, la Yamaha è la moto dei sogni da quando ero piccolo”",
-   "estratto": "Il campione del mondo nel 2024 vuole sfruttare l'inverno per dare al suo corpo il tempo per rigenerarsi",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/martin-non-saro-io-successore-marquez-ducati-sogno-yamaha-da-quando-ero-bambino",
-   "pubblicato": "2026-11-30T12:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 11.9,
-   "testate": 1
   },
   {
    "titolo": "F1 2026 | Ecco gli orari TV di Sky, Now e TV8 del GP di Abu Dhabi",
@@ -478,7 +970,7 @@
    "pubblicato": "2026-11-30T11:58:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.9,
+   "punteggio": 3.1,
    "testate": 3
   },
   {
@@ -490,20 +982,8 @@
    "pubblicato": "2026-11-30T11:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.7,
+   "punteggio": 2.9,
    "testate": 1
-  },
-  {
-   "titolo": "Bagnaia idoneo a correre: potrà debuttare nei test di domani in sella all’Aprilia",
-   "estratto": "Il pilota italiano potrà partecipare a una giornata chiave",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/bagnaia-idoneo-correre-potra-debuttare-aprilia-test-valencia-emorragia-celebrale-rientrata",
-   "pubblicato": "2026-11-30T11:15:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 26.7,
-   "testate": 3
   },
   {
    "titolo": "Hadjar, che sfortuna: la sua Red Bull subisce danni e deve farsi da parte",
@@ -514,20 +994,8 @@
    "pubblicato": "2026-11-30T11:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.4,
+   "punteggio": -5.2,
    "testate": 1
-  },
-  {
-   "titolo": "Test Valencia 2026: il programma e gli orari TV",
-   "estratto": "Tutto quello che c'è da sapere su una giornata chiave",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-orari/orari-tv-test-valencia-2026-850cc-gomme-pirelli-dove-vederli-televisione-programmazione-sky",
-   "pubblicato": "2026-11-30T11:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -3.4,
-   "testate": 2
   },
   {
    "titolo": "Hamilton esausto: \"È una tortura. Perdo peso e sono sfinito. Non vedo l'ora che arrivi il Natale\"",
@@ -538,7 +1006,7 @@
    "pubblicato": "2026-11-30T10:30:24+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.5,
+   "punteggio": 17.7,
    "testate": 2
   },
   {
@@ -550,20 +1018,8 @@
    "pubblicato": "2026-11-30T10:17:57+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.4,
+   "punteggio": 4.6,
    "testate": 2
-  },
-  {
-   "titolo": "È di Martin il miglior sorpasso del 2026: premiata la super partenza nella Sprint di Le Mans",
-   "estratto": "Lo spagnolo ormai ex Aprilia si è tolto una soddisfazione speciale nel Galà di fine stagione a Valencia",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/martin-miglior-sorpasso-2026-premiata-super-partenza-sprint-le-mans",
-   "pubblicato": "2026-11-30T09:50:13+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -1.7,
-   "testate": 1
   },
   {
    "titolo": "MotoGP | Di Giannantonio: \"La Ducati è stata la mia bimba per 5 anni, è stata una relazione di amore e odio\"",
@@ -574,7 +1030,7 @@
    "pubblicato": "2026-11-30T09:27:08+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.2,
+   "punteggio": 7.4,
    "testate": 1
   },
   {
@@ -586,8 +1042,8 @@
    "pubblicato": "2026-11-30T09:00:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 16.1,
-   "testate": 2
+   "punteggio": 2.3,
+   "testate": 1
   },
   {
    "titolo": "Burrasca sugli ordini Ferrari, \"non sono tenuto a...\": cosa è successo tra Hamilton e Leclerc",
@@ -598,7 +1054,7 @@
    "pubblicato": "2026-11-30T08:57:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.1,
+   "punteggio": 17.3,
    "testate": 2
   },
   {
@@ -610,7 +1066,7 @@
    "pubblicato": "2026-11-30T08:56:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 26.1,
+   "punteggio": 22.3,
    "testate": 3
   },
   {
@@ -622,20 +1078,8 @@
    "pubblicato": "2026-11-30T08:24:46+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.0,
+   "punteggio": 9.2,
    "testate": 2
-  },
-  {
-   "titolo": "“Onde evitare” e le altre storie dal Qatar: I Doppiati F1 Podcast – VIDEO",
-   "estratto": "Sventolate le bandiere blu, I Doppiati sono in diretta su YouTube, Spotify e Apple Podcast per commentare il GP del Qatar di F1",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/onde-evitare-e-le-altre-storie-dal-qatar-i-doppiati-f1-podcast-video-ferrari-leclerc-hamilton-antonelli",
-   "pubblicato": "2026-11-30T08:15:00+00:00",
-   "tipo": "intervista",
-   "citazione": true,
-   "punteggio": 3.9,
-   "testate": 1
   },
   {
    "titolo": "Kimi Antonelli in un club esclusivo: solo altri 4 piloti nella storia con 10 vittorie stagionali in F1",
@@ -646,7 +1090,7 @@
    "pubblicato": "2026-11-30T08:13:24+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.9,
+   "punteggio": 2.1,
    "testate": 1
   },
   {
@@ -658,19 +1102,7 @@
    "pubblicato": "2026-11-30T08:02:59+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.9,
-   "testate": 1
-  },
-  {
-   "titolo": "Wolff, che ansia quel duello nei primi giri: “George e Kimi un po’ troppo vicini per i miei gusti”",
-   "estratto": "Il team principal della Mercedes ha commentato la splendida doppietta firmata dalle frecce d'argento in Qatar",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/wolff-che-ansia-quel-duello-nei-primi-giri-george-e-kimi-un-po-troppo-vicini-per-i-miei-gusti",
-   "pubblicato": "2026-11-30T07:48:48+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 2.8,
+   "punteggio": 2.1,
    "testate": 1
   },
   {
@@ -682,20 +1114,8 @@
    "pubblicato": "2026-11-30T07:30:13+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.7,
+   "punteggio": -1.1,
    "testate": 1
-  },
-  {
-   "titolo": "Russell: “Sfortuna? Ormai me l’aspetto…Non avrei voluto che Kimi mi regalasse la vittoria”",
-   "estratto": "L'inglese della Mercedes ha commentato il suo secondo posto finale nel GP del Qatar non senza una punta di amarezza",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/russell-sfortuna-ormai-me-laspetto-non-avrei-voluto-che-kimi-mi-regalasse-la-vittoria",
-   "pubblicato": "2026-11-30T07:25:42+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 12.7,
-   "testate": 2
   },
   {
    "titolo": "F1, la Mercedes di fronte a un bivio. La nuova normativa sulle power unit impone una precisa filosofia politica. Ma quale?",
@@ -706,31 +1126,7 @@
    "pubblicato": "2026-11-30T07:00:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.4,
-   "testate": 1
-  },
-  {
-   "titolo": "GP Abu Dhabi 2026: orari Sky/Now e TV8",
-   "estratto": "I dettagli della programmazione televisiva del gran finale di Yas Marina",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-orari/orari-tv-gp-abu-dhabi-2026-yasmarina-televisione-programmazione-diretta-sky-differita-tv8-dove-vederla-ferrari-hamilton-leclerc-sf26",
-   "pubblicato": "2026-11-30T07:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 5.6,
-   "testate": 3
-  },
-  {
-   "titolo": "Rivola sogna per il 2027: “Bagnaia e Bezzecchi una grandissima coppia. Rivali? Acosta e Quartararo”",
-   "estratto": "Massimo Rivola si sfrega le mani per la coppia Aprilia del 2027, composta da Francesco Bagnaia e Marco Bezzecchi",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/aprilia-rivola-si-sfrega-le-mani-per-il-2027-bagnaia-e-bezzecchi-una-grandissima-coppia-rivali-acosta-e-quartararo-marquez",
-   "pubblicato": "2026-11-30T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 10.6,
+   "punteggio": -6.2,
    "testate": 1
   },
   {
@@ -742,8 +1138,8 @@
    "pubblicato": "2026-11-30T06:00:12+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 25.4,
-   "testate": 3
+   "punteggio": 11.6,
+   "testate": 2
   },
   {
    "titolo": "Kimi X diventa Re Magnanimo",
@@ -754,7 +1150,7 @@
    "pubblicato": "2026-11-30T05:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.2,
+   "punteggio": 1.4,
    "testate": 1
   },
   {
@@ -766,7 +1162,7 @@
    "pubblicato": "2026-11-30T05:00:37+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.1,
+   "punteggio": 1.3,
    "testate": 1
   },
   {
@@ -778,7 +1174,7 @@
    "pubblicato": "2026-11-30T04:05:29+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.9,
+   "punteggio": 1.1,
    "testate": 3
   },
   {
@@ -790,8 +1186,8 @@
    "pubblicato": "2026-11-29T21:32:48+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.3,
-   "testate": 2
+   "punteggio": -3.5,
+   "testate": 1
   },
   {
    "titolo": "Ferrari, la guerra dei poveri in Qatar: ordine di scuderia, Leclerc protesta a suon di “onde” dietro Hamilton",
@@ -802,7 +1198,7 @@
    "pubblicato": "2026-11-29T20:50:05+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 18.1,
+   "punteggio": 14.3,
    "testate": 2
   },
   {
@@ -814,7 +1210,7 @@
    "pubblicato": "2026-11-29T20:29:49+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.0,
+   "punteggio": -0.8,
    "testate": 1
   },
   {
@@ -826,7 +1222,7 @@
    "pubblicato": "2026-11-29T20:06:50+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.1,
+   "punteggio": -3.9,
    "testate": 1
   },
   {
@@ -838,7 +1234,7 @@
    "pubblicato": "2026-11-29T20:03:45+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.9,
+   "punteggio": 14.1,
    "testate": 2
   },
   {
@@ -850,8 +1246,8 @@
    "pubblicato": "2026-11-29T19:50:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 27.8,
-   "testate": 3
+   "punteggio": 14.0,
+   "testate": 2
   },
   {
    "titolo": "Toto Wolff tira le orecchie ad Antonelli: “All’inizio si è esagerato”",
@@ -862,7 +1258,7 @@
    "pubblicato": "2026-11-29T19:32:36+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.8,
+   "punteggio": 4.0,
    "testate": 1
   },
   {
@@ -874,7 +1270,7 @@
    "pubblicato": "2026-11-29T19:32:02+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.2,
+   "punteggio": -4.0,
    "testate": 1
   },
   {
@@ -886,7 +1282,7 @@
    "pubblicato": "2026-11-29T19:19:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.7,
+   "punteggio": 13.9,
    "testate": 2
   },
   {
@@ -898,7 +1294,7 @@
    "pubblicato": "2026-11-29T19:14:34+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.3,
+   "punteggio": -4.1,
    "testate": 1
   },
   {
@@ -910,7 +1306,7 @@
    "pubblicato": "2026-11-29T19:10:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.7,
+   "punteggio": 13.9,
    "testate": 2
   },
   {
@@ -922,7 +1318,7 @@
    "pubblicato": "2026-11-29T19:00:35+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.6,
+   "punteggio": 0.8,
    "testate": 2
   },
   {
@@ -934,7 +1330,7 @@
    "pubblicato": "2026-11-29T18:53:18+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.6,
+   "punteggio": 13.8,
    "testate": 2
   },
   {
@@ -946,7 +1342,7 @@
    "pubblicato": "2026-11-29T18:50:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.6,
+   "punteggio": 3.8,
    "testate": 1
   },
   {
@@ -958,7 +1354,7 @@
    "pubblicato": "2026-11-29T18:38:37+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.5,
+   "punteggio": 13.7,
    "testate": 2
   },
   {
@@ -970,7 +1366,7 @@
    "pubblicato": "2026-11-29T18:15:07+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 27.4,
+   "punteggio": 23.6,
    "testate": 3
   },
   {
@@ -982,8 +1378,8 @@
    "pubblicato": "2026-11-29T18:12:37+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.4,
-   "testate": 2
+   "punteggio": 3.6,
+   "testate": 1
   },
   {
    "titolo": "MotoGP | Marc Marquez potrebbe fare il test di martedì con Ducati insieme ad Acosta",
@@ -994,7 +1390,7 @@
    "pubblicato": "2026-11-29T18:05:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 22.4,
+   "punteggio": 18.6,
    "testate": 3
   },
   {
@@ -1006,8 +1402,8 @@
    "pubblicato": "2026-11-29T17:53:04+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.3,
-   "testate": 2
+   "punteggio": 3.5,
+   "testate": 1
   },
   {
    "titolo": "F1, pagelle GP Qatar 2026: Antonelli Cannibale e uomo squadra, Ferrari comparsa a Lusail",
@@ -1018,8 +1414,8 @@
    "pubblicato": "2026-11-29T17:51:39+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 12.3,
-   "testate": 2
+   "punteggio": -1.5,
+   "testate": 1
   },
   {
    "titolo": "Kimi Antonelli domina il GP del Qatar: vittoria n.10 in stagione! Russell sfortunato, Ferrari anonima",
@@ -1030,8 +1426,8 @@
    "pubblicato": "2026-11-29T17:51:29+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 32.3,
-   "testate": 4
+   "punteggio": 8.5,
+   "testate": 2
   },
   {
    "titolo": "Classifica Mondiale costruttori F1 2026: Mercedes iridata, Ferrari certa del secondo posto",
@@ -1042,403 +1438,7 @@
    "pubblicato": "2026-11-29T17:50:28+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.3,
-   "testate": 2
-  },
-  {
-   "titolo": "Classifica F1, Mondiale piloti 2026: Kimi Antonelli campione, Verstappen vice",
-   "estratto": "Kimi Antonelli aveva già vinto in Messico il Mondiale F1, ed ha chiuso al quarto posto nel GP di Las Vegas, nella seconda gara dopo la conquista del titolo iridato. La gara sul tracciato del Nevada è…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/11/classifica-mondiale-piloti-f1-2026-graduatoria-e-punti/",
-   "pubblicato": "2026-11-29T17:47:51+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 0.3,
-   "testate": 2
-  },
-  {
-   "titolo": "George Russell: “Dispiaciuto per il danno. Kimi voleva cedermi la vittoria? Non avrei accettato”",
-   "estratto": "George Russell si è dovuto accontentare della seconda posizione in occasione del GP del Qatar, atto numero ventidue del Mondiale 2026 di Formula 1 appena concluso sul tracciato di Lusail. Giornata…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/11/george-russell-dispiaciuto-per-il-danno-kimi-voleva-cedermi-la-vittoria-non-avrei-accettato/",
-   "pubblicato": "2026-11-29T17:47:51+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 9.3,
-   "testate": 2
-  },
-  {
-   "titolo": "Kimi Antonelli magnanimo: “Migliore macchina della stagione, stiamo cercando di aiutare Russell”",
-   "estratto": "Si è chiuso con la vittoria di Andrea Kimi Antonelli il Gran Premio del Qatar 2026, penultimo appuntamento del Mondiale F1. Al termine di un weekend nel quale Russell aveva dimostrato di avere…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/11/kimi-antonelli-magnanimo-migliore-macchina-della-stagione-stiamo-cercando-di-aiutare-russell/",
-   "pubblicato": "2026-11-29T17:47:48+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 7.3,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Antonelli vince anche in Qatar davanti a uno sfortunato Russell. Piastri a podio, Hamilton 6° a un minuto",
-   "estratto": "C'era un pronostico difficile da sbagliare prima del via a Lusail: salvo imprevisti, in Qatar sarebbe stata doppietta Mercedes. La superiorità mostrata dalla W17 per tutto il weekend aveva infatti…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-antonelli-vince-anche-in-qatar-davanti-a-uno-sfortunato-russell-piastri-a-podio-hamilton-6-a-un-/10879135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-11-29T17:44:01+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 22.3,
-   "testate": 3
-  },
-  {
-   "titolo": "Antonelli domina anche in Qatar, Russell 2°. Deludono le Ferrari, Hamilton davanti a Leclerc",
-   "estratto": "Doppietta Mercedes a Lusail, terzo Piastri, poi Verstappen, Norris e le due Rosse",
-   "fonte": "Tuttosport",
-   "serie": "F1",
-   "url": "https://www.tuttosport.com/news/formula-1/2026/11/29-152933523/antonelli_domina_anche_in_qatar_russell_2_deludono_le_ferrari_hamilton_davanti_a_leclerc/",
-   "pubblicato": "2026-11-29T17:41:47+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 22.3,
-   "testate": 3
-  },
-  {
-   "titolo": "MotoGP | Bezzecchi: \"Abbiamo raggiunto gli obiettivi, ma oggi mi sarei aspettato di più\"",
-   "estratto": "Marco Bezzecchi e l'Aprilia hanno raggiunto tutti gli obiettivi che inseguivano nella gara conclusiva della MotoGP 2026, a Valencia: il pilota riminese ha chiuso il Mondiale al secondo posto…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp-bezzecchi-abbiamo-raggiunto-gli-obiettivi-ma-oggi-mi-sarei-aspettato-di-piu/10879105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-11-29T17:16:59+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 17.2,
-   "testate": 2
-  },
-  {
-   "titolo": "MotoGP | Raul Fernandez esulta: \"Marquez mi stava pressando come un animale\"",
-   "estratto": "Il vincitore del Gran Premio di Valencia, Raul Fernandez, ha ammesso di aver temuto per il suo vantaggio quando Marc Marquez gli ha lanciato l'attacco nel finale per cercare di vincere la sua ultima…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp-raul-fernandez-esulta-marquez-mi-stava-pressando-come-un-animale/10879102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-11-29T17:05:31+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 9.1,
-   "testate": 2
-  },
-  {
-   "titolo": "Jorge Martin: “L’esperienza in Aprilia mi servirà in futuro, sono stati due anni felici”",
-   "estratto": "Si è chiuso con un quinto posto l’avventura in Aprilia di Jorge Martin. Lo spagnolo ha sofferto durante il Gran Premio di Valencia 2026, ultimo appuntamento del Motomondiale, non riuscendo mai a…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/jorge-martin-lesperienza-in-aprilia-mi-servira-in-futuro-sono-stati-due-anni-felici/",
-   "pubblicato": "2026-11-29T16:32:20+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -1.0,
-   "testate": 1
-  },
-  {
-   "titolo": "Rivola: “Non ho dimenticato Brno e altri casi discutibili”",
-   "estratto": "L'amministratore delegato di Aprilia Racing ha rilasciato dichiarazioni forti ai microfoni di Sky",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/rivola-attacca-arbitraggio-schiaffo-bezzecchi-brno-federazione-prendere-mira-casi-discutibili",
-   "pubblicato": "2026-11-29T15:50:00+00:00",
-   "tipo": "intervista",
-   "citazione": true,
-   "punteggio": 9.8,
-   "testate": 2
-  },
-  {
-   "titolo": "MotoGP | Márquez: \"Il motociclismo mi ha formato e mi ha dato valori che terrò sempre con me\"",
-   "estratto": "In soli tre giorni, la comunità che segue il Mondiale di MotoGP è passata attraverso tutti gli stati d'animo possibili. Dallo stupore del venerdì, quando Marc Márquez ha comunicato il suo addio in…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp-marquez-il-motociclismo-mi-ha-formato-e-mi-ha-dato-valori-che-terro-sempre-con-me/10879077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-11-29T15:48:44+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -1.2,
-   "testate": 1
-  },
-  {
-   "titolo": "Fernandez, è una vittoria storica: “Battere Marquez è stato difficilissimo. Titolo 2027? Devo migliorare ancora…”",
-   "estratto": "Il commento di Raul Fernandez alla vittoria di Valencia, che chiude l'era delle 1000 cc in MotoGP, nel giorno del ritiro di Marc Marquez",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/fernandez-e-una-vittoria-storica-battere-marquez-e-stato-difficilissimo-il-titolo-nel-2027-devo-migliorare-ancora",
-   "pubblicato": "2026-11-29T15:21:01+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 8.7,
-   "testate": 2
-  },
-  {
-   "titolo": "Acosta: “Chiudere sul podio con KTM è bellissimo, il 2027 con le 850 sarà una lotteria”",
-   "estratto": "Il pilota spagnolo saluta la casa austriaca con una top-3",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/acosta-2027-850-sara-lotteria-vedremo-da-martedi-podio-ktm-gp-valencia",
-   "pubblicato": "2026-11-29T15:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 8.6,
-   "testate": 2
-  },
-  {
-   "titolo": "Pedro Acosta: “Contento di aver lasciato qualcosa in KTM. L’anno prossimo sarà una lotteria”",
-   "estratto": "Pedro Acosta ha terminato la stagione con un piazzamento sul podio. L’ex “rookie meraviglia”, prossimo a vestire la tuta della Ducati Ufficiale, si è infatti accomodato in terza posizione al GP di…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/pedro-acosta-contento-di-aver-lasciato-qualcosa-in-ktm-lanno-prossimo-sara-una-lotteria/",
-   "pubblicato": "2026-11-29T14:48:22+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 16.6,
-   "testate": 2
-  },
-  {
-   "titolo": "Marc Marquez saluta la MotoGP: “Felice della decisione presa, c’erano cose che non potevo continuare ad accettare”",
-   "estratto": "Si è conclusa con un secondo posto la carriera in MotoGP di Marc Marquez. Il fuoriclasse spagnolo ha salutato il paddock con una piazza d’onore in un Gran Premio di Valencia 2026 dominato…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/marc-marquez-saluta-la-motogp-felice-della-decisione-presa-cerano-cose-che-non-potevo-continuare-ad-accettare/",
-   "pubblicato": "2026-11-29T14:45:40+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 18.6,
-   "testate": 3
-  },
-  {
-   "titolo": "Marquez: “Sono felice e rilassato, mi sono goduto il weekend al massimo”",
-   "estratto": "Il dieci volte iridato saluta la MotoGP",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-sono-felice-rilassato-mi-sono-goduto-weekend-valencia-motogp-paura-cadere-diplopia",
-   "pubblicato": "2026-11-29T14:45:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -1.4,
-   "testate": 1
-  },
-  {
-   "titolo": "Raul Fernandez festeggia: “Ho tenuto testa a Marquez. Il finale di anno perfetto”",
-   "estratto": "Raul Fernandez non può che festeggiare dopo aver centrato il successo nel Gran Premio della Comunitat Valenciana, ventiduesimo ed ultimo appuntamento del Mondiale di MotoGP 2026. Sul tracciato di…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/raul-fernandez-festeggia-ho-tenuto-testa-a-marquez-il-finale-di-anno-perfetto/",
-   "pubblicato": "2026-11-29T14:44:07+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 8.6,
-   "testate": 2
-  },
-  {
-   "titolo": "Marquez saluta con un 2° posto: “Ho dato tutto, la MotoGP sarà la mia vita”. Il VIDEO della festa a Valencia",
-   "estratto": "Marc Marquez chiude la sua fantastica carriera con il 2° posto di Valencia. Tutti i video della festa per il fuoriclasse spagnolo",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-ritiro-2-posto-ho-dato-tutto-la-motogp-sara-la-mia-vita-il-video-della-festa-a-valencia",
-   "pubblicato": "2026-11-29T14:36:41+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 18.5,
-   "testate": 3
-  },
-  {
-   "titolo": "MotoGP | La RS-GP26 miglior moto di sempre: Aprilia è Campione del Mondo Costruttori 2026",
-   "estratto": "Dopo Portimão, anche Valencia segna un momento storico per la Casa di Noale. Grazie alla vittoria di Raúl Fernández del team Trackhouse al Gran Premio della Comunità Valenciana, Aprilia conquista…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp-la-rs-gp26-miglior-moto-di-sempre-aprilia-e-campione-del-mondo-costruttori-2026/10879053/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-11-29T14:30:09+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 13.5,
-   "testate": 3
-  },
-  {
-   "titolo": "Classifica Mondiale MotoGP 2026: Marquez campione del mondo, Bezzecchi vice",
-   "estratto": "CLASSIFICA MONDIALE MOTOGP 2026 1 Marc Marquez (Ducati) 459 2 Marco Bezzecchi (Aprilia) 419 3 Jorge Martin (Aprilia) 416 4 Pedro Acosta (KTM) 334 5 Ai Ogura (Aprilia) 325 6 Fabio Di Giannantonio…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/classifica-mondiale-motogp-2026-acosta-in-testa-dopo-la-sprint-di-buriram-avvio-in-salita-per-bagnaia-e-bezzecchi/",
-   "pubblicato": "2026-11-29T14:30:08+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 9.5,
-   "testate": 3
-  },
-  {
-   "titolo": "Luigi Dall’Igna commosso: “Viviamo un doppio addio importante. Grazie a Marc e Pecco”",
-   "estratto": "Luigi Dall’Igna direttore tecnico della Ducati, ha un carico di emozioni davvero notevole al termine del Gran Premio della Comunitat Valenciana, ventiduesimo ed ultimo appuntamento del Mondiale di…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/luigi-dalligna-commosso-viviamo-un-doppio-addio-importante-grazie-a-marc-e-pecco/",
-   "pubblicato": "2026-11-29T14:11:23+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 6.4,
-   "testate": 1
-  },
-  {
-   "titolo": "MotoGP | Fernandez regala il Costruttori all'Aprilia a Valencia, Marquez si congeda 2°. Bezzecchi 4° è vice-campione",
-   "estratto": "Il Gran Premio di Valencia 2026 non sarà mai una gara come le altre. Raul Fernandez ha regalato una grande soddisfazione al Trackhouse Racing, conquistando la sua terza vittoria in carriera in…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp--10878990/10878990/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-11-29T14:11:06+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 21.4,
-   "testate": 3
-  },
-  {
-   "titolo": "MotoGP, pagelle GP Valencia 2026: Marquez saluta con un podio, Bezzecchi non incide",
-   "estratto": "PAGELLE GRAN PREMIO COMUNITAT VALENCIANA MOTOGP 2026 Domenica 29 novembre RAUL FERNANDEZ (Aprilia Trackhouse) 10: che vittoria! Nel giorno in cui tutti si aspettavano l’ultimo trionfo di Marc…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/motogp-pagelle-gp-valencia-2026-marquez-saluta-con-un-podio-bezzecchi-non-incide/",
-   "pubblicato": "2026-11-29T14:09:20+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 21.4,
-   "testate": 3
-  },
-  {
-   "titolo": "Rivola: “L’Aprilia RS-GP26 passerà alla storia come la moto migliore e la più veloce di sempre”",
-   "estratto": "La casa di Noale festeggia il Mondiale Costruttori",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/rivola-aprilia-rsgp26-moto-piu-veloce-migliore-di-sempre",
-   "pubblicato": "2026-11-29T14:07:55+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 18.4,
-   "testate": 3
-  },
-  {
-   "titolo": "MotoGP, Raul Fernandez domina a Valencia nell’ultimo giorno di Marquez. Bezzecchi 2° nel Mondiale",
-   "estratto": "Raul Fernandez chiude in bellezza la miglior stagione della carriera e vince di forza il Gran Premio di Valencia, ultimo atto del Mondiale MotoGP 2026. Il pilota spagnolo del team Trackhouse si è…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/motogp-raul-fernandez-domina-a-valencia-nellultimo-giorno-di-marquez-bezzecchi-2-nel-mondiale/",
-   "pubblicato": "2026-11-29T13:59:59+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 21.4,
-   "testate": 3
-  },
-  {
-   "titolo": "Ordine d’arrivo MotoGP, GP Valencia 2026: Fernandez nega a Marquez l’ultima gioia. Bezzecchi e Martin fuori dal podio",
-   "estratto": "Il Motomondiale 2026 ha visto concludersi oggi, domenica 29 novembre, il fine settimana del GP di Valencia, con la consueta gara classica, che si è disputata sulla distanza dei 27 giri del Circuit…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/ordine-darrivo-motogp-gp-valencia-2026-risultati-e-classifica-gara/",
-   "pubblicato": "2026-11-29T13:55:08+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 21.3,
-   "testate": 3
-  },
-  {
-   "titolo": "GP Valencia 2026, ordine di arrivo: Fernandez show nel Marquez day. Marc si ritira con un 2° posto, ad Aprilia il Costruttori",
-   "estratto": "Raul Fernandez batte Marc Marquez nel giorno del suo ritiro. Bezzecchi 4° dietro Acosta, ad Aprilia il Costruttori",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-risultati/classifica-gp-valencia-gara-fernandez-show-ducati-marquez-ritiro-bezzecchi-aprilia-martin-acosta",
-   "pubblicato": "2026-11-29T13:49:48+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 21.3,
-   "testate": 3
-  },
-  {
-   "titolo": "Mondiale Piloti MotoGP 2026 dopo il GP di Valencia, ecco la classifica finale",
-   "estratto": "È finita l'era 1000cc",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-classifiche/mondiale-piloti-motogp-2026-dopo-gp-valencia-classifica-finale-marquez-bezzecchi-martin",
-   "pubblicato": "2026-11-29T13:45:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 1.3,
-   "testate": 3
-  },
-  {
-   "titolo": "LIVE MotoGP, GP Valencia 2026 in DIRETTA: Fernandez nega a Marquez l’ultima vittoria. Bezzecchi fuori dal podio",
-   "estratto": "‍CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 14.50 E’ tutto per questa DIRETTA LIVE. Un saluto dalla redazione di OA Sport. 14.49 Tanti festeggiamenti ora in pista, con Marquez che si concede ai…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/11/live-motogp-gp-valencia-2026-in-diretta-lultima-di-marc-marquez-bezzecchi-per-lasciare-il-segno/",
-   "pubblicato": "2026-11-29T13:44:16+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 21.3,
-   "testate": 3
-  },
-  {
-   "titolo": "Aprilia fa la storia: primo titolo Costruttori in MotoGP. Spezzato il dominio Ducati",
-   "estratto": "La Casa di Noale festeggia a Valencia il successo tra i Costruttori. Il giusto coronamento per una moto, la RS-GP26, che è stata nettamente la migliore",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/aprilia-fa-la-storia-primo-titolo-costruttori-in-motogp-spezzato-il-dominio-ducati",
-   "pubblicato": "2026-11-29T13:43:23+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 11.3,
-   "testate": 2
-  },
-  {
-   "titolo": "F1 | Red Bull: Hadjar sorprende, mentre Verstappen ritrova i vecchi problemi della RB22",
-   "estratto": "La sorpresa è arrivata dal confronto interno, non dal risultato complessivo. La Red Bull monopolizzerà la terza fila dello schieramento di partenza del Gran Premio del Qatar, con Isack Hadjar in…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-red-bull-hadjar-sorprende-mentre-verstappen-ritrova-i-vecchi-problemi-della-rb22/10878961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-11-29T13:30:03+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -6.8,
-   "testate": 1
-  },
-  {
-   "titolo": "GP Valencia 2026: la cronaca della gara",
-   "estratto": "La cronaca giro dopo giro dell'ultima gara del 2026",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-live/diretta-motogp-gp-valencia-2026-last-dance-marc-marquez-ultima-gara-cronaca",
-   "pubblicato": "2026-11-29T13:30:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -6.8,
-   "testate": 1
-  },
-  {
-   "titolo": "Ducati onora Marquez: moto dorata per la “last dance” di Marc",
-   "estratto": "Marc Marquez correrà il GP di Valencia con una livrea dorata approntata dalla Ducati per onorare la sua leggendaria carriera",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/ducati-onora-marquez-moto-dorata-per-la-last-dance-di-marc-livrea-ritiro",
-   "pubblicato": "2026-11-29T12:52:43+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 16.1,
-   "testate": 2
-  },
-  {
-   "titolo": "F1 | GP del Qatar: dai timori della vigilia si è tornati alla normalità del paddock",
-   "estratto": "Un mix di tensione e curiosità ha accompagnato la Formula 1 verso Doha. Da una parte le rassicurazioni arrivate da tutti coloro che, nei rispettivi ruoli, si occupano dell’organizzazione del Gran…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-gp-del-qatar-dai-timori-della-vigilia-si-e-tornati-alla-normalita-del-paddock/10878925/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-11-29T12:00:15+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -7.1,
+   "punteggio": -13.5,
    "testate": 1
   }
  ]

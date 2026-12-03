@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-03T20:24:06+00:00",
+ "generato_il": "2026-12-03T20:30:56+00:00",
  "articoli": [
   {
    "titolo": "Villeneuve: la magia di Gilles al cinema",
@@ -22,7 +22,7 @@
    "pubblicato": "2026-12-03T18:37:10+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.6,
+   "punteggio": 4.5,
    "testate": 1
   },
   {
@@ -34,7 +34,7 @@
    "pubblicato": "2026-12-03T18:15:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 22.5,
+   "punteggio": 22.4,
    "testate": 2
   },
   {
@@ -118,7 +118,7 @@
    "pubblicato": "2026-12-03T16:37:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.9,
+   "punteggio": -1.0,
    "testate": 1
   },
   {
@@ -142,7 +142,7 @@
    "pubblicato": "2026-12-03T16:15:00+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 15.0,
+   "punteggio": 14.9,
    "testate": 1
   },
   {
@@ -190,7 +190,7 @@
    "pubblicato": "2026-12-03T15:24:23+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.8,
+   "punteggio": 21.7,
    "testate": 2
   },
   {
@@ -202,7 +202,7 @@
    "pubblicato": "2026-12-03T15:03:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 16.7,
+   "punteggio": 16.6,
    "testate": 2
   },
   {
@@ -238,7 +238,7 @@
    "pubblicato": "2026-12-03T14:42:05+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 31.6,
+   "punteggio": 31.5,
    "testate": 3
   },
   {
@@ -262,7 +262,7 @@
    "pubblicato": "2026-12-03T14:14:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.5,
+   "punteggio": 21.4,
    "testate": 2
   },
   {
@@ -286,7 +286,7 @@
    "pubblicato": "2026-12-03T12:15:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.0,
+   "punteggio": 5.9,
    "testate": 1
   },
   {
@@ -322,7 +322,7 @@
    "pubblicato": "2026-12-03T11:52:03+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 21.9,
+   "punteggio": 21.8,
    "testate": 2
   },
   {
@@ -514,7 +514,7 @@
    "pubblicato": "2026-12-03T09:30:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.7,
+   "punteggio": -4.8,
    "testate": 2
   },
   {
@@ -622,7 +622,7 @@
    "pubblicato": "2026-12-02T17:49:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.6,
+   "punteggio": -6.7,
    "testate": 1
   },
   {
@@ -634,7 +634,7 @@
    "pubblicato": "2026-12-02T17:00:24+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.2,
+   "punteggio": 13.1,
    "testate": 3
   },
   {
@@ -874,7 +874,7 @@
    "pubblicato": "2026-12-02T07:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.2,
+   "punteggio": -4.3,
    "testate": 1
   },
   {
@@ -946,7 +946,7 @@
    "pubblicato": "2026-12-01T19:54:01+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.9,
+   "punteggio": 0.8,
    "testate": 1
   },
   {
@@ -958,7 +958,7 @@
    "pubblicato": "2026-12-01T18:37:45+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.6,
+   "punteggio": 0.5,
    "testate": 1
   },
   {
@@ -970,7 +970,7 @@
    "pubblicato": "2026-12-01T18:17:32+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.5,
+   "punteggio": 7.4,
    "testate": 3
   },
   {
@@ -1078,7 +1078,7 @@
    "pubblicato": "2026-12-01T16:13:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 15.0,
+   "punteggio": 14.9,
    "testate": 3
   },
   {
@@ -1210,7 +1210,7 @@
    "pubblicato": "2026-12-01T13:53:48+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.6,
+   "punteggio": -0.7,
    "testate": 1
   },
   {
@@ -1306,7 +1306,7 @@
    "pubblicato": "2026-12-01T08:15:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.0,
+   "punteggio": -15.1,
    "testate": 1
   },
   {
@@ -1402,7 +1402,7 @@
    "pubblicato": "2026-11-30T17:01:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -14.8,
+   "punteggio": -14.9,
    "testate": 1
   },
   {
@@ -1426,7 +1426,7 @@
    "pubblicato": "2026-11-30T16:38:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.1,
+   "punteggio": 3.0,
    "testate": 2
   },
   {

@@ -1,18 +1,6 @@
 {
- "generato_il": "2026-12-03T20:44:51+00:00",
+ "generato_il": "2026-12-03T20:46:42+00:00",
  "articoli": [
-  {
-   "titolo": "Villeneuve: la magia di Gilles al cinema",
-   "estratto": "Proiettato in anteprima europea al TFF davanti alla figlia Melanie, il film canadese sulla leggenda della Ferrari è un'opera di alto livello: mai rese così bene le corse automobilistiche (e in…",
-   "fonte": "Tuttosport",
-   "serie": "F1",
-   "url": "https://www.tuttosport.com/news/formula-1/2026/12/03-153017116/villeneuve_la_magia_di_gilles_al_cinema/",
-   "pubblicato": "2026-12-03T20:10:15+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 7.9,
-   "testate": 1
-  },
   {
    "titolo": "Charles Leclerc: “Non voglio rivelare i nostri confronti interni, lavoriamo per essere più competitivi”",
    "estratto": "Un anno lungo, a tratti faticoso, ma che Charles Leclerc vuole chiudere guardando già oltre. Alla vigilia dell’ultimo Gran Premio della stagione, sul tracciato di Yas Marina, il ferrarista si è…",
@@ -442,7 +430,7 @@
    "pubblicato": "2026-12-03T10:33:38+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.5,
+   "punteggio": -2.6,
    "testate": 1
   },
   {
@@ -502,7 +490,7 @@
    "pubblicato": "2026-12-03T09:45:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.7,
+   "punteggio": -2.8,
    "testate": 1
   },
   {
@@ -730,7 +718,7 @@
    "pubblicato": "2026-12-02T14:09:36+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.6,
+   "punteggio": -2.7,
    "testate": 1
   },
   {
@@ -922,7 +910,7 @@
    "pubblicato": "2026-12-01T20:10:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.9,
+   "punteggio": 0.8,
    "testate": 1
   },
   {
@@ -1030,7 +1018,7 @@
    "pubblicato": "2026-12-01T16:58:19+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -7.9,
+   "punteggio": -8.0,
    "testate": 1
   },
   {
@@ -1066,7 +1054,7 @@
    "pubblicato": "2026-12-01T16:34:42+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 15.0,
+   "punteggio": 14.9,
    "testate": 3
   },
   {
@@ -1102,7 +1090,7 @@
    "pubblicato": "2026-12-01T16:09:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.9,
+   "punteggio": 2.8,
    "testate": 3
   },
   {
@@ -1138,7 +1126,7 @@
    "pubblicato": "2026-12-01T15:21:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 9.7,
+   "punteggio": 9.6,
    "testate": 2
   },
   {
@@ -1162,7 +1150,7 @@
    "pubblicato": "2026-12-01T14:57:11+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 9.6,
+   "punteggio": 9.5,
    "testate": 2
   },
   {
@@ -1186,7 +1174,7 @@
    "pubblicato": "2026-12-01T14:34:26+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.5,
+   "punteggio": 4.4,
    "testate": 2
   },
   {
@@ -1258,7 +1246,7 @@
    "pubblicato": "2026-12-01T10:33:15+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.5,
+   "punteggio": 0.4,
    "testate": 2
   },
   {
@@ -1270,7 +1258,7 @@
    "pubblicato": "2026-12-01T09:45:47+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -1.7,
+   "punteggio": -1.8,
    "testate": 1
   },
   {
@@ -1282,7 +1270,7 @@
    "pubblicato": "2026-12-01T09:21:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.2,
+   "punteggio": 3.1,
    "testate": 2
   },
   {
@@ -1440,6 +1428,18 @@
    "citazione": false,
    "punteggio": -15.1,
    "testate": 1
+  },
+  {
+   "titolo": "Su che canale vedere i Test di MotoGP a Valencia: orari, programma, streaming",
+   "estratto": "Il sipario sulla stagione 2026 è appena calato, ma sul circuito Ricardo Tormo di Valencia i motori sono già pronti a riaccendersi. Martedì 1° dicembre, dalle 10:00 alle 17:15, andrà in scena la…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/11/su-che-canale-vedere-i-test-di-motogp-a-valencia-orari-programma-streaming/",
+   "pubblicato": "2026-11-30T16:19:33+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -7.1,
+   "testate": 3
   }
  ]
 }

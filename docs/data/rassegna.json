@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-03T20:30:56+00:00",
+ "generato_il": "2026-12-03T20:35:46+00:00",
  "articoli": [
   {
    "titolo": "Villeneuve: la magia di Gilles al cinema",
@@ -58,7 +58,7 @@
    "pubblicato": "2026-12-03T17:33:35+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.3,
+   "punteggio": 14.2,
    "testate": 2
   },
   {
@@ -70,7 +70,7 @@
    "pubblicato": "2026-12-03T17:10:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 22.2,
+   "punteggio": 22.1,
    "testate": 2
   },
   {
@@ -106,7 +106,7 @@
    "pubblicato": "2026-12-03T16:45:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 22.1,
+   "punteggio": 22.0,
    "testate": 2
   },
   {
@@ -394,7 +394,7 @@
    "pubblicato": "2026-12-03T11:10:26+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 9.7,
+   "punteggio": 9.6,
    "testate": 2
   },
   {
@@ -490,7 +490,7 @@
    "pubblicato": "2026-12-03T09:58:30+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.6,
+   "punteggio": -2.7,
    "testate": 1
   },
   {
@@ -646,7 +646,7 @@
    "pubblicato": "2026-12-02T16:43:04+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.1,
+   "punteggio": 6.0,
    "testate": 1
   },
   {
@@ -670,7 +670,7 @@
    "pubblicato": "2026-12-02T16:21:05+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.0,
+   "punteggio": 5.9,
    "testate": 1
   },
   {
@@ -694,7 +694,7 @@
    "pubblicato": "2026-12-02T15:31:16+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.2,
+   "punteggio": -2.3,
    "testate": 1
   },
   {
@@ -718,7 +718,7 @@
    "pubblicato": "2026-12-02T14:43:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.4,
+   "punteggio": -7.5,
    "testate": 1
   },
   {
@@ -754,7 +754,7 @@
    "pubblicato": "2026-12-02T11:56:45+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -3.1,
+   "punteggio": -3.2,
    "testate": 1
   },
   {
@@ -790,7 +790,7 @@
    "pubblicato": "2026-12-02T10:22:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.5,
+   "punteggio": -0.6,
    "testate": 1
   },
   {
@@ -910,7 +910,7 @@
    "pubblicato": "2026-12-01T21:32:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 1.3,
+   "punteggio": 1.2,
    "testate": 1
   },
   {
@@ -994,7 +994,7 @@
    "pubblicato": "2026-12-01T17:55:37+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.4,
+   "punteggio": 0.3,
    "testate": 1
   },
   {
@@ -1126,7 +1126,7 @@
    "pubblicato": "2026-12-01T15:33:50+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.2,
+   "punteggio": -3.3,
    "testate": 2
   },
   {
@@ -1150,7 +1150,7 @@
    "pubblicato": "2026-12-01T15:07:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.3,
+   "punteggio": -8.4,
    "testate": 1
   },
   {
@@ -1222,7 +1222,7 @@
    "pubblicato": "2026-12-01T12:23:42+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.0,
+   "punteggio": -6.1,
    "testate": 1
   },
   {
@@ -1234,7 +1234,7 @@
    "pubblicato": "2026-12-01T12:21:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -14.0,
+   "punteggio": -14.1,
    "testate": 1
   },
   {
@@ -1294,7 +1294,7 @@
    "pubblicato": "2026-12-01T09:11:16+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.8,
+   "punteggio": -6.9,
    "testate": 1
   },
   {
@@ -1366,7 +1366,7 @@
    "pubblicato": "2026-11-30T17:56:30+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.4,
+   "punteggio": 3.3,
    "testate": 2
   },
   {

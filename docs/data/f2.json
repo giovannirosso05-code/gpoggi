@@ -1,7 +1,7 @@
 {
  "serie": "Formula 2",
  "anno": 2026,
- "aggiornato": "2026-12-05T15:03:47+00:00",
+ "aggiornato": "2026-12-05T23:49:46+00:00",
  "fonte": "https://en.wikipedia.org/wiki/2026_FIA_Formula_2_Championship",
  "licenza": "CC BY-SA 4.0",
  "piloti": [
@@ -9,13 +9,13 @@
    "pos": 1,
    "nome": "Alex Dunne",
    "team": "Rodin Motorsport",
-   "punti": 222.0
+   "punti": 223.0
   },
   {
    "pos": 2,
    "nome": "Nikola Tsolov",
    "team": "Campos Racing",
-   "punti": 219.0
+   "punti": 220.0
   },
   {
    "pos": 3,
@@ -33,7 +33,7 @@
    "pos": 5,
    "nome": "Noel León",
    "team": "Campos Racing",
-   "punti": 163.0
+   "punti": 160.0
   },
   {
    "pos": 6,
@@ -51,7 +51,7 @@
    "pos": 8,
    "nome": "Joshua Dürksen",
    "team": "Invicta Racing",
-   "punti": 104.0
+   "punti": 105.0
   },
   {
    "pos": 9,
@@ -178,17 +178,17 @@
   {
    "pos": 1,
    "team": "Campos Racing",
-   "punti": 382.0
+   "punti": 380.0
   },
   {
    "pos": 2,
    "team": "Rodin Motorsport",
-   "punti": 340.0
+   "punti": 341.0
   },
   {
    "pos": 3,
    "team": "Invicta Racing",
-   "punti": 315.0
+   "punti": 316.0
   },
   {
    "pos": 4,

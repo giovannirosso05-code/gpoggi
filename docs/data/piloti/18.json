@@ -334,6 +334,17 @@
     "pos": null,
     "stato": "RIT"
    }
+  },
+  {
+   "id": 1302,
+   "nome": "Gran Premio di Abu Dhabi",
+   "inizio": "2026-12-04T09:30:00+00:00",
+   "qualifiche": {
+    "pos": 20,
+    "stato": null
+   },
+   "sprint": null,
+   "gara": null
   }
  ],
  "vittorie": 0,

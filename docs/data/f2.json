@@ -1,7 +1,7 @@
 {
  "serie": "Formula 2",
  "anno": 2026,
- "aggiornato": "2026-12-05T05:42:27+00:00",
+ "aggiornato": "2026-12-05T15:03:47+00:00",
  "fonte": "https://en.wikipedia.org/wiki/2026_FIA_Formula_2_Championship",
  "licenza": "CC BY-SA 4.0",
  "piloti": [
@@ -9,13 +9,13 @@
    "pos": 1,
    "nome": "Alex Dunne",
    "team": "Rodin Motorsport",
-   "punti": 219.0
+   "punti": 222.0
   },
   {
    "pos": 2,
    "nome": "Nikola Tsolov",
    "team": "Campos Racing",
-   "punti": 213.0
+   "punti": 219.0
   },
   {
    "pos": 3,
@@ -27,19 +27,19 @@
    "pos": 4,
    "nome": "Gabriele Minì",
    "team": "MP Motorsport",
-   "punti": 175.0
+   "punti": 183.0
   },
   {
    "pos": 5,
    "nome": "Noel León",
    "team": "Campos Racing",
-   "punti": 157.0
+   "punti": 163.0
   },
   {
    "pos": 6,
    "nome": "Dino Beganovic",
    "team": "DAMS Lucas Oil",
-   "punti": 137.0
+   "punti": 147.0
   },
   {
    "pos": 7,
@@ -51,7 +51,7 @@
    "pos": 8,
    "nome": "Joshua Dürksen",
    "team": "Invicta Racing",
-   "punti": 100.0
+   "punti": 104.0
   },
   {
    "pos": 9,
@@ -81,7 +81,7 @@
    "pos": 13,
    "nome": "Oliver Goethe",
    "team": "MP Motorsport",
-   "punti": 55.0
+   "punti": 56.0
   },
   {
    "pos": 14,
@@ -139,19 +139,19 @@
   },
   {
    "pos": 23,
+   "nome": "Freddie Slater",
+   "team": null,
+   "punti": 4.0
+  },
+  {
+   "pos": 24,
    "nome": "Hiyu Yamakoshi",
    "team": null,
    "punti": 2.0
   },
   {
-   "pos": 24,
-   "nome": "Ugo Ugochukwu",
-   "team": null,
-   "punti": 2.0
-  },
-  {
    "pos": 25,
-   "nome": "Freddie Slater",
+   "nome": "Ugo Ugochukwu",
    "team": null,
    "punti": 2.0
   },
@@ -163,6 +163,12 @@
   },
   {
    "pos": 27,
+   "nome": "Tuukka Taponen",
+   "team": null,
+   "punti": 0.0
+  },
+  {
+   "pos": 28,
    "nome": "Nico Pino",
    "team": null,
    "punti": 0.0
@@ -172,27 +178,27 @@
   {
    "pos": 1,
    "team": "Campos Racing",
-   "punti": 370.0
+   "punti": 382.0
   },
   {
    "pos": 2,
    "team": "Rodin Motorsport",
-   "punti": 337.0
+   "punti": 340.0
   },
   {
    "pos": 3,
    "team": "Invicta Racing",
-   "punti": 309.0
+   "punti": 315.0
   },
   {
    "pos": 4,
    "team": "MP Motorsport",
-   "punti": 230.0
+   "punti": 239.0
   },
   {
    "pos": 5,
    "team": "DAMS Lucas Oil",
-   "punti": 174.0
+   "punti": 184.0
   },
   {
    "pos": 6,

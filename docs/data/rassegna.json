@@ -1,29 +1,125 @@
 {
- "generato_il": "2026-12-06T14:19:25+00:00",
+ "generato_il": "2026-12-06T15:00:12+00:00",
  "articoli": [
   {
-   "titolo": "LIVE F1, GP Abu Dhabi 2026 in DIRETTA: quattro piloti in quattro secondi si giocano la vittoria!",
-   "estratto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 50° giro/58 Antonelli non si arrende e resta incollato a Verstappen. 50° giro/58 Vediamo se Verstappen andrà a riprendere anche le due McLaren. Gara pazza…",
+   "titolo": "Classifica Mondiale piloti F1 2026: Kimi Antonelli campione del mondo, vantaggio a tre cifre su Verstappen",
+   "estratto": "Kimi Antonelli ha vinto in Messico il Mondiale F1. Il ventenne bolognese aveva già conquistato matematicamente il titolo da qualche settimana e oggi ha chiuso il campionato con il quarto posto ad Abu…",
    "fonte": "OA Sport",
    "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/live-f1-gp-abu-dhabi-2026-in-diretta-cala-il-sipario-antonelli-vuol-chiudere-in-bellezza-ferrari-spera-nella-rimonta/",
-   "pubblicato": "2026-12-06T14:13:30+00:00",
+   "url": "https://www.oasport.it/2026/12/classifica-mondiale-piloti-f1-2026-graduatoria-e-punti/",
+   "pubblicato": "2026-12-06T14:55:51+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 22.0,
+   "punteggio": 10.0,
    "testate": 2
   },
   {
-   "titolo": "Ordine d’arrivo F1, GP Abu Dhabi 2026: risultati e classifica gara",
+   "titolo": "Classifica Mondiale costruttori F1 2026: Mercedes in trionfo, Ferrari seconda a distanza siderale",
+   "estratto": "La Mercedes ha vinto il Mondiale costruttori di F1 con 734 punti, conquistati da Kimi Antonelli (Campione del Mondo) e George Russell. La scuderia anglotedesca ha trionfato con quasi duecento…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/classifica-mondiale-costruttori-f1-2026-graduatoria-e-punti/",
+   "pubblicato": "2026-12-06T14:55:28+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -0.0,
+   "testate": 1
+  },
+  {
+   "titolo": "Kimi Antonelli chiude in bellezza: “Un anno straordinario. Ora vacanze e testa al 2027 per ripetermi”",
+   "estratto": "Andrea Kimi Antonelli è comunque soddisfatto dopo aver concluso al terzo posto il Gran Premio di Abu Dhabi, ventitreesimo ed ultimo appuntamento del Mondiale di Formula Uno 2026. Sotto le luci dei…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/kimi-antonelli-chiude-in-bellezza-un-anno-straordinario-ora-vacanze-e-testa-al-2027-per-ripetermi/",
+   "pubblicato": "2026-12-06T14:53:20+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 17.0,
+   "testate": 1
+  },
+  {
+   "titolo": "Verstappen trionfa e si commuove ad Abu Dhabi: “Vittoria per mio zio scomparso”. E il pensiero a Lambiase",
+   "estratto": "Una vittoria spettacolare sul filo dei nervi, seguita da un post-gara carico di commozione e retroscena importanti. Max Verstappen ha chiuso la stagione 2026 trionfando sul circuito di Yas Marina al…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/verstappen-trionfa-e-si-commuove-ad-abu-dhabi-vittoria-per-mio-zio-scomparso-e-il-pensiero-a-lambiase/",
+   "pubblicato": "2026-12-06T14:52:50+00:00",
+   "tipo": "social",
+   "citazione": true,
+   "punteggio": 12.0,
+   "testate": 1
+  },
+  {
+   "titolo": "Ordine d’arrivo F1, GP Abu Dhabi 2026: Verstappen vince in volata, 3° Antonelli. Ferrari spettatrice",
    "estratto": "Oggi è andato in scena il GP di Abu Dhabi 2026, tappa del Mondiale F1 che si è disputata sul tracciato della località emiratina. I piloti si sono fronteggiati a viso aperto su un circuito di ultima…",
    "fonte": "OA Sport",
    "serie": "F1",
    "url": "https://www.oasport.it/2026/12/ordine-darrivo-f1-gp-abu-dhabi-2026-risultati-e-classifica-gara/",
-   "pubblicato": "2026-12-06T14:12:31+00:00",
+   "pubblicato": "2026-12-06T14:51:31+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.0,
+   "punteggio": 42.0,
+   "testate": 4
+  },
+  {
+   "titolo": "F1, Max Verstappen vince il GP di Abu Dhabi con sorpassi da fenomeno. Podio con rimpianti per Antonelli",
+   "estratto": "Al termine di una delle gare più combattute e spettacolari dell’intera stagione Max Verstappen si inventa un ultimo stint devastante e vince quasi in volata il Gran Premio di Abu Dhabi, tappa…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/f1-max-verstappen-vince-il-gp-di-abu-dhabi-con-sorpassi-da-fenomeno-podio-con-rimpianti-per-antonelli/",
+   "pubblicato": "2026-12-06T14:51:13+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 32.0,
+   "testate": 3
+  },
+  {
+   "titolo": "F1 | Il capolavoro di Max: vince in rimonta ad Abu Dhabi con una magia. Piastri e Kimi a podio",
+   "estratto": "Max Verstappen ha fatto un capolavoro. Il Mondiale di Formula 1 si chiude nel modo più spettacolare possibile, pur non essendoci quasi nulla in palio. Quella di Max è stata una gara dai tre volti, lo…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-il-capolavoro-di-max-vince-in-rimonta-ad-abu-dhabi-con-una-magia-piastri-e-kimi-a-podio/10880990/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-06T14:51:08+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 14.0,
    "testate": 2
+  },
+  {
+   "titolo": "Oscar Piastri: “Volevo la vittoria, ma questa è stata la mia migliore gara della stagione”",
+   "estratto": "Oscar Piastri si è dovuto accontentare della seconda posizione al GP di Abu Dhabi, atto finale del Campionato Mondiale 2026 di Formula 1 appena andato in archivio presso il tracciato di Yas Marina…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/f1-oscar-piastri-volevo-la-vittoria-ma-questa-e-stata-la-mia-migliore-gara-della-stagione/",
+   "pubblicato": "2026-12-06T14:44:57+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 8.9,
+   "testate": 1
+  },
+  {
+   "titolo": "LIVE F1, GP Abu Dhabi 2026 in DIRETTA: capolavoro di Verstappen, da 4° a 1° negli ultimi 9 giri. Antonelli sul podio",
+   "estratto": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE L’ORDINE D’ARRIVO DELLA GARA 15.43 Grazie per averci seguito, amici di OA Sport, e buon proseguimento di serata. Un saluto sportivo. 15.42 Potrebbe…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/live-f1-gp-abu-dhabi-2026-in-diretta-cala-il-sipario-antonelli-vuol-chiudere-in-bellezza-ferrari-spera-nella-rimonta/",
+   "pubblicato": "2026-12-06T14:43:30+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 31.9,
+   "testate": 3
+  },
+  {
+   "titolo": "Albo d’Oro GP Abu Dhabi",
+   "estratto": "Tutti i piloti e le vetture che hanno vinto a Yas Marina",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-albo-doro/f1-albo-doro-gp-abu-dhabi",
+   "pubblicato": "2026-12-06T14:31:49+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.9,
+   "testate": 1
   },
   {
    "titolo": "MotoGP, Jorge Martin sotto i ferri: rimosse placche da spalla e polso destro",
@@ -34,7 +130,7 @@
    "pubblicato": "2026-12-06T13:36:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.8,
+   "punteggio": 13.6,
    "testate": 2
   },
   {
@@ -46,7 +142,7 @@
    "pubblicato": "2026-12-06T13:30:50+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.2,
+   "punteggio": -8.4,
    "testate": 1
   },
   {
@@ -58,19 +154,19 @@
    "pubblicato": "2026-12-06T12:58:27+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 23.7,
+   "punteggio": 23.5,
    "testate": 3
   },
   {
-   "titolo": "F1 GP Abu Dhabi 2026, Gara: La McLaren vola con una tattica a una sosta, beffati tutti gli altri? – DIRETTA",
+   "titolo": "F1 GP Abu Dhabi 2026, Gara: Piastri difende la vetta, Verstappen e Antonelli ci provano! – DIRETTA",
    "estratto": "La cronaca live minuto per minuto del Gran Premio a Yas Marina, 23° e ultimo appuntamento della stagione 2026 di Formula 1",
    "fonte": "FormulaPassion",
    "serie": "F1",
    "url": "https://www.formulapassion.it/f1/f1-live/diretta-f1-gp-abu-dhabi-2026-yas-marina-gara-aggiornamenti-ferrari-leclerc-hamilton-antonelli-verstappen",
    "pubblicato": "2026-12-06T12:45:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 13.6,
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 26.4,
    "testate": 2
   },
   {
@@ -82,7 +178,7 @@
    "pubblicato": "2026-12-06T12:11:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.5,
+   "punteggio": 11.3,
    "testate": 1
   },
   {
@@ -94,7 +190,7 @@
    "pubblicato": "2026-12-06T11:37:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.3,
+   "punteggio": 3.2,
    "testate": 1
   },
   {
@@ -106,7 +202,7 @@
    "pubblicato": "2026-12-06T11:05:04+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 18.2,
+   "punteggio": 18.0,
    "testate": 2
   },
   {
@@ -118,7 +214,7 @@
    "pubblicato": "2026-12-06T11:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.2,
+   "punteggio": 8.0,
    "testate": 1
   },
   {
@@ -130,7 +226,7 @@
    "pubblicato": "2026-12-06T10:42:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 23.1,
+   "punteggio": 22.9,
    "testate": 3
   },
   {
@@ -142,7 +238,7 @@
    "pubblicato": "2026-12-06T10:35:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 23.1,
+   "punteggio": 22.9,
    "testate": 3
   },
   {
@@ -154,7 +250,7 @@
    "pubblicato": "2026-12-06T10:25:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.0,
+   "punteggio": 10.9,
    "testate": 1
   },
   {
@@ -166,7 +262,7 @@
    "pubblicato": "2026-12-06T10:09:25+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.0,
+   "punteggio": 7.8,
    "testate": 1
   },
   {
@@ -178,7 +274,7 @@
    "pubblicato": "2026-12-06T09:59:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.9,
+   "punteggio": 2.7,
    "testate": 1
   },
   {
@@ -190,7 +286,7 @@
    "pubblicato": "2026-12-06T09:36:28+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 8.8,
+   "punteggio": 8.7,
    "testate": 1
   },
   {
@@ -202,7 +298,7 @@
    "pubblicato": "2026-12-06T09:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.8,
+   "punteggio": 7.6,
    "testate": 1
   },
   {
@@ -214,19 +310,7 @@
    "pubblicato": "2026-12-06T08:43:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.6,
-   "testate": 1
-  },
-  {
-   "titolo": "Hadjar: “Pole dolcissima. Vincere? Ho dietro Mercedes e Max, loro hanno esperienza. Ma voglio divertirmi”",
-   "estratto": "Il francese della Red Bull ha conquistato a sorpresa ad Abu Dhabi la sua prima pole position in carriera",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/hadjar-la-prima-pole-e-dolcissima-vincere-ho-dietro-mercedes-e-max-loro-hanno-esperienza-ma-voglio-divertirmi",
-   "pubblicato": "2026-12-06T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 7.2,
+   "punteggio": 2.4,
    "testate": 1
   },
   {
@@ -238,7 +322,19 @@
    "pubblicato": "2026-12-06T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.8,
+   "punteggio": -10.0,
+   "testate": 1
+  },
+  {
+   "titolo": "Hadjar: “Pole dolcissima. Vincere? Ho dietro Mercedes e Max, loro hanno esperienza. Ma voglio divertirmi”",
+   "estratto": "Il francese della Red Bull ha conquistato a sorpresa ad Abu Dhabi la sua prima pole position in carriera",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/hadjar-la-prima-pole-e-dolcissima-vincere-ho-dietro-mercedes-e-max-loro-hanno-esperienza-ma-voglio-divertirmi",
+   "pubblicato": "2026-12-06T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.0,
    "testate": 1
   },
   {
@@ -250,7 +346,7 @@
    "pubblicato": "2026-12-06T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.8,
+   "punteggio": -5.0,
    "testate": 1
   },
   {
@@ -262,7 +358,7 @@
    "pubblicato": "2026-12-06T07:00:00+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 10.2,
+   "punteggio": 10.0,
    "testate": 1
   },
   {
@@ -274,7 +370,7 @@
    "pubblicato": "2026-12-06T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.2,
+   "punteggio": 7.0,
    "testate": 1
   },
   {
@@ -286,7 +382,7 @@
    "pubblicato": "2026-12-06T06:56:19+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 25.2,
+   "punteggio": 25.0,
    "testate": 2
   },
   {
@@ -298,7 +394,7 @@
    "pubblicato": "2026-12-06T06:10:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.0,
+   "punteggio": 9.8,
    "testate": 3
   },
   {
@@ -310,7 +406,7 @@
    "pubblicato": "2026-12-06T06:10:07+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.0,
+   "punteggio": 9.8,
    "testate": 3
   },
   {
@@ -322,7 +418,7 @@
    "pubblicato": "2026-12-06T06:00:29+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.9,
+   "punteggio": 11.8,
    "testate": 2
   },
   {
@@ -334,7 +430,7 @@
    "pubblicato": "2026-12-06T05:54:53+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 27.9,
+   "punteggio": 27.7,
    "testate": 4
   },
   {
@@ -346,7 +442,7 @@
    "pubblicato": "2026-12-06T05:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 19.7,
+   "punteggio": 19.5,
    "testate": 2
   },
   {
@@ -358,7 +454,7 @@
    "pubblicato": "2026-12-05T19:43:19+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 42.3,
+   "punteggio": 42.2,
    "testate": 4
   },
   {
@@ -370,7 +466,7 @@
    "pubblicato": "2026-12-05T18:36:20+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.1,
+   "punteggio": 6.9,
    "testate": 1
   },
   {
@@ -382,7 +478,7 @@
    "pubblicato": "2026-12-05T18:25:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 32.0,
+   "punteggio": 31.9,
    "testate": 3
   },
   {
@@ -394,7 +490,7 @@
    "pubblicato": "2026-12-05T18:21:41+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 37.0,
+   "punteggio": 36.8,
    "testate": 4
   },
   {
@@ -406,7 +502,7 @@
    "pubblicato": "2026-12-05T18:16:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.0,
+   "punteggio": 11.8,
    "testate": 1
   },
   {
@@ -418,7 +514,7 @@
    "pubblicato": "2026-12-05T17:50:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.9,
+   "punteggio": 11.7,
    "testate": 1
   },
   {
@@ -430,8 +526,8 @@
    "pubblicato": "2026-12-05T17:49:40+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 16.9,
-   "testate": 2
+   "punteggio": 6.7,
+   "testate": 1
   },
   {
    "titolo": "Pole Hadjar, Hamilton punge Marko: “Adesso che si sono liberati del vecchio…”",
@@ -442,7 +538,7 @@
    "pubblicato": "2026-12-05T17:42:37+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 23.8,
+   "punteggio": 23.7,
    "testate": 3
   },
   {
@@ -454,7 +550,7 @@
    "pubblicato": "2026-12-05T17:28:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.8,
+   "punteggio": 3.6,
    "testate": 1
   },
   {
@@ -466,7 +562,7 @@
    "pubblicato": "2026-12-05T17:13:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.7,
+   "punteggio": 8.6,
    "testate": 2
   },
   {
@@ -478,7 +574,7 @@
    "pubblicato": "2026-12-05T17:08:09+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.3,
+   "punteggio": -1.5,
    "testate": 1
   },
   {
@@ -490,7 +586,7 @@
    "pubblicato": "2026-12-05T17:05:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.7,
+   "punteggio": 11.5,
    "testate": 1
   },
   {
@@ -502,7 +598,7 @@
    "pubblicato": "2026-12-05T17:04:24+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.7,
+   "punteggio": 3.5,
    "testate": 1
   },
   {
@@ -514,7 +610,7 @@
    "pubblicato": "2026-12-05T16:59:07+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 33.7,
+   "punteggio": 33.5,
    "testate": 4
   },
   {
@@ -526,7 +622,7 @@
    "pubblicato": "2026-12-05T16:55:59+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.7,
+   "punteggio": 3.5,
    "testate": 1
   },
   {
@@ -538,7 +634,7 @@
    "pubblicato": "2026-12-05T16:45:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.6,
+   "punteggio": 11.4,
    "testate": 1
   },
   {
@@ -550,7 +646,7 @@
    "pubblicato": "2026-12-05T16:31:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.5,
+   "punteggio": 11.4,
    "testate": 1
   },
   {
@@ -562,7 +658,7 @@
    "pubblicato": "2026-12-05T16:28:11+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.5,
+   "punteggio": 3.4,
    "testate": 1
   },
   {
@@ -574,7 +670,7 @@
    "pubblicato": "2026-12-05T16:21:33+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 31.5,
+   "punteggio": 31.3,
    "testate": 3
   },
   {
@@ -586,7 +682,7 @@
    "pubblicato": "2026-12-05T16:15:20+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.5,
+   "punteggio": 3.3,
    "testate": 1
   },
   {
@@ -598,7 +694,7 @@
    "pubblicato": "2026-12-05T16:14:42+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.5,
+   "punteggio": 11.3,
    "testate": 1
   },
   {
@@ -610,7 +706,7 @@
    "pubblicato": "2026-12-05T16:14:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.5,
+   "punteggio": -8.7,
    "testate": 1
   },
   {
@@ -622,31 +718,7 @@
    "pubblicato": "2026-12-05T16:12:09+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.5,
-   "testate": 1
-  },
-  {
-   "titolo": "Diego Ioverno: “Non possiamo essere soddisfatti, podio difficile ma proveremo ad approfittare di ogni occasione”",
-   "estratto": "Una qualifica chiusa in terza e quarta fila non può lasciare il sorriso in casa Ferrari, ma i segnali di ripresa rispetto a un venerdì complicato offrono almeno una base su cui provare a costruire la…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/diego-ioverno-non-possiamo-essere-soddisfatti-podio-difficile-ma-proveremo-ad-approfittare-di-ogni-occasione/",
-   "pubblicato": "2026-12-05T15:57:39+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 21.4,
-   "testate": 2
-  },
-  {
-   "titolo": "F1, Kimi Antonelli sfiora la magia. Assetto diverso da Russell, la zampata all’ultimo giro",
-   "estratto": "Si chiude con la sorprendente pole position di Isack Hadjar la qualifica del Gran Premio di Abu Dhabi 2026, ultimo round stagionale del Mondiale di Formula Uno. Il francese della Red Bull si è…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/f1-kimi-antonelli-sfiora-la-magia-assetto-diverso-da-russell-la-zampata-allultimo-giro/",
-   "pubblicato": "2026-12-05T15:52:44+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 6.4,
+   "punteggio": 3.3,
    "testate": 1
   },
   {
@@ -658,7 +730,7 @@
    "pubblicato": "2026-12-05T15:50:12+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.4,
+   "punteggio": 3.2,
    "testate": 1
   },
   {
@@ -670,68 +742,8 @@
    "pubblicato": "2026-12-05T15:50:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.4,
-   "testate": 2
-  },
-  {
-   "titolo": "Antonelli firma la prima fila con la Mercedes “Frankenstein” e batte Russell",
-   "estratto": "Con entrambi i titoli mondiali già al sicuro in bacheca, la Mercedes ha trasformato l’ultimo appuntamento stagionale in un banco di prova a cielo aperto in vista del 2027. Le qualifiche di Yas Marina…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/antonelli-firma-la-prima-fila-con-la-mercedes-frankenstein-e-batte-russell/",
-   "pubblicato": "2026-12-05T15:46:49+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 21.4,
-   "testate": 2
-  },
-  {
-   "titolo": "Charles Leclerc amaro: “Non la mia giornata migliore, domani speriamo in una sorpresa”",
-   "estratto": "Non ha grossi motivi per sorridere Charles Leclerc al termine delle qualifiche del Gran Premio di Abu Dhabi, ventitreesimo ed ultimo appuntamento del Mondiale di Formula Uno 2026. Sul tracciato di…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/charles-leclerc-amaro-non-la-mia-giornata-migliore-domani-non-sara-facile/",
-   "pubblicato": "2026-12-05T15:46:06+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.4,
+   "punteggio": 11.2,
    "testate": 1
-  },
-  {
-   "titolo": "Isack Hadjar: “Bello fare la pole nell’ultimo tentativo della stagione, non credevo ci sarei riuscito”",
-   "estratto": "È una giornata speciale per Isack Hadjar che a Yas Marina ha conquistato la prima pole position in carriera. Il francese è stato il grande protagonista delle qualifiche del Gran Premio di Abu Dhabi…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/isack-hadjar-bello-fare-la-pole-nellultimo-tentativo-della-stagione-non-credevo-ci-sarei-riuscito/",
-   "pubblicato": "2026-12-05T15:35:11+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.3,
-   "testate": 1
-  },
-  {
-   "titolo": "A che ora la gara di F1 su TV8, GP Abu Dhabi 2026: programma in chiaro",
-   "estratto": "Alla vigilia dell’ultima tappa del Mondiale 2026 di F1 resta da assegnare il terzo posto sia nella classifica piloti che nella graduatoria costruttori: nella prima sono in corsa Russell, Hamilton e…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/a-che-ora-la-gara-di-f1-su-tv8-gp-abu-dhabi-2026-programma-in-chiaro/",
-   "pubblicato": "2026-12-05T15:30:28+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 6.3,
-   "testate": 3
-  },
-  {
-   "titolo": "Hadjar in pole ad Abu Dhabi: “A un certo punto dell’anno avevo smesso di crederci”",
-   "estratto": "Strepitose Qualifiche da parte del pilota francese a Yas Marina",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/hadjar-pole-position-abu-dhabi-avevo-smesso-crederci-redbull-record-prost",
-   "pubblicato": "2026-12-05T15:30:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 23.3,
-   "testate": 3
   },
   {
    "titolo": "Hadjar beffa Antonelli, è in pole position ad Abu Dhabi. Male le Ferrari, Hamilton davanti a Leclerc",
@@ -742,7 +754,7 @@
    "pubblicato": "2026-12-05T15:28:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 36.3,
+   "punteggio": 36.1,
    "testate": 4
   },
   {
@@ -754,7 +766,7 @@
    "pubblicato": "2026-12-05T15:21:43+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 36.3,
+   "punteggio": 36.1,
    "testate": 4
   },
   {
@@ -766,7 +778,7 @@
    "pubblicato": "2026-12-05T14:22:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.0,
+   "punteggio": 5.8,
    "testate": 1
   },
   {
@@ -778,7 +790,7 @@
    "pubblicato": "2026-12-05T14:06:13+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.1,
+   "punteggio": -2.2,
    "testate": 1
   },
   {
@@ -790,7 +802,7 @@
    "pubblicato": "2026-12-05T11:46:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 25.4,
+   "punteggio": 25.2,
    "testate": 3
   },
   {
@@ -802,7 +814,7 @@
    "pubblicato": "2026-12-05T11:15:51+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.2,
+   "punteggio": 2.1,
    "testate": 1
   },
   {
@@ -814,7 +826,7 @@
    "pubblicato": "2026-12-05T10:31:42+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.1,
+   "punteggio": 4.9,
    "testate": 1
   },
   {
@@ -826,7 +838,7 @@
    "pubblicato": "2026-12-05T09:41:34+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.2,
+   "punteggio": -3.3,
    "testate": 1
   },
   {
@@ -838,7 +850,7 @@
    "pubblicato": "2026-12-05T09:22:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.8,
+   "punteggio": 6.6,
    "testate": 2
   },
   {
@@ -850,7 +862,7 @@
    "pubblicato": "2026-12-05T08:51:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.4,
+   "punteggio": -3.5,
    "testate": 1
   },
   {
@@ -862,7 +874,7 @@
    "pubblicato": "2026-12-05T08:32:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.6,
+   "punteggio": 11.4,
    "testate": 2
   },
   {
@@ -874,7 +886,7 @@
    "pubblicato": "2026-12-05T08:24:54+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 19.5,
+   "punteggio": 19.4,
    "testate": 2
   },
   {
@@ -886,7 +898,7 @@
    "pubblicato": "2026-12-05T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 1.2,
+   "punteggio": 1.0,
    "testate": 1
   },
   {
@@ -898,7 +910,7 @@
    "pubblicato": "2026-12-04T17:40:36+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 20.8,
+   "punteggio": 20.7,
    "testate": 3
   },
   {
@@ -910,7 +922,7 @@
    "pubblicato": "2026-12-04T17:32:37+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.8,
+   "punteggio": 5.6,
    "testate": 1
   },
   {
@@ -922,7 +934,7 @@
    "pubblicato": "2026-12-04T17:16:08+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.7,
+   "punteggio": 0.6,
    "testate": 1
   },
   {
@@ -934,7 +946,7 @@
    "pubblicato": "2026-12-04T17:05:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.7,
+   "punteggio": 10.5,
    "testate": 2
   },
   {
@@ -946,7 +958,7 @@
    "pubblicato": "2026-12-04T16:54:52+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.6,
+   "punteggio": 5.5,
    "testate": 1
   },
   {
@@ -958,7 +970,7 @@
    "pubblicato": "2026-12-04T16:43:27+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.4,
+   "punteggio": -7.6,
    "testate": 1
   },
   {
@@ -970,7 +982,7 @@
    "pubblicato": "2026-12-04T16:37:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.4,
+   "punteggio": -1.6,
    "testate": 2
   },
   {
@@ -982,7 +994,7 @@
    "pubblicato": "2026-12-04T16:25:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.5,
+   "punteggio": -2.6,
    "testate": 1
   },
   {
@@ -994,7 +1006,7 @@
    "pubblicato": "2026-12-04T15:53:42+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.4,
+   "punteggio": 5.2,
    "testate": 1
   },
   {
@@ -1006,7 +1018,7 @@
    "pubblicato": "2026-12-04T15:23:32+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 18.3,
+   "punteggio": 18.1,
    "testate": 3
   },
   {
@@ -1018,7 +1030,7 @@
    "pubblicato": "2026-12-04T14:05:53+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.9,
+   "punteggio": 9.8,
    "testate": 2
   },
   {
@@ -1030,7 +1042,7 @@
    "pubblicato": "2026-12-04T12:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.5,
+   "punteggio": 9.4,
    "testate": 2
   },
   {
@@ -1042,7 +1054,7 @@
    "pubblicato": "2026-12-04T11:53:50+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.6,
+   "punteggio": -0.8,
    "testate": 1
   },
   {
@@ -1054,7 +1066,7 @@
    "pubblicato": "2026-12-04T10:43:26+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.1,
+   "punteggio": 8.9,
    "testate": 2
   },
   {
@@ -1066,7 +1078,7 @@
    "pubblicato": "2026-12-04T08:40:20+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.6,
+   "punteggio": 8.4,
    "testate": 2
   },
   {
@@ -1078,7 +1090,7 @@
    "pubblicato": "2026-12-04T08:17:28+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.5,
+   "punteggio": -9.7,
    "testate": 1
   },
   {
@@ -1090,7 +1102,7 @@
    "pubblicato": "2026-12-04T07:58:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.6,
+   "punteggio": -1.8,
    "testate": 1
   },
   {
@@ -1102,7 +1114,7 @@
    "pubblicato": "2026-12-04T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.8,
+   "punteggio": -5.0,
    "testate": 1
   },
   {
@@ -1114,7 +1126,7 @@
    "pubblicato": "2026-12-04T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.2,
+   "punteggio": 3.0,
    "testate": 1
   },
   {
@@ -1126,19 +1138,7 @@
    "pubblicato": "2026-12-03T20:10:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.5,
-   "testate": 1
-  },
-  {
-   "titolo": "Norris: \"Ho perso il titolo, ma è stata la mia migliore stagione in F1\"",
-   "estratto": "Dodici mesi fa Lando Norris si apprestava a vivere il weekend più importante della sua carriera. Oggi, nello stesso paddock di Yas Marina, il pilota della McLaren si prepara a disputare l’ultima gara…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/norris-ho-perso-il-titolo-ma-e-stata-la-mia-migliore-stagione-in-f1/10880175/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-03T17:33:35+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -12.2,
+   "punteggio": -8.7,
    "testate": 1
   },
   {
@@ -1150,7 +1150,7 @@
    "pubblicato": "2026-12-03T17:10:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.7,
+   "punteggio": 5.5,
    "testate": 2
   },
   {
@@ -1162,7 +1162,7 @@
    "pubblicato": "2026-12-03T16:45:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.6,
+   "punteggio": 5.4,
    "testate": 2
   },
   {
@@ -1174,7 +1174,7 @@
    "pubblicato": "2026-12-03T16:15:00+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": -1.5,
+   "punteggio": -1.7,
    "testate": 1
   },
   {
@@ -1186,7 +1186,7 @@
    "pubblicato": "2026-12-03T15:44:31+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.4,
+   "punteggio": 15.2,
    "testate": 3
   },
   {
@@ -1198,7 +1198,7 @@
    "pubblicato": "2026-12-03T14:42:05+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.1,
+   "punteggio": 14.9,
    "testate": 3
   },
   {
@@ -1210,7 +1210,7 @@
    "pubblicato": "2026-12-03T14:35:39+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.9,
+   "punteggio": -10.1,
    "testate": 1
   },
   {
@@ -1222,7 +1222,7 @@
    "pubblicato": "2026-12-03T11:42:13+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.7,
+   "punteggio": -5.8,
    "testate": 1
   },
   {
@@ -1234,7 +1234,7 @@
    "pubblicato": "2026-12-03T11:22:59+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -13.7,
+   "punteggio": -13.9,
    "testate": 1
   },
   {
@@ -1246,7 +1246,7 @@
    "pubblicato": "2026-12-03T09:45:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -19.1,
+   "punteggio": -19.3,
    "testate": 1
   },
   {
@@ -1258,7 +1258,7 @@
    "pubblicato": "2026-12-02T18:06:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -18.1,
+   "punteggio": -18.2,
    "testate": 1
   },
   {
@@ -1270,7 +1270,7 @@
    "pubblicato": "2026-12-02T17:00:24+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -23.3,
+   "punteggio": -23.5,
    "testate": 1
   },
   {
@@ -1282,7 +1282,7 @@
    "pubblicato": "2026-12-02T16:21:05+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -10.5,
+   "punteggio": -10.7,
    "testate": 1
   },
   {
@@ -1294,7 +1294,7 @@
    "pubblicato": "2026-12-02T16:01:57+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.6,
+   "punteggio": -8.7,
    "testate": 2
   },
   {
@@ -1306,7 +1306,7 @@
    "pubblicato": "2026-12-02T12:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.6,
+   "punteggio": -11.8,
    "testate": 1
   },
   {
@@ -1318,7 +1318,7 @@
    "pubblicato": "2026-12-02T11:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -19.8,
+   "punteggio": -20.0,
    "testate": 1
   },
   {
@@ -1330,7 +1330,7 @@
    "pubblicato": "2026-12-02T10:30:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.0,
+   "punteggio": -2.1,
    "testate": 2
   },
   {
@@ -1342,7 +1342,7 @@
    "pubblicato": "2026-12-02T10:22:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -17.0,
+   "punteggio": -17.2,
    "testate": 1
   },
   {
@@ -1354,7 +1354,7 @@
    "pubblicato": "2026-12-02T09:14:56+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -25.3,
+   "punteggio": -25.4,
    "testate": 1
   },
   {
@@ -1366,7 +1366,7 @@
    "pubblicato": "2026-12-02T08:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.5,
+   "punteggio": -2.6,
    "testate": 2
   },
   {
@@ -1378,7 +1378,7 @@
    "pubblicato": "2026-12-02T08:29:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -17.5,
+   "punteggio": -17.6,
    "testate": 1
   },
   {
@@ -1390,7 +1390,7 @@
    "pubblicato": "2026-12-02T07:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -20.7,
+   "punteggio": -20.9,
    "testate": 1
   },
   {
@@ -1402,7 +1402,7 @@
    "pubblicato": "2026-12-02T07:15:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -10.8,
+   "punteggio": -10.9,
    "testate": 2
   },
   {
@@ -1414,7 +1414,7 @@
    "pubblicato": "2026-12-02T06:35:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -12.9,
+   "punteggio": -13.1,
    "testate": 1
   },
   {
@@ -1426,7 +1426,7 @@
    "pubblicato": "2026-12-01T21:32:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -15.2,
+   "punteggio": -15.4,
    "testate": 1
   },
   {
@@ -1438,7 +1438,7 @@
    "pubblicato": "2026-12-01T20:10:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -15.5,
+   "punteggio": -15.7,
    "testate": 1
   }
  ]

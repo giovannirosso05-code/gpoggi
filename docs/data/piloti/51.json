@@ -66,12 +66,15 @@
     "stato": null
    },
    "sprint": null,
-   "gara": null
+   "gara": {
+    "pos": 15,
+    "stato": null
+   }
   }
  ],
  "vittorie": 0,
  "podi": 0,
  "pole": 0,
- "miglior_arrivo": 16,
+ "miglior_arrivo": 15,
  "ritiri": 0
 }

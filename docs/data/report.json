@@ -1,5 +1,19 @@
 [
  {
+  "id": 1302,
+  "nome": "Gran Premio di Abu Dhabi",
+  "circuito": "Yas Marina Circuit",
+  "paese": "Emirati Arabi Uniti",
+  "data": "2026-12-06T15:00:00+00:00",
+  "titolo": "Max Verstappen vince il Gran Premio di Abu Dhabi",
+  "paragrafi": [
+   "Max Verstappen (Red Bull Racing) vince il Gran Premio di Abu Dhabi in 1:27:36.635, davanti a Oscar Piastri (+1.672) e a Kimi Antonelli (+2.315).",
+   "La pole position era stata di Isack Hadjar con 1:23.956.",
+   "Si sono ritirati 3 piloti: Gabriel Bortoleto, Arvid Lindblad, Valtteri Bottas.",
+   "Dopo la gara guida il campionato piloti Kimi Antonelli con 442 punti; tra i costruttori è primo Mercedes con 734."
+  ]
+ },
+ {
   "id": 1301,
   "nome": "Gran Premio del Qatar",
   "circuito": "Lusail",

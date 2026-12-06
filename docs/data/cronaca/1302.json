@@ -1,0 +1,225 @@
+{
+ "giri": 58,
+ "griglia": {
+  "6": 1,
+  "12": 2,
+  "63": 3,
+  "3": 4,
+  "81": 5,
+  "44": 6,
+  "1": 7,
+  "16": 8,
+  "41": 9,
+  "30": 10,
+  "10": 11,
+  "27": 12,
+  "43": 13,
+  "87": 14,
+  "55": 15,
+  "5": 16,
+  "23": 17,
+  "51": 18,
+  "14": 19,
+  "18": 20,
+  "77": 21,
+  "11": 22
+ },
+ "giro_veloce": 3,
+ "voci": [
+  {
+   "giro": 1,
+   "tipo": "via",
+   "testo": "Parte la gara alle 14:03 (ora italiana); rischio pioggia indicato al 0%."
+  },
+  {
+   "giro": 1,
+   "tipo": "sorpasso",
+   "testo": "Primo giro: Bortoleto risale dal 16° al 11° posto; Bearman risale dal 14° al 10° posto."
+  },
+  {
+   "giro": 1,
+   "tipo": "ritiro",
+   "testo": "**Arvid Lindblad si ritira** (0 giri completati su 58)."
+  },
+  {
+   "giro": 2,
+   "tipo": "safety",
+   "testo": "**Virtual safety car.**"
+  },
+  {
+   "giro": 2,
+   "tipo": "safety",
+   "testo": "Termina la virtual safety car."
+  },
+  {
+   "giro": 2,
+   "tipo": "comando",
+   "testo": "**Hadjar passa al comando.**"
+  },
+  {
+   "giro": 2,
+   "tipo": "comando",
+   "testo": "**Antonelli passa al comando.**"
+  },
+  {
+   "giro": 3,
+   "tipo": "incidente",
+   "testo": "**Incidente tra Lindblad e Gasly.**"
+  },
+  {
+   "giro": 5,
+   "tipo": "incidente",
+   "testo": "**Incidente tra Piastri e Hamilton.**"
+  },
+  {
+   "giro": 7,
+   "tipo": "penalita",
+   "testo": "**Penalità di 5 secondi a Gasly** per il contatto con Lindblad."
+  },
+  {
+   "giro": 14,
+   "tipo": "pit",
+   "testo": "Ai box: Verstappen."
+  },
+  {
+   "giro": 15,
+   "tipo": "comando",
+   "testo": "**Russell passa al comando.**"
+  },
+  {
+   "giro": 15,
+   "tipo": "pit",
+   "testo": "Ai box: Antonelli."
+  },
+  {
+   "giro": 16,
+   "tipo": "pit",
+   "testo": "Ai box: Hamilton."
+  },
+  {
+   "giro": 18,
+   "tipo": "comando",
+   "testo": "**Piastri passa al comando.**"
+  },
+  {
+   "giro": 19,
+   "tipo": "penalita",
+   "testo": "**Penalità di 5 secondi a Stroll** (limiti della pista)."
+  },
+  {
+   "giro": 19,
+   "tipo": "pit",
+   "testo": "Ai box: Russell."
+  },
+  {
+   "giro": 24,
+   "tipo": "ritiro",
+   "testo": "**Valtteri Bottas si ritira** (23 giri completati su 58)."
+  },
+  {
+   "giro": 29,
+   "tipo": "sorpasso",
+   "testo": "**Antonelli supera Verstappen** e sale al 3° posto."
+  },
+  {
+   "giro": 31,
+   "tipo": "pit",
+   "testo": "Ai box: Norris, Antonelli."
+  },
+  {
+   "giro": 32,
+   "tipo": "pit",
+   "testo": "Ai box: Russell."
+  },
+  {
+   "giro": 33,
+   "tipo": "sorpasso",
+   "testo": "**Norris supera Leclerc** e sale al 5° posto."
+  },
+  {
+   "giro": 34,
+   "tipo": "pit",
+   "testo": "Ai box: Piastri, Verstappen."
+  },
+  {
+   "giro": 35,
+   "tipo": "comando",
+   "testo": "**Hamilton passa al comando.**"
+  },
+  {
+   "giro": 35,
+   "tipo": "sorpasso",
+   "testo": "**Antonelli supera Leclerc** e sale al 5° posto."
+  },
+  {
+   "giro": 36,
+   "tipo": "comando",
+   "testo": "**Norris passa al comando.**"
+  },
+  {
+   "giro": 36,
+   "tipo": "pit",
+   "testo": "Ai box: Hamilton."
+  },
+  {
+   "giro": 37,
+   "tipo": "ritiro",
+   "testo": "**Gabriel Bortoleto si ritira** (36 giri completati su 58)."
+  },
+  {
+   "giro": 38,
+   "tipo": "safety",
+   "testo": "**Virtual safety car.**"
+  },
+  {
+   "giro": 39,
+   "tipo": "safety",
+   "testo": "Termina la virtual safety car."
+  },
+  {
+   "giro": 40,
+   "tipo": "penalita",
+   "testo": "**Penalità di 5 secondi a Lawson** (limiti della pista)."
+  },
+  {
+   "giro": 43,
+   "tipo": "penalita",
+   "testo": "**Penalità di 5 secondi a Albon** (limiti della pista)."
+  },
+  {
+   "giro": 49,
+   "tipo": "sorpasso",
+   "testo": "**Antonelli supera Verstappen** e sale al 3° posto."
+  },
+  {
+   "giro": 52,
+   "tipo": "comando",
+   "testo": "**Piastri passa al comando.**"
+  },
+  {
+   "giro": 53,
+   "tipo": "sorpasso",
+   "testo": "**Verstappen supera Norris** e sale al 2° posto."
+  },
+  {
+   "giro": 54,
+   "tipo": "sorpasso",
+   "testo": "**Antonelli supera Norris** e sale al 3° posto."
+  },
+  {
+   "giro": 57,
+   "tipo": "comando",
+   "testo": "**Verstappen passa al comando.**"
+  },
+  {
+   "giro": 58,
+   "tipo": "sorpasso",
+   "testo": "**Russell supera Norris** e sale al 4° posto."
+  },
+  {
+   "giro": 58,
+   "tipo": "arrivo",
+   "testo": "**Bandiera a scacchi: vince Max Verstappen** (Red Bull Racing), davanti a Oscar Piastri e Kimi Antonelli."
+  }
+ ]
+}

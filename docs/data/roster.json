@@ -6,7 +6,7 @@
   "team": "Mercedes",
   "colore": "00D7B6",
   "posizione": 1,
-  "punti": 427.0,
+  "punti": 442.0,
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin%2C_TX_%28cropped%29.jpg/500px-Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin%2C_TX_%28cropped%29.jpg",
    "grande": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin%2C_TX_%28cropped%29.jpg",
@@ -24,7 +24,7 @@
   "team": "Red Bull Racing",
   "colore": "4781D7",
   "posizione": 2,
-  "punti": 316.0,
+  "punti": 341.0,
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/500px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg",
    "grande": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/1280px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg",
@@ -41,7 +41,7 @@
   "team": "Mercedes",
   "colore": "00D7B6",
   "posizione": 3,
-  "punti": 282.0,
+  "punti": 292.0,
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg/500px-KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg",
    "grande": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg/1280px-KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg",
@@ -52,30 +52,13 @@
   }
  },
  {
-  "numero": 44,
-  "acronimo": "HAM",
-  "nome": "Lewis Hamilton",
-  "team": "Ferrari",
-  "colore": "ED1131",
-  "posizione": 4,
-  "punti": 275.0,
-  "foto": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/500px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg",
-   "grande": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/1280px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg",
-   "autore": "Picture by Lauren Hurley / No 10 Downing Street",
-   "licenza": "OGL 3",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg",
-   "file": "img/foto/c782001dfe2286e9.jpg"
-  }
- },
- {
   "numero": 1,
   "acronimo": "NOR",
   "nome": "Lando Norris",
   "team": "McLaren",
   "colore": "F47600",
-  "posizione": 5,
-  "punti": 274.0,
+  "posizione": 4,
+  "punti": 286.0,
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg/500px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg",
    "grande": "https://upload.wikimedia.org/wikipedia/commons/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg",
@@ -86,13 +69,30 @@
   }
  },
  {
+  "numero": 44,
+  "acronimo": "HAM",
+  "nome": "Lewis Hamilton",
+  "team": "Ferrari",
+  "colore": "ED1131",
+  "posizione": 5,
+  "punti": 283.0,
+  "foto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/500px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg",
+   "grande": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/1280px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg",
+   "autore": "Picture by Lauren Hurley / No 10 Downing Street",
+   "licenza": "OGL 3",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg",
+   "file": "img/foto/c782001dfe2286e9.jpg"
+  }
+ },
+ {
   "numero": 16,
   "acronimo": "LEC",
   "nome": "Charles Leclerc",
   "team": "Ferrari",
   "colore": "ED1131",
   "posizione": 6,
-  "punti": 256.0,
+  "punti": 262.0,
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Charles_Leclerc_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg/500px-Charles_Leclerc_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg",
    "grande": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Charles_Leclerc_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg/1280px-Charles_Leclerc_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg",
@@ -109,7 +109,7 @@
   "team": "McLaren",
   "colore": "F47600",
   "posizione": 7,
-  "punti": 182.0,
+  "punti": 200.0,
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg/500px-2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg",
    "grande": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg/1280px-2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg",
@@ -126,7 +126,7 @@
   "team": "Red Bull Racing",
   "colore": "4781D7",
   "posizione": 8,
-  "punti": 126.0,
+  "punti": 130.0,
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg/500px-Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg",
    "grande": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg/1280px-Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg",
@@ -160,7 +160,7 @@
   "team": "Alpine",
   "colore": "00A1E8",
   "posizione": 10,
-  "punti": 52.0,
+  "punti": 54.0,
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2022_French_Grand_Prix_%2852279066548%29_%28cropped%29_%28cropped%29.png/500px-2022_French_Grand_Prix_%2852279066548%29_%28cropped%29_%28cropped%29.png",
    "grande": "https://upload.wikimedia.org/wikipedia/commons/6/61/2022_French_Grand_Prix_%2852279066548%29_%28cropped%29_%28cropped%29.png",
@@ -211,7 +211,7 @@
   "team": "Haas F1 Team",
   "colore": "9C9FA2",
   "posizione": 13,
-  "punti": 23.0,
+  "punti": 24.0,
   "foto": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg/500px-2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg",
    "grande": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg/1280px-2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg",

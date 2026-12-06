@@ -1053,17 +1053,6 @@
     },
     {
      "pos": 4,
-     "numero": 1,
-     "acronimo": "NOR",
-     "nome": "Lando Norris",
-     "team": "McLaren",
-     "giri": 58,
-     "stato": null,
-     "tempo": "1:27:45.425",
-     "distacco": "+8.790"
-    },
-    {
-     "pos": 5,
      "numero": 63,
      "acronimo": "RUS",
      "nome": "George Russell",
@@ -1072,6 +1061,17 @@
      "stato": null,
      "tempo": "1:27:46.168",
      "distacco": "+9.533"
+    },
+    {
+     "pos": 5,
+     "numero": 1,
+     "acronimo": "NOR",
+     "nome": "Lando Norris",
+     "team": "McLaren",
+     "giri": 58,
+     "stato": null,
+     "tempo": "1:27:50.425",
+     "distacco": "+13.790"
     },
     {
      "pos": 6,

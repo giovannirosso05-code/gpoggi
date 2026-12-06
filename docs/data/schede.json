@@ -29,16 +29,6 @@
   "pole": 18,
   "giri_veloci": 13
  },
- "f1:44": {
-  "nascita": "1985-01-07",
-  "nazionalita": "British",
-  "titoli": 7,
-  "gare": 396,
-  "vittorie": 106,
-  "podi": 208,
-  "pole": 118,
-  "giri_veloci": 69
- },
  "f1:1": {
   "nascita": "1999-11-13",
   "nazionalita": "British",
@@ -48,6 +38,16 @@
   "podi": 49,
   "pole": 33,
   "giri_veloci": 20
+ },
+ "f1:44": {
+  "nascita": "1985-01-07",
+  "nazionalita": "British",
+  "titoli": 7,
+  "gare": 396,
+  "vittorie": 106,
+  "podi": 208,
+  "pole": 118,
+  "giri_veloci": 69
  },
  "f1:16": {
   "nascita": "1997-10-16",
@@ -10401,15 +10401,15 @@
   "descrizione": "pilota automobilistico britannico",
   "pagina": "https://it.wikipedia.org/wiki/George_Russell_(pilota_automobilistico)"
  },
- "nome:Lewis Hamilton": {
-  "testo": "Sir Lewis Carl Davidson Hamilton è un pilota automobilistico britannico, attivo in Formula 1 con la Ferrari.",
-  "descrizione": "pilota automobilistico britannico (1985-)",
-  "pagina": "https://it.wikipedia.org/wiki/Lewis_Hamilton"
- },
  "nome:Lando Norris": {
   "testo": "Lando Norris è un pilota automobilistico britannico con cittadinanza belga, attivo in Formula 1 con la McLaren, scuderia con la quale è diventato campione del mondo nel 2025.",
   "descrizione": "pilota automobilistico britannico (1999-)",
   "pagina": "https://it.wikipedia.org/wiki/Lando_Norris"
+ },
+ "nome:Lewis Hamilton": {
+  "testo": "Sir Lewis Carl Davidson Hamilton è un pilota automobilistico britannico, attivo in Formula 1 con la Ferrari.",
+  "descrizione": "pilota automobilistico britannico (1985-)",
+  "pagina": "https://it.wikipedia.org/wiki/Lewis_Hamilton"
  },
  "nome:Charles Leclerc": {
   "testo": "Charles Marc Hervé Perceval Leclerc è un pilota automobilistico monegasco, attivo in Formula 1 con la Ferrari.",

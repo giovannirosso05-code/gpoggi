@@ -1,6 +1,474 @@
 {
- "generato_il": "2026-12-07T05:43:40+00:00",
+ "generato_il": "2026-12-07T16:51:59+00:00",
  "articoli": [
+  {
+   "titolo": "Abu Dhabi 2026, l’altro podio",
+   "estratto": "Le pagelle dei promossi e dei bocciati del GP Abu Dhabi, l'ultimo del Mondiale",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/pagelle-abu-dhabi-altro-podio-promossi-bocciati-mclaren-verstappen-ferrari-stroll-antonelli",
+   "pubblicato": "2026-12-07T16:10:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 13.8,
+   "testate": 2
+  },
+  {
+   "titolo": "F1 | Il finale thrilling di Abu Dhabi dimostra che non servono 352 sorpassi per creare spettacolo",
+   "estratto": "Sebbene spesso il Gran Premio di Abu Dhabi sia poco entusiasmante, anzi, a tratti rappresenti anche un’occasione per l’inizio del lungo letargo invernale, al contrario l’edizione 2026 si è rivelata…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-il-finale-thrilling-di-abu-dhabi-dimostra-che-non-servono-352-sorpassi-per-creare-spettacolo/10881321/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T16:02:14+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Hülkenberg 12° e Bortoleto out. Audi non compie il sorpasso sulla Haas nei Costruttori",
+   "estratto": "La prima stagione del team tedesco in F1 si chiude all'ottavo posto e con una delusione generale in seguito al GP di Abu Dhabi",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/hulkenberg-12-e-bortoleto-out-audi-non-compie-sorpasso-sulla-haas-nei-costruttori",
+   "pubblicato": "2026-12-07T16:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.8,
+   "testate": 1
+  },
+  {
+   "titolo": "F1 | Alonso: \"Quando si è 40-50 km/h più lenti si è un pericolo in pista e bisognerebbe essere fermati\"",
+   "estratto": "Fernando Alonso riesce a essere sempre protagonista a suo modo, in pista come fuori. A 45 anni suonati non ha perso le motivazioni per correre in F1. E anche se è relegato molto spesso al fondo del…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-alonso-quando-si-e-40-50-km-h-piu-lenti-si-e-un-pericolo-in-pista-e-bisognerebbe-essere-fermati/10881306/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T15:32:16+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 8.7,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Rossi: \"Perché Agostini si deve mettere in mezzo tra me e Marquez? Fatti i c***i tuoi!\"",
+   "estratto": "La conquista del decimo titolo iridato da parte di Marc Marquez, con il quale è andato ad eguagliare le otto corone nella classe regina di Giacomo Agostini, ha finito inevitabilmente per rialimentare…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-rossi-perche-agostini-si-deve-mettere-in-mezzo-tra-me-e-marquez-fatti-i-ci-tuoi/10881316/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T15:08:06+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 26.6,
+   "testate": 2
+  },
+  {
+   "titolo": "Bearman torna in zona punti con il 10° posto: “Più di quanto speravamo”",
+   "estratto": "Il britannico della Haas interrompe la sua crisi di risultati proprio nell'ultimo weekend del mondiale 2026, con il team 7° nei Costruttori",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/bearman-torna-in-zona-punti-con-10-posto-piu-di-quanto-speravamo",
+   "pubblicato": "2026-12-07T15:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 8.5,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Aprilia: Pecco Bagnaia porta nuova energia, ma ha bisogno di tempo per adattarsi",
+   "estratto": "L'Aprilia ritiene che l’arrivo di Pecco Bagnaia abbia portato nuova linfa nel team, ma ammette che il due volte campione della MotoGP avrà bisogno di più tempo per adattarsi alla squadra ed ai nuovi…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-aprilia-pecco-bagnaia-porta-nuova-energia-ma-ha-bisogno-di-tempo-per-adattarsi/10881198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T14:30:16+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 11.4,
+   "testate": 1
+  },
+  {
+   "titolo": "F1 | Ferrari prepara il 2027: cosa raccontano i team radio del GP di Abu Dhabi",
+   "estratto": "In casa Ferrari l'ultimo appuntamento del Mondiale 2026 è stato utile per provare cose che, certamente, verranno utili l'anno prossimo. Non stiamo parlando di soluzioni tecniche da portare sulla…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-ferrari-prepara-il-2027-cosa-raccontano-i-team-radio-del-gp-di-abu-dhabi/10881229/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T14:09:19+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 11.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Gasly saluta il 2026 con il 9° posto ad Abu Dhabi: “Un risultato pienamente meritato”",
+   "estratto": "Il francese, che ha disputato il suo 200° GP, ha vissuto una \"stagione ricca di momenti positivi\", ma senza dimenticare i limiti sui quali il team dovrà lavorare per il 2027",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/gasly-saluta-2026-con-9-posto-abu-dhabi-risultato-pienamente-meritato",
+   "pubblicato": "2026-12-07T14:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 8.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Rossi: “La cena con Marquez? Ad Agostini dico ‘fatti i cazzi tuoi'”",
+   "estratto": "Il campione di Tavullia non ha gradito l'invito alla pace lanciato dalla leggenda italiana del Motomondiale",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/rossi-la-cena-con-marquez-ad-agostini-dico-fatti-i-cazzi-tuoi",
+   "pubblicato": "2026-12-07T13:56:33+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 26.3,
+   "testate": 2
+  },
+  {
+   "titolo": "Lawson: “È fantastico far parte di un risultato storico, ed è stata la mia miglior stagione in F1”",
+   "estratto": "Doppia gioia per il neozelandese, che oltre ad aver contribuito al record della Racing Bulls in classifica Costruttori ha chiuso il mondiale Piloti al 9° posto",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/lawson-fantastico-far-parte-di-un-risultato-storico-e-mia-miglior-stagione-in-f1",
+   "pubblicato": "2026-12-07T13:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 8.0,
+   "testate": 1
+  },
+  {
+   "titolo": "Fenomeni di fine stagione",
+   "estratto": "Verstappen vince ma Lambiase gli mancherà. Il duello con Antonelli sa già di 2027. Alla Ferrari il motore costa tempo e gomme.",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/telemetria-ferrari-gp-abu-dhabi-motore-power-unit-costa-tempo-dritto-gomme-curva-sf26-rear-limited-virtual-safety-car",
+   "pubblicato": "2026-12-07T12:50:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 11.0,
+   "testate": 1
+  },
+  {
+   "titolo": "Antonelli: “Grazie Toto per aver creduto in me e avermi lasciato sbagliare. Questo titolo è nostro. Per sempre”",
+   "estratto": "Il campione del mondo ha pubblicato una dedica toccante su Instagram",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/antonelli-toccante-instagram-grazie-toto-wolff-per-avermi-fatto-sbagliare-creduto-me",
+   "pubblicato": "2026-12-07T12:30:00+00:00",
+   "tipo": "social",
+   "citazione": true,
+   "punteggio": 18.9,
+   "testate": 1
+  },
+  {
+   "titolo": "Ufficiale: Mike Krack lascia l’Aston Martin dopo cinque anni",
+   "estratto": "L'ormai ex Chief Trackside Officer ha annunciato la conclusione della sua esperienza con il team di Silverstone dopo una stagione complicata",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/ufficiale-mike-krack-lascia-aston-martin-dopo-cinque-anni",
+   "pubblicato": "2026-12-07T12:25:26+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 12.9,
+   "testate": 2
+  },
+  {
+   "titolo": "F1 | Aston Martin: ufficiale l'uscita di Mike Krack che anticipa un'altra riorganizzazione interna",
+   "estratto": "La rivoluzione Aston Martin continua. Era una decisione nell'aria da tempo, ma subito dopo la fine della stagione è arrivata anche la conferma dell'addio di Mike Krack al team di Silverstone. Il…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-aston-martin-luscita-di-krack-anticipa-una-riorganizzazione-interna/10881267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T12:00:05+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 12.8,
+   "testate": 2
+  },
+  {
+   "titolo": "Mercedes sul podio nel mondiale Piloti anche con Russell, Wolff: “Può andare fiero del 3° posto”",
+   "estratto": "Per il pilota inglese si tratta del suo miglior piazzamento in carriera, seppur al termine di una stagione non sempre positiva",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/mercedes-sul-podio-mondiale-piloti-anche-con-russell-wolff-puo-andare-fiero-3-posto",
+   "pubblicato": "2026-12-07T12:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Mekies: “Ciò che Verstappen ha realizzato nell’ultimo stint è stato eccezionale”",
+   "estratto": "Il team principal della Red Bull ha voluto inoltre ringraziare il lavoro di tutta la squadra, tramutatosi in un 3° posto nel mondiale Costruttori",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/mekies-cio-che-verstappen-ha-realizzato-ultimo-stint-e-stato-eccezionale",
+   "pubblicato": "2026-12-07T11:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.5,
+   "testate": 1
+  },
+  {
+   "titolo": "Minardi fiero della ‘sua’ Racing Bulls: “Mantenute le tradizioni di famiglia”",
+   "estratto": "Il fondatore della scuderia di Faenza non lesina i complimenti agli artefici dello straordinario quinto posto iridato della Racing Bulls",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/minardi-fiero-racing-bulls-mantenute-tradizioni-famiglia",
+   "pubblicato": "2026-12-07T10:41:33+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.5,
+   "testate": 1
+  },
+  {
+   "titolo": "F1 | Retroscena Hadjar, dalla pole a 8°: c'è stata una perdita di carico sull'ala posteriore della sua RB22",
+   "estratto": "Dalla pole position a un ottavo posto dal retrogusto decisamente amaro. Non è così che Isack Hadjar si immaginava l’ultima domenica della stagione, ancor di più se si tiene conto del fatto che Red…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-retroscena-hadjar-dalla-pole-a-8-sulla-sua-rb22-ce-stata-una-perdita-di-carico/10881220/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T10:26:26+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 2.4,
+   "testate": 1
+  },
+  {
+   "titolo": "Vasseur: “Non aiuta Hamilton farlo passare per il progettista della macchina”",
+   "estratto": "Il team principal Ferrari è tornato sul peso del campione inglese all'interno della squadra",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/vasseur-non-aiuta-hamilton-farlo-passare-per-il-progettista-della-macchina",
+   "pubblicato": "2026-12-07T10:14:50+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 15.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Il privilegio di aver visto Verstappen e Marquez",
+   "estratto": "Talenti generazionali e tacca di confronto per tutti: vederli correre è una meraviglia",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-commento/il-privilegio-di-aver-visto-verstappen-e-marquez",
+   "pubblicato": "2026-12-07T10:14:15+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 2.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Power unit Ferrari, che flop. Pure Perez è deluso: “Speriamo che il prossimo anno facciano un passo avanti…”",
+   "estratto": "Il pilota messicano che guida per il team Cadillac - cliente di Maranello - ha sottolineato gli enormi problemi del propulsore Ferrari",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/power-unit-ferrari-che-flop-pure-perez-e-deluso-speriamo-che-il-prossimo-anno-facciano-un-passo-avanti",
+   "pubblicato": "2026-12-07T10:10:28+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 15.3,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Martin: \"Bagnaia non immagina il livello del rivale che si troverà nel box Aprilia\"",
+   "estratto": "Sulla carta, uno dei cambi di casacca più vistosi della griglia della MotoGP per il 2027 è l'arrivo di Pecco Baganaia nel box dell'Aprilia per sostituire Jorge Martin, con cui ha lottato per il…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-martin-bagnaia-non-immagina-il-livello-del-rivale-che-si-trovera-nel-box-aprilia/10881181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T10:00:19+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 15.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Lo sfogo durissimo di Alonso: “Stagione più dura della carriera, eravamo al limite della sicurezza”",
+   "estratto": "Non usa mezzi termini Fernando Alonso per archiviare un Mondiale 2026 di F1 da incubo. Al termine del Gran Premio di Abu Dhabi, che ha chiuso una stagione avara di soddisfazioni per l’Aston Martin…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/lo-sfogo-durissimo-di-alonso-stagione-piu-dura-della-carriera-eravamo-al-limite-della-sicurezza/",
+   "pubblicato": "2026-12-07T09:49:37+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.2,
+   "testate": 1
+  },
+  {
+   "titolo": "Verstappen-Antonelli, due stint e due verità: cosa c’è dietro il sorpasso in curva 12",
+   "estratto": "Nel commentare il Gran Premio di Abu Dhabi, il dibattito si è cristallizzato su un solo fotogramma: l’ingresso della curva 12, sotto l’hotel Yas Viceroy, dove Max Verstappen ha affondato la staccata…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/verstappen-antonelli-due-stint-e-due-verita-cosa-ce-dietro-il-sorpasso-in-curva-12/",
+   "pubblicato": "2026-12-07T09:28:17+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 10.2,
+   "testate": 1
+  },
+  {
+   "titolo": "McLaren pasticcia coi team order, Piastri si arrabbia: “Basta stro***te inutili. Se fossi stato in testa avrei allungato”",
+   "estratto": "L'australiano non ha gradito la confusa gestione operata dal team papaya nelle fasi decisive del Gran Premio di Abu Dhabi",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/mclaren-pasticcia-coi-team-order-piastri-si-arrabbia-basta-strote-inutili-se-fossi-stato-in-testa-avrei-allungato",
+   "pubblicato": "2026-12-07T09:21:46+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.1,
+   "testate": 1
+  },
+  {
+   "titolo": "F1 | Ecco come Verstappen ha vinto una gara che la Red Bull stava perdendo",
+   "estratto": "La Red Bull ha concluso il suo primo mondiale nell’era Red Bull Powertrains con una vittoria ed il terzo posto nella classifica Costruttori. Un bilancio positivo, ma per buona parte del Gran Premio…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-ecco-come-verstappen-ha-vinto-una-gara-che-la-red-bull-stava-perdendo/10881182/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T09:12:24+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 2.1,
+   "testate": 1
+  },
+  {
+   "titolo": "McLaren non ci sta e prepara la carta del diritto di revisione per il terzo posto nel Mondiale Costruttori",
+   "estratto": "Il sipario sul Mondiale 2026 di F1 è calato sotto le luci di Yas Marina, ma la sfida fra McLaren e Red Bull rischia di trascinarsi ancora a lungo, lontano dai cordoli e dentro le stanze dei…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/mclaren-non-ci-sta-e-prepara-la-carta-del-diritto-di-revisione-per-il-terzo-nel-mondiale-costruttori/",
+   "pubblicato": "2026-12-07T09:04:42+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 12.1,
+   "testate": 2
+  },
+  {
+   "titolo": "F1 | Ferrari, Vasseur ammette: “Abbiamo puntato troppo sul telaio e pagato il conto”",
+   "estratto": "La fine del campionato è il momento dei bilanci. Frederic Vasseur ha atteso l’ultimo appuntamento stagionale per entrare nel merito di alcune scelte che hanno caratterizzato il progetto 2026 della…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-ferrari-vasseur-ammette-abbiamo-puntato-troppo-sul-telaio-e-pagato-il-conto/10881176/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-07T08:22:50+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 14.9,
+   "testate": 1
+  },
+  {
+   "titolo": "Infelici e Contenti e le altre storie da Abu Dhabi: I Doppiati F1 Podcast – VIDEO",
+   "estratto": "Sventolate le bandiere blu, I Doppiati sono in diretta su YouTube, Spotify e Apple Podcast per commentare il GP di Abu Dhabi di F1",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/infelici-e-contenti-e-le-altre-storie-da-abu-dhabi-i-doppiati-f1-podcast-video-verstappen-ferrari-mclaren",
+   "pubblicato": "2026-12-07T08:15:00+00:00",
+   "tipo": "intervista",
+   "citazione": true,
+   "punteggio": 7.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Nel 2027 si riparte da zero: Antonelli è avvisato, il finale di stagione è stato di Verstappen",
+   "estratto": "Archiviato un 2026 destinato a entrare nella storia della F1, con Kimi Antonelli laureatosi campione del mondo a quota 442 punti dopo una prima parte di stagione da assoluto protagonista, il Circus…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/nel-2027-si-riparte-da-zero-antonelli-e-avvisato-il-finale-di-stagione-e-stato-di-verstappen/",
+   "pubblicato": "2026-12-07T07:57:44+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 9.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Maurizio Arrivabene bacchetta Hamilton: “Ognuno faccia il suo mestiere, Maranello non è la Mercedes”",
+   "estratto": "Con il Mondiale di F1 appena concluso e un altro anno senza titoli da aggiungere alla bacheca di Maranello, in casa Ferrari è già tempo di bilanci. Oltre ai risultati della pista, a tenere banco sono…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/maurizio-arrivabene-bacchetta-hamilton-ognuno-faccia-il-suo-mestiere-maranello-non-e-la-mercedes/",
+   "pubblicato": "2026-12-07T07:13:21+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 14.6,
+   "testate": 1
+  },
+  {
+   "titolo": "Come un Mondiale: l’impresa della Racing Bulls e dell’Italia che verrà",
+   "estratto": "Il quinto posto assoluto della Racing Bulls, splendida realtà nostrana dedita a coltivare i talenti, ha il sapore di un altro titolo mondiale per l’Italia dopo quello di Antonelli",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-commento/come-un-mondiale-impresa-racing-bulls-italia-che-verra",
+   "pubblicato": "2026-12-07T07:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 9.5,
+   "testate": 1
+  },
+  {
+   "titolo": "Scintille tra generazioni ad Abu Dhabi: Antonelli accusa Alonso per il doppiaggio in gara",
+   "estratto": "Neppure la corona iridata, già saldamente sul capo, basta a placare la fame di vittoria di Kimi Antonelli. L’ultimo atto del Mondiale 2026, andato in scena sul circuito di Yas Marina e chiuso dal…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/scintille-tra-generazioni-ad-abu-dhabi-antonelli-accusa-alonso-per-il-doppiaggio-in-gara/",
+   "pubblicato": "2026-12-07T06:58:23+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 9.5,
+   "testate": 1
+  },
+  {
+   "titolo": "Stella non digerisce la penalità a Norris: “Valuteremo la possibilità di chiedere il diritto di revisione”",
+   "estratto": "Il team principal della McLaren non ha digerito la decisione dei Commissari",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/mclaren-norris-penalizzato-stella-attacco-faremo-reclamo-gp-abu-dhabi-diritto-revisione",
+   "pubblicato": "2026-12-07T06:50:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 16.5,
+   "testate": 2
+  },
+  {
+   "titolo": "Da campione a campione: l’omaggio social di Jannik Sinner a Kimi Antonelli dopo il gran finale di Abu Dhabi",
+   "estratto": "Il sipario sulla storica stagione 2026 di F1 è calato ieri sera sotto le luci di Yas Marina, ma l’eco del trionfo mondiale di Kimi Antonelli continua a unire le eccellenze dello sport italiano. A…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/da-campione-a-campione-lomaggio-social-di-jannik-sinner-a-kimi-antonelli-dopo-il-gran-finale-di-abu-dhabi/",
+   "pubblicato": "2026-12-07T06:43:32+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 9.5,
+   "testate": 1
+  },
+  {
+   "titolo": "F1, il 2026 di Kimi Antonelli è stato un sogno a occhi aperti. Ora arriva il difficile, confermarsi dopo essersi affermato",
+   "estratto": "È andato in archivio il Mondiale di F1 del 2026. Passerà alla storia come quello del titolo di Kimi Antonelli. O del primo titolo di Kimi Antonelli, il più giovane Campione del Mondo nella storia…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/f1-confermarsi-e-piu-difficile-di-affermarsi-kimi-antonelli-trionfa-nel-2026-ma-il-futuro-e-una-sfida/",
+   "pubblicato": "2026-12-07T06:16:43+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 9.4,
+   "testate": 1
+  },
+  {
+   "titolo": "Leclerc: “Stagione complicata per tutto il clamore mediatico attorno al team. Devo gestire meglio questa pressione”",
+   "estratto": "Il pilota monegasco ha sottolineato che da quando è in Ferrari non aveva mai vissuto un campionato con così tanti rumors",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/leclerc-stagione-complicata-clamore-mediatico-attorno-al-team-devo-gestire-meglio-questa-pressione",
+   "pubblicato": "2026-12-07T06:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 14.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Verstappen smonta l’epica dei sorpassi di curva 12: “Avevo più batteria”. Poi demolisce le auto 2026",
+   "estratto": "Il campione olandese ha compiuto ben tre sorpassi in un punto della pista decisamente insolito, aiutato dalla sua power unit",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/verstappen-smonta-lepica-dei-sorpassi-di-curva-12-avevo-piu-batteria-poi-demolisce-le-auto-2026",
+   "pubblicato": "2026-12-07T06:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 6.3,
+   "testate": 1
+  },
   {
    "titolo": "F1, i promossi e bocciati del Mondiale 2026: l’anno dei fuoriclasse e degli incompiuti",
    "estratto": "Il Mondiale di Formula 1 del 2026 si è finalmente concluso. Dopo 23 Gran Premi, è giunto il momento del giudizio finale. Chi si sono i promossi e i bocciati della stagione appena conclusa? Stavolta…",
@@ -10,7 +478,7 @@
    "pubblicato": "2026-12-07T05:15:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.9,
+   "punteggio": 1.1,
    "testate": 1
   },
   {
@@ -22,7 +490,7 @@
    "pubblicato": "2026-12-07T05:15:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 21.9,
+   "punteggio": 19.1,
    "testate": 2
   },
   {
@@ -34,7 +502,7 @@
    "pubblicato": "2026-12-06T22:35:37+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 20.2,
+   "punteggio": 17.4,
    "testate": 2
   },
   {
@@ -46,8 +514,8 @@
    "pubblicato": "2026-12-06T19:56:27+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.6,
-   "testate": 1
+   "punteggio": 18.8,
+   "testate": 3
   },
   {
    "titolo": "F1 | McLaren: la vittoria sfumata di Piastri e il dubbio di quei tre giri di troppo",
@@ -58,7 +526,7 @@
    "pubblicato": "2026-12-06T19:41:38+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.5,
+   "punteggio": -1.3,
    "testate": 1
   },
   {
@@ -70,8 +538,8 @@
    "pubblicato": "2026-12-06T19:40:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.5,
-   "testate": 2
+   "punteggio": -13.3,
+   "testate": 1
   },
   {
    "titolo": "Classifica Mondiale piloti F1 2026: Kimi Antonelli campione del mondo, vantaggio a tre cifre su Verstappen",
@@ -82,8 +550,8 @@
    "pubblicato": "2026-12-06T18:31:51+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.2,
-   "testate": 3
+   "punteggio": 4.4,
+   "testate": 2
   },
   {
    "titolo": "Classifica Mondiale costruttori F1 2026: Mercedes in trionfo, Ferrari seconda a distanza siderale",
@@ -94,8 +562,8 @@
    "pubblicato": "2026-12-06T18:30:28+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.2,
-   "testate": 2
+   "punteggio": -5.6,
+   "testate": 1
   },
   {
    "titolo": "Nuovo ordine d’arrivo GP Abu Dhabi F1 2026: una penalità stravolge la classifica. Verstappen vince, Antonelli sul podio",
@@ -106,20 +574,8 @@
    "pubblicato": "2026-12-06T18:29:58+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 27.2,
+   "punteggio": 24.4,
    "testate": 4
-  },
-  {
-   "titolo": "Antonelli e Verstappen, i due re. Ferrari, manca l’anima vincente",
-   "estratto": "L'analisi del bel Gran Premio di Abu Dhabi vinto da un magistrale Max Verstappen",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-commento/antonelli-e-verstappen-i-due-re-ferrari-manca-lanima-vincente",
-   "pubblicato": "2026-12-06T18:17:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 19.1,
-   "testate": 2
   },
   {
    "titolo": "George Russell: “Non posso nascondermi, quest’anno non è andata come speravo”",
@@ -130,7 +586,7 @@
    "pubblicato": "2026-12-06T18:17:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.1,
+   "punteggio": 3.4,
    "testate": 1
   },
   {
@@ -142,20 +598,8 @@
    "pubblicato": "2026-12-06T18:15:13+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 29.1,
+   "punteggio": 26.3,
    "testate": 3
-  },
-  {
-   "titolo": "Ufficiale, Norris penalizzato: McLaren perde il podio nei Costruttori",
-   "estratto": "La sanzione costa circa 11 milioni di dollari alla McLaren",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/ufficiale-norris-penalizzato-mclaren-perde-il-podio-nei-costruttori-abu-dhabi",
-   "pubblicato": "2026-12-06T18:07:10+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 11.1,
-   "testate": 2
   },
   {
    "titolo": "LIVE F1, GP Abu Dhabi 2026 in DIRETTA: cambia l’ordine di arrivo! Penalità dopo la bandiera a scacchi. Capolavoro di Verstappen, Antonelli sul podio",
@@ -166,7 +610,7 @@
    "pubblicato": "2026-12-06T18:01:30+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 39.1,
+   "punteggio": 36.3,
    "testate": 4
   },
   {
@@ -178,8 +622,8 @@
    "pubblicato": "2026-12-06T18:00:31+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 21.1,
-   "testate": 3
+   "punteggio": 8.3,
+   "testate": 2
   },
   {
    "titolo": "F1 | Norris penalizzato di 5\": McLaren perde il terzo posto nel Costruttori in favore della Red Bull",
@@ -190,56 +634,8 @@
    "pubblicato": "2026-12-06T17:40:33+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.0,
+   "punteggio": 13.2,
    "testate": 2
-  },
-  {
-   "titolo": "Ferrari: quando il motore sacrifica il telaio",
-   "estratto": "Ferrari ancora quarta forza ad Abu Dhabi: il difficile sarà distinguere i problemi del motore da quelli del telaio",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-ferrari-quando-motore-sacrifica-telaio",
-   "pubblicato": "2026-12-06T17:34:12+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 9.0,
-   "testate": 1
-  },
-  {
-   "titolo": "Mondiale Piloti 2026: la classifica finale dopo il GP di Abu Dhabi",
-   "estratto": "Quinta vittoria stagionale per Max Verstappen",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-classifiche/classifica-finale-mondiale-piloti-f1-2026-dopo-gp-abu-dhabi-verstappen-vince-piange-antonelli-russell-hamilton-leclerc",
-   "pubblicato": "2026-12-06T17:30:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -1.1,
-   "testate": 2
-  },
-  {
-   "titolo": "Mondiale Costruttori 2026: la classifica finale dopo il GP di Abu Dhabi",
-   "estratto": "Vince Verstappen, ma la McLaren beffa la Red Bull di un punto",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-classifiche/classifica-finale-mondiale-costruttori-f1-2026-dopo-gp-abu-dhabi-mclaren-beffa-redbull",
-   "pubblicato": "2026-12-06T17:30:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -1.1,
-   "testate": 2
-  },
-  {
-   "titolo": "Alonso, furia contro Honda: “Con la Minardi lottavo in rettilineo, qui ero talmente lento da creare problemi di sicurezza”",
-   "estratto": "Non c'è niente da salvare alla fine del weekend che chiude la \"stagione peggiore della carriera\" del due volte campione del mondo",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/alonso-furia-contro-honda-con-minardi-lottavo-rettilineo-qui-talmente-lento-creare-problemi-sicurezza",
-   "pubblicato": "2026-12-06T17:25:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 5.9,
-   "testate": 1
   },
   {
    "titolo": "Toto Wolff: “Siamo tornati al posto che volevamo, ma nel 2027 si ricomincia da capo”",
@@ -250,7 +646,7 @@
    "pubblicato": "2026-12-06T17:24:47+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.9,
+   "punteggio": 11.1,
    "testate": 1
   },
   {
@@ -262,31 +658,7 @@
    "pubblicato": "2026-12-06T17:15:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.9,
-   "testate": 1
-  },
-  {
-   "titolo": "Arrivabene: “Ordine di scuderia McLaren abbastanza imbarazzante”",
-   "estratto": "La scuderia di Woking si è trovata in difficoltà a livello tattico",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/arrivabene-stronca-mclaren-team-radio-imbarazzante-norris-piastri-gp-abudhabi",
-   "pubblicato": "2026-12-06T16:55:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 15.8,
-   "testate": 2
-  },
-  {
-   "titolo": "I due capolavori di Verstappen e Antonelli",
-   "estratto": "Verstappen e la Red Bull vincono una gara di guida e strategia, mentre Antonelli conclude una stagione da antologia",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/abu-dhabi-due-capolavori-verstappen-antonelli",
-   "pubblicato": "2026-12-06T16:50:24+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 8.8,
+   "punteggio": -1.9,
    "testate": 1
   },
   {
@@ -298,19 +670,7 @@
    "pubblicato": "2026-12-06T16:50:15+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.8,
-   "testate": 1
-  },
-  {
-   "titolo": "Russell scagiona Norris: “Il suo sorpasso è corretto, con i muri vicini non ha senso avere track limits”",
-   "estratto": "Il terzo posto nella classifica Costruttori della McLaren è 'appeso' al piazzamento finale di Lando Norris",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/russell-scagiona-norris-il-suo-sorpasso-e-corretto-con-i-muri-vicini-non-ha-senso-avere-track-limits",
-   "pubblicato": "2026-12-06T16:47:05+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 5.8,
+   "punteggio": 11.0,
    "testate": 1
   },
   {
@@ -322,19 +682,7 @@
    "pubblicato": "2026-12-06T16:32:30+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.7,
-   "testate": 2
-  },
-  {
-   "titolo": "Hamilton guarda al 2027: “La Ferrari è unita. Se riusciremo a prendere gli altri in rettilineo, saremo in corsa”",
-   "estratto": "Lewis Hamilton carica la Ferrari in vista del 2027: il sette volte campione del mondo crede nel Mondiale a patto di colmare il gap di motore",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/hamilton-guarda-al-2027-la-ferrari-e-unita-se-riusciremo-a-prendere-gli-altri-in-rettilineo-saremo-in-corsa",
-   "pubblicato": "2026-12-06T16:29:57+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 13.7,
+   "punteggio": -2.1,
    "testate": 1
   },
   {
@@ -346,7 +694,7 @@
    "pubblicato": "2026-12-06T16:28:32+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.7,
+   "punteggio": 2.9,
    "testate": 1
   },
   {
@@ -358,7 +706,7 @@
    "pubblicato": "2026-12-06T16:25:15+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.7,
+   "punteggio": 2.9,
    "testate": 1
   },
   {
@@ -370,19 +718,7 @@
    "pubblicato": "2026-12-06T16:13:54+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 23.6,
-   "testate": 2
-  },
-  {
-   "titolo": "Verstappen e le lacrime: “Settimana troppo intensa, Piastri o si spostava o finiva nel muro”",
-   "estratto": "L'olandese si è commosso a fine gara",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/verstappen-piastri-o-si-spostava-o-finiva-nel-muro-lacrime-gp-abu-dhabi",
-   "pubblicato": "2026-12-06T16:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 5.6,
+   "punteggio": 10.8,
    "testate": 1
   },
   {
@@ -394,43 +730,7 @@
    "pubblicato": "2026-12-06T15:57:44+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 33.6,
-   "testate": 3
-  },
-  {
-   "titolo": "Vasseur: “Secondo posto non è sufficiente, ma abbiamo fatto il 40% di punti in più. Io mi sento forte”",
-   "estratto": "Il team principal della Ferrari ha commentato l'esito della gara di Abu Dhabi e di una stagione a due facce",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/vasseur-secondo-posto-non-e-sufficiente-ma-abbiamo-fatto-il-40-di-punti-in-piu-io-mi-sento-forte",
-   "pubblicato": "2026-12-06T15:49:07+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 23.5,
-   "testate": 2
-  },
-  {
-   "titolo": "F1, Kimi Antonelli ha sbagliato strategia ad Abu Dhabi? Il tranello di Verstappen",
-   "estratto": "Si chiude con un terzo posto nel Gran Premio di Abu Dhabi la cavalcata trionfale di Kimi Antonelli nel Mondiale di Formula Uno 2026, con un bottino complessivo di dieci vittorie e diciotto podi su 23…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/f1-kimi-antonelli-ha-sbagliato-strategia-ad-abu-dhabi-il-tranello-di-verstappen/",
-   "pubblicato": "2026-12-06T15:44:30+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 18.5,
-   "testate": 2
-  },
-  {
-   "titolo": "Frederic Vasseur tra bilancio e futuro: “Secondi nel Mondiale non basta, vogliamo vincere”",
-   "estratto": "Si chiude con un sesto e un settimo posto il Mondiale 2026 della Ferrari a Yas Marina. Una gara in cui Lewis Hamilton e Charles Leclerc hanno faticato a tenere il ritmo dei primi, chiudendo…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/frederic-vasseur-tra-bilancio-e-futuro-secondi-nel-mondiale-non-basta-vogliamo-vincere/",
-   "pubblicato": "2026-12-06T15:41:34+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 13.5,
+   "punteggio": 10.8,
    "testate": 1
   },
   {
@@ -442,91 +742,7 @@
    "pubblicato": "2026-12-06T15:38:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 23.5,
-   "testate": 2
-  },
-  {
-   "titolo": "Antonelli: “Se Alonso non mi avesse fatto perdere tutto quel tempo potevo giocarmi la vittoria”",
-   "estratto": "Il pilota italiano ha qualche rammarico",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/antonelli-contro-alonso-mi-ha-fatto-perdere-vittoria-doppiaggio-gp-abu-dhabi",
-   "pubblicato": "2026-12-06T15:35:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 23.5,
-   "testate": 2
-  },
-  {
-   "titolo": "Leclerc: “Il passo non era buono, per il 2027 vogliamo che tutto sia perfetto”",
-   "estratto": "Settima posizione al traguardo per il pilota Ferrari ad Abu Dhabi",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/leclerc-il-passo-non-era-buono-per-il-2027-vogliamo-che-tutto-sia-perfetto",
-   "pubblicato": "2026-12-06T15:34:43+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 13.5,
-   "testate": 1
-  },
-  {
-   "titolo": "Lewis Hamilton amaro: “La gara è andata secondo previsioni. Ora voltiamo pagina verso il 2027”",
-   "estratto": "Lewis Hamilton chiude senza troppi sorrisi al termine del Gran Premio di Abu Dhabi, ventitreesimo ed ultimo appuntamento del Mondiale di Formula Uno 2026. Sotto le luci dei riflettori del tracciato…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/lewis-hamilton-amaro-la-gara-e-andata-secondo-previsioni-ora-voltiamo-pagina-verso-il-2027/",
-   "pubblicato": "2026-12-06T15:33:27+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -6.5,
-   "testate": 1
-  },
-  {
-   "titolo": "Charles Leclerc sincero: “Finalmente abbiamo chiuso con questa vettura”",
-   "estratto": "Charles Leclerc ha il morale decisamente basso al termine del Gran Premio di Abu Dhabi, ventitreesimo ed ultimo appuntamento del Mondiale di Formula Uno 2026. Sotto le luci dei riflettori del…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/charles-leclerc-deluso-eravamo-lontani-dagli-avversari-finalmente-abbiamo-chiuso-con-questa-vettura/",
-   "pubblicato": "2026-12-06T15:30:31+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 15.4,
-   "testate": 2
-  },
-  {
-   "titolo": "Verstappen prima della vittoria pensava al ritiro: “La macchina cade a pezzi. Se continua così potrei fermarmi”",
-   "estratto": "L'olandese nello stint centrale della gara si è molto lamentato per le difficoltà della sua Red Bull, paventando anche un possibile ritiro",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/verstappen-prima-della-vittoria-pensava-al-ritiro-la-macchina-cade-a-pezzi-se-continua-cosi-potrei-fermarmi",
-   "pubblicato": "2026-12-06T15:24:47+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 5.4,
-   "testate": 1
-  },
-  {
-   "titolo": "F1, pagelle GP Abu Dhabi 2026: Verstappen lancia un messaggio, Antonelli sempre davanti a Russell",
-   "estratto": "PAGELLE GP ABU DHABI F1 2026 Domenica 6 dicembre MAX VERSTAPPEN (Red Bull) 10: che vittoria! Da fuoriclasse. La 76a in carriera. Numeri che fanno spavento, come la sua fame, che non si sazia mai…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/f1-pagelle-gp-abu-dhabi-2026-verstappen-lancia-un-messaggio-antonelli-sempre-davanti-a-russell/",
-   "pubblicato": "2026-12-06T15:12:35+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 28.4,
-   "testate": 3
-  },
-  {
-   "titolo": "Kimi Antonelli guarda già avanti: “Testa al 2027 per ripetermi. Devo esaminare la stagione”",
-   "estratto": "Andrea Kimi Antonelli è comunque soddisfatto dopo aver concluso al terzo posto il Gran Premio di Abu Dhabi, ventitreesimo ed ultimo appuntamento del Mondiale di Formula Uno 2026. Sotto le luci dei…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/kimi-antonelli-chiude-in-bellezza-un-anno-straordinario-ora-vacanze-e-testa-al-2027-per-ripetermi/",
-   "pubblicato": "2026-12-06T15:07:20+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 13.3,
+   "punteggio": 10.7,
    "testate": 1
   },
   {
@@ -538,44 +754,8 @@
    "pubblicato": "2026-12-06T14:55:41+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 38.3,
-   "testate": 4
-  },
-  {
-   "titolo": "Team radio Ferrari | Hamilton: “Come abbiamo fatto a perdere così tanto con la strategia?”, Leclerc verso la fine: “Penso spegnerò la radio”",
-   "estratto": "Sesta e settima posizione per le due Ferrari ad Abu Dhabi",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/team-radio-ferrari-hamilton-come-abbiamo-fatto-a-perdere-cosi-tanto-con-la-strategia-leclerc-verso-la-fine-penso-spegnero-la-radio",
-   "pubblicato": "2026-12-06T14:53:41+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 33.3,
+   "punteggio": 25.5,
    "testate": 3
-  },
-  {
-   "titolo": "Verstappen-Lambiase, addio da film: vittoria in pista e lacrime via radio",
-   "estratto": "L'olandese ha completato una spettacolare rimonta nell'ultimo stint, festeggiando al meglio l'addio al suo storico ingegnere di pista",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/verstappen-lambiase-addio-da-film-vittoria-in-pista-e-lacrime-via-radio",
-   "pubblicato": "2026-12-06T14:52:53+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 10.3,
-   "testate": 2
-  },
-  {
-   "titolo": "Verstappen trionfa e si commuove ad Abu Dhabi: “Vittoria per mio zio scomparso”. E il pensiero a Lambiase",
-   "estratto": "Una vittoria spettacolare sul filo dei nervi, seguita da un post-gara carico di commozione e retroscena importanti. Max Verstappen ha chiuso la stagione 2026 trionfando sul circuito di Yas Marina al…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/verstappen-trionfa-e-si-commuove-ad-abu-dhabi-vittoria-per-mio-zio-scomparso-e-il-pensiero-a-lambiase/",
-   "pubblicato": "2026-12-06T14:52:50+00:00",
-   "tipo": "social",
-   "citazione": true,
-   "punteggio": 18.3,
-   "testate": 2
   },
   {
    "titolo": "F1 | Il capolavoro di Max: vince in rimonta ad Abu Dhabi con una magia. Piastri e Kimi a podio",
@@ -586,56 +766,8 @@
    "pubblicato": "2026-12-06T14:51:08+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 30.3,
-   "testate": 4
-  },
-  {
-   "titolo": "GP Abu Dhabi 2026, ordine di arrivo: McLaren la butta via, Max vince e piange con GP! Kimi 3°, Ferrari anonima: Hamilton 6°, poi Leclerc",
-   "estratto": "Il fuoriclasse olandese sfrutta il regalo McLaren e vince l'ultimo GP con Gianpiero Lambiase. Antonelli sul podio, Ferrari quarta forza",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-risultati/gp-abu-dhabi-classifica-ordine-arrivo-ferrari-antonelli-verstappen-hadjar-hamilton-piastri-mercedes-leclerc",
-   "pubblicato": "2026-12-06T14:45:51+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 38.3,
-   "testate": 4
-  },
-  {
-   "titolo": "Oscar Piastri: “Volevo la vittoria, ma questa è stata la mia migliore gara della stagione”",
-   "estratto": "Oscar Piastri si è dovuto accontentare della seconda posizione al GP di Abu Dhabi, atto finale del Campionato Mondiale 2026 di Formula 1 appena andato in archivio presso il tracciato di Yas Marina…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/f1-oscar-piastri-volevo-la-vittoria-ma-questa-e-stata-la-mia-migliore-gara-della-stagione/",
-   "pubblicato": "2026-12-06T14:44:57+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 5.3,
-   "testate": 1
-  },
-  {
-   "titolo": "Albo d’Oro GP Abu Dhabi",
-   "estratto": "Tutti i piloti e le vetture che hanno vinto a Yas Marina",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-albo-doro/f1-albo-doro-gp-abu-dhabi",
-   "pubblicato": "2026-12-06T14:31:49+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 0.2,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 GP Abu Dhabi 2026, Yas Marina: la cronaca della gara, minuto per minuto",
-   "estratto": "La cronaca live minuto per minuto del Gran Premio a Yas Marina, 23° e ultimo appuntamento della stagione 2026 di Formula 1",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-live/diretta-f1-gp-abu-dhabi-2026-yas-marina-gara-aggiornamenti-ferrari-leclerc-hamilton-antonelli-verstappen",
-   "pubblicato": "2026-12-06T14:30:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 0.2,
-   "testate": 1
+   "punteggio": 17.5,
+   "testate": 3
   },
   {
    "titolo": "MotoGP, Jorge Martin sotto i ferri: rimosse placche da spalla e polso destro",
@@ -646,7 +778,7 @@
    "pubblicato": "2026-12-06T13:36:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.0,
+   "punteggio": 7.2,
    "testate": 2
   },
   {
@@ -658,7 +790,7 @@
    "pubblicato": "2026-12-06T11:37:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.5,
+   "punteggio": -3.3,
    "testate": 1
   },
   {
@@ -670,7 +802,7 @@
    "pubblicato": "2026-12-06T11:05:04+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.3,
+   "punteggio": 1.6,
    "testate": 1
   },
   {
@@ -682,7 +814,7 @@
    "pubblicato": "2026-12-06T10:42:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.8,
+   "punteggio": -3.5,
    "testate": 1
   },
   {
@@ -694,7 +826,7 @@
    "pubblicato": "2026-12-06T10:25:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.2,
+   "punteggio": 4.4,
    "testate": 1
   },
   {
@@ -706,7 +838,7 @@
    "pubblicato": "2026-12-06T10:09:25+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.1,
+   "punteggio": 1.3,
    "testate": 1
   },
   {
@@ -718,7 +850,7 @@
    "pubblicato": "2026-12-06T09:36:28+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 5.0,
+   "punteggio": 2.2,
    "testate": 1
   },
   {
@@ -730,7 +862,7 @@
    "pubblicato": "2026-12-06T09:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.9,
+   "punteggio": 1.2,
    "testate": 1
   },
   {
@@ -742,7 +874,7 @@
    "pubblicato": "2026-12-06T08:43:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.2,
+   "punteggio": -4.0,
    "testate": 1
   },
   {
@@ -754,7 +886,7 @@
    "pubblicato": "2026-12-06T06:56:19+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.3,
+   "punteggio": 18.5,
    "testate": 2
   },
   {
@@ -766,7 +898,7 @@
    "pubblicato": "2026-12-06T05:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.8,
+   "punteggio": 3.0,
    "testate": 1
   },
   {
@@ -778,8 +910,8 @@
    "pubblicato": "2026-12-05T18:25:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 28.2,
-   "testate": 3
+   "punteggio": 15.4,
+   "testate": 2
   },
   {
    "titolo": "F1 | Antonelli, una prima fila in extremis. E la Mercedes scopre il fattore asfalto",
@@ -790,7 +922,7 @@
    "pubblicato": "2026-12-05T17:49:40+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.0,
+   "punteggio": 0.2,
    "testate": 1
   },
   {
@@ -802,7 +934,7 @@
    "pubblicato": "2026-12-05T17:28:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.1,
+   "punteggio": -2.8,
    "testate": 1
   },
   {
@@ -814,7 +946,7 @@
    "pubblicato": "2026-12-05T17:13:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.9,
+   "punteggio": 2.1,
    "testate": 2
   },
   {
@@ -826,7 +958,7 @@
    "pubblicato": "2026-12-05T17:08:09+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.1,
+   "punteggio": -7.9,
    "testate": 1
   },
   {
@@ -838,7 +970,7 @@
    "pubblicato": "2026-12-05T16:59:07+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 9.8,
+   "punteggio": 7.0,
    "testate": 2
   },
   {
@@ -850,7 +982,7 @@
    "pubblicato": "2026-12-05T16:45:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.8,
+   "punteggio": 5.0,
    "testate": 1
   },
   {
@@ -862,7 +994,7 @@
    "pubblicato": "2026-12-05T16:28:11+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.3,
+   "punteggio": -3.1,
    "testate": 1
   },
   {
@@ -874,7 +1006,7 @@
    "pubblicato": "2026-12-05T16:14:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -12.4,
+   "punteggio": -15.2,
    "testate": 1
   },
   {
@@ -886,19 +1018,7 @@
    "pubblicato": "2026-12-05T15:28:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 32.4,
-   "testate": 4
-  },
-  {
-   "titolo": "F1 | Capolavoro di Hadjar, che firma la prima pole ad Abu Dhabi davanti ad Antonelli. Ferrari lontane",
-   "estratto": "Da quando Hadjar è tornato dall'infortunio al polso è parso un altro. Non che quello di inizio stagione fosse andato male, tutt'altro. Ma quello della seconda parte di 2026 è un pilota forte, veloce…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-hadjar-pole-abu-dhabi-10880701/10880701/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-05T15:21:43+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 22.4,
+   "punteggio": 19.7,
    "testate": 3
   },
   {
@@ -910,7 +1030,7 @@
    "pubblicato": "2026-12-05T14:22:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.2,
+   "punteggio": -0.6,
    "testate": 1
   },
   {
@@ -922,20 +1042,8 @@
    "pubblicato": "2026-12-05T14:06:13+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.9,
+   "punteggio": -8.7,
    "testate": 1
-  },
-  {
-   "titolo": "F1 | Abu Dhabi, Libere 3: McLaren leader con Norris davanti a Russell. Max è 4°, Ferrari staccata",
-   "estratto": "Le sessioni di libere nel pomeriggio ad Abu Dhabi spesso non sono così rappresentative, date le temperature più elevate rispetto ai turni in notturna che cambiano il bilanciamento, rendendo il…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-abu-dhabi-libere-3-mclaren-leader-con-norris-davanti-a-russell-max-e-4-ferrari-lontana/10880651/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-05T11:46:55+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 31.5,
-   "testate": 4
   },
   {
    "titolo": "MotoGP | Holgado sorprende nella sua prima uscita: \"Il giorno più bello della mia vita\"",
@@ -946,31 +1054,7 @@
    "pubblicato": "2026-12-05T11:15:51+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -1.6,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Mercedes: l'ala ribaltabile è arrivata all'ultimo GP perché pensava che la FIA la vietasse per il 2027",
-   "estratto": "La grande sorpresa di questo weekend dal punto di vista tecnico ruota attorno a Mercedes, non solo per la scelta di dividere i due pacchetti aerodinamici, con Andrea Kimi Antonelli tornato alla…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-mercedes-lala-ribaltabile-e-arrivata-allultimo-gp-perche-pensava-che-la-fia-la-vietasse-per-il-2/10880603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-05T10:31:42+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 1.2,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Stroll piantato in FP2 perché aveva attivato il limitatore di velocità con un cazzotto sul volante",
-   "estratto": "Ci dobbiamo mettere d’accordo: se un pilota mette a repentaglio la sicurezza di un collega per una manovra assurda durante un turno di prove libere è passibile al più di una reprimenda, mentre se lo…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-stroll-piantato-in-fp2-perche-aveva-attivato-il-limitatore-di-velocita-con-un-cazzotto-sul-volan/10880606/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-05T09:41:34+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -7.0,
+   "punteggio": -4.4,
    "testate": 1
   },
   {
@@ -982,20 +1066,8 @@
    "pubblicato": "2026-12-05T09:22:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.9,
+   "punteggio": 0.1,
    "testate": 2
-  },
-  {
-   "titolo": "F1 | Pirelli ha finalizzato le gomme 2027: ecco la C6 e una seconda versione dell'intermedia",
-   "estratto": "L'inizio del mese di dicembre è sempre un momento molto importante per Pirelli, perché ha sempre definito la gamma di mescole per la stagione successiva e anche quest'anno ha rispettato la…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-pirelli-ha-finalizzato-le-gomme-2027-ecco-la-c6-e-una-seconda-versione-dellintermedia/10880594/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-05T08:51:05+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -7.2,
-   "testate": 1
   },
   {
    "titolo": "MotoGP | Marquez: \"Quando ho conquistato il titolo non volevo più ritirarmi, ma lo avevo già deciso\"",
@@ -1006,7 +1078,7 @@
    "pubblicato": "2026-12-05T08:32:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.7,
+   "punteggio": 4.9,
    "testate": 2
   },
   {
@@ -1018,8 +1090,8 @@
    "pubblicato": "2026-12-05T08:24:54+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.7,
-   "testate": 2
+   "punteggio": 2.9,
+   "testate": 1
   },
   {
    "titolo": "Marquez: “Il futuro? Non passerò da 300 a 0, se Alex me lo permette a gennaio farò la preparazione con lui da ‘sparring partner'”",
@@ -1030,7 +1102,7 @@
    "pubblicato": "2026-12-05T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.7,
+   "punteggio": -5.5,
    "testate": 1
   },
   {
@@ -1042,32 +1114,8 @@
    "pubblicato": "2026-12-04T17:40:36+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.0,
+   "punteggio": 14.2,
    "testate": 3
-  },
-  {
-   "titolo": "F1 | Red Bull c'è, ma la sorpresa è la McLaren: \"Non ce lo aspettavamo. Ci serve qualcosa in più per batterla\"",
-   "estratto": "McLaren vs Red Bull. Anche nell’ultimo Gran Premio dell’anno ad Abu Dhabi, per questi due squadra c’è qualcosa per cui lottare, dato che si giocano il terzo posto nel mondiale costruttori, che vale…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-red-bull-sorpesa-dalla-mclaren-e-veloce-non-ce-lo-aspettavamo/10880536/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-04T17:32:37+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 2.0,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Ferrari: a Yas Marina preoccupa più il passo gara della qualifica",
-   "estratto": "Il cambio di scenario non ha portato i benefici sperati. Cinque giorni dopo il difficile weekend di Lusail, la Ferrari ha ritrovato a Yas Marina molti dei problemi emersi in Qatar. A cambiare sono…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-ferrari-a-yas-marina-preoccupa-piu-il-passo-gara-della-qualifica/10880528/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-04T17:16:08+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -3.1,
-   "testate": 1
   },
   {
    "titolo": "Ritiro con contratto firmato fino al 2028: ecco perché Marquez non deve pagare penali a Ducati",
@@ -1078,7 +1126,7 @@
    "pubblicato": "2026-12-04T17:05:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.8,
+   "punteggio": 4.1,
    "testate": 2
   },
   {
@@ -1090,7 +1138,7 @@
    "pubblicato": "2026-12-04T16:37:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.3,
+   "punteggio": -18.1,
    "testate": 1
   },
   {
@@ -1102,7 +1150,7 @@
    "pubblicato": "2026-12-04T12:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.7,
+   "punteggio": 2.9,
    "testate": 2
   },
   {
@@ -1114,7 +1162,7 @@
    "pubblicato": "2026-12-04T08:40:20+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.7,
+   "punteggio": 2.0,
    "testate": 2
   },
   {
@@ -1126,8 +1174,8 @@
    "pubblicato": "2026-12-04T07:58:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.6,
-   "testate": 2
+   "punteggio": -8.2,
+   "testate": 1
   },
   {
    "titolo": "Marquez: “Attenti a Quartararo, ha solo un Mondiale, ma ne conquisterà tanti altri”",
@@ -1138,7 +1186,7 @@
    "pubblicato": "2026-12-04T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.7,
+   "punteggio": -11.5,
    "testate": 1
   },
   {
@@ -1150,7 +1198,7 @@
    "pubblicato": "2026-12-04T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.7,
+   "punteggio": -3.5,
    "testate": 1
   },
   {
@@ -1162,7 +1210,7 @@
    "pubblicato": "2026-12-03T20:10:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -12.4,
+   "punteggio": -15.2,
    "testate": 1
   },
   {
@@ -1174,7 +1222,7 @@
    "pubblicato": "2026-12-03T17:10:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 1.9,
+   "punteggio": -0.9,
    "testate": 2
   },
   {
@@ -1186,7 +1234,7 @@
    "pubblicato": "2026-12-03T16:45:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 1.8,
+   "punteggio": -1.0,
    "testate": 2
   },
   {
@@ -1198,7 +1246,7 @@
    "pubblicato": "2026-12-03T16:15:00+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": -5.4,
+   "punteggio": -8.2,
    "testate": 1
   },
   {
@@ -1210,7 +1258,7 @@
    "pubblicato": "2026-12-03T15:44:31+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.5,
+   "punteggio": 8.7,
    "testate": 3
   },
   {
@@ -1222,7 +1270,7 @@
    "pubblicato": "2026-12-03T14:42:05+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.2,
+   "punteggio": 8.5,
    "testate": 3
   },
   {
@@ -1234,7 +1282,7 @@
    "pubblicato": "2026-12-03T14:35:39+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.8,
+   "punteggio": -16.6,
    "testate": 1
   },
   {
@@ -1246,7 +1294,7 @@
    "pubblicato": "2026-12-03T11:42:13+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -9.5,
+   "punteggio": -12.3,
    "testate": 1
   },
   {
@@ -1258,7 +1306,7 @@
    "pubblicato": "2026-12-03T11:22:59+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -17.6,
+   "punteggio": -20.4,
    "testate": 1
   },
   {
@@ -1270,7 +1318,7 @@
    "pubblicato": "2026-12-03T09:45:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -23.0,
+   "punteggio": -25.8,
    "testate": 1
   },
   {
@@ -1282,7 +1330,7 @@
    "pubblicato": "2026-12-02T18:06:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -21.9,
+   "punteggio": -24.7,
    "testate": 1
   },
   {
@@ -1294,7 +1342,7 @@
    "pubblicato": "2026-12-02T17:00:24+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -27.2,
+   "punteggio": -30.0,
    "testate": 1
   },
   {
@@ -1306,7 +1354,7 @@
    "pubblicato": "2026-12-02T16:21:05+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -14.3,
+   "punteggio": -17,
    "testate": 1
   },
   {
@@ -1318,7 +1366,7 @@
    "pubblicato": "2026-12-02T16:01:57+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -12.4,
+   "punteggio": -15,
    "testate": 2
   },
   {
@@ -1330,7 +1378,7 @@
    "pubblicato": "2026-12-02T12:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -15.4,
+   "punteggio": -17,
    "testate": 1
   },
   {
@@ -1342,7 +1390,7 @@
    "pubblicato": "2026-12-02T11:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -23.7,
+   "punteggio": -25,
    "testate": 1
   },
   {
@@ -1354,7 +1402,7 @@
    "pubblicato": "2026-12-02T10:30:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.8,
+   "punteggio": -7,
    "testate": 2
   },
   {
@@ -1366,7 +1414,7 @@
    "pubblicato": "2026-12-02T10:22:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -20.8,
+   "punteggio": -22,
    "testate": 1
   },
   {
@@ -1378,7 +1426,7 @@
    "pubblicato": "2026-12-02T09:14:56+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -29.1,
+   "punteggio": -30,
    "testate": 1
   },
   {
@@ -1390,56 +1438,8 @@
    "pubblicato": "2026-12-02T08:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.3,
+   "punteggio": -7,
    "testate": 2
-  },
-  {
-   "titolo": "Test Valencia, l’analisi del passo gara ai raggi X: sfida Ducati-Honda, ma Bezzecchi c’è. Yamaha dispersa",
-   "estratto": "La sfida Quartararo-Acosta è già affascinante, ma la vera sorpresa è Fermín Aldeguer; Bagnaia in difficoltà, ma serve tempo",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/test-valencia-analisi-passo-gara-raggi-x-sfida-ducati-honda-bezzecchi-ce",
-   "pubblicato": "2026-12-02T08:29:18+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -21.3,
-   "testate": 1
-  },
-  {
-   "titolo": "Moreira: “Essere a meno di mezzo secondo da Quartararo che è stato il più veloce va bene, Valencia non è la mia pista preferita”",
-   "estratto": "Il pilota brasiliano ha commentato così il debutto in Honda HRC",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/moreira-honda-test-valencia-essere-mezzo-secondo-quartararo-va-bene",
-   "pubblicato": "2026-12-02T07:30:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -24.6,
-   "testate": 1
-  },
-  {
-   "titolo": "Zarco: “Honda nata bene, veloce sia sul giro secco che sul passo gara”",
-   "estratto": "Il pilota francese è soddisfatto del debutto della Honda 850",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/zarco-honda-nata-bene-veloci-sia-giro-secco-che-passo-gara-test-valencia-850",
-   "pubblicato": "2026-12-02T07:15:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -24.6,
-   "testate": 1
-  },
-  {
-   "titolo": "Tardozzi: “Successore Marquez? Ho letto almeno 10 nomi, ma sono tutte speculazioni”",
-   "estratto": "Il team manager di Ducati ha commentato così le voci di mercato",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/successore-marquez-tardozzi-letto-almeno-10-nomi-tutte-speculazioni-ducati-fernandez-martin",
-   "pubblicato": "2026-12-02T06:35:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -16.8,
-   "testate": 1
   }
  ]
 }

@@ -21,6 +21,7 @@ ap.add_argument("--zip", action="store_true")
 ARGS = ap.parse_args()
 DATI = QUI / "corsi" / ARGS.corso
 INFO = json.loads((DATI / "info.json").read_text())
+ETICH = INFO.get("etichetta", "Capitolo")   # «Argomento» per i corsi i cui documenti si chiamano così
 CORSO = INFO["nome"]
 sys.path.insert(0, str(DATI))
 
@@ -149,9 +150,9 @@ def html_mappa(c):
             voci = "".join(f"<li>{md(foglia(v[0], s['tipo']))}</li>" for v in s["voci"])
             return f'<div class="ramo {s["tipo"]}"><h3>{md(s["titolo"])}</h3><{L}>{voci}</{L}></div>'
         parte = f" ({gi + 1}/{len(gruppi)})" if len(gruppi) > 1 else ""
-        pagine.append(f"""<div class="pag"><div class="int"><b>Mappa concettuale{parte}</b><span>{CORSO} · Capitolo {c['n']}</span></div>
+        pagine.append(f"""<div class="pag"><div class="int"><b>Mappa concettuale{parte}</b><span>{CORSO} · {ETICH} {c['n']}</span></div>
 <div class="area"><svg></svg><div class="col">{''.join(box(s) for s in g[:meta])}</div>
-<div class="centro"><div class="radice">{md(c['titolo'])}<small>Capitolo {c['n']}</small></div></div>
+<div class="centro"><div class="radice">{md(c['titolo'])}<small>{ETICH} {c['n']}</small></div></div>
 <div class="col">{''.join(box(s) for s in g[meta:])}</div></div></div>""")
     return f"<!doctype html><html lang=it><meta charset=utf-8><style>{MAPPA_CSS}</style><body>{''.join(pagine)}<script>{MAPPA_JS}</script></body></html>"
 
@@ -215,7 +216,7 @@ def html_appunti(c):
     if c["n"] in APPUNTI:   # appunti scritti a mano: parole e struttura diverse dalla lezione
         return f"""<!doctype html><html lang=it><meta charset=utf-8><style>{TESTO_CSS}{APPUNTI_CSS}@page{{margin:22mm {MARGINE_NOTE} 20mm 18mm}}
 .blocchi td{{width:50%}} .d{{font-size:9pt;color:#333}} .calc{{font-family:'Liberation Mono',monospace;font-size:9.6pt}}</style><body>
-<div class="sopra">{CORSO} · Capitolo {c['n']} · appunti</div><h1>{md(c['titolo'])}</h1><hr class="linea">
+<div class="sopra">{CORSO} · {ETICH} {c['n']} · appunti</div><h1>{md(c['titolo'])}</h1><hr class="linea">
 {breve(c)}{APPUNTI[c['n']]}</body></html>"""
     corpo = []
     for i, s in enumerate(c["slide"], 1):
@@ -233,7 +234,7 @@ def html_appunti(c):
             corpo.append(f'{h}<{L} class="n">{"".join(f"<li>{nota(v[0])}</li>" for v in s["voci"])}</{L}>')
     f = "".join(f'<div class="f">{esc(x)}</div>' for x in FORMULE.get(c["n"], []))
     return f"""<!doctype html><html lang=it><meta charset=utf-8><style>{TESTO_CSS}{APPUNTI_CSS}@page{{margin:22mm {MARGINE_NOTE} 20mm 18mm}}</style><body>
-<div class="sopra">{CORSO} · Capitolo {c['n']} · appunti</div><h1>{md(c['titolo'])}</h1><hr class="linea">
+<div class="sopra">{CORSO} · {ETICH} {c['n']} · appunti</div><h1>{md(c['titolo'])}</h1><hr class="linea">
 {breve(c)}
 <div class="formule"><div class="tit">Formule e regole da sapere</div>{f}</div>{''.join(corpo)}</body></html>"""
 
@@ -248,7 +249,7 @@ def html_domande(c):
     if not e:
         e = "<p>In questo capitolo non ci sono calcoli: all'esame arriva come domanda aperta.</p>"
     return f"""<!doctype html><html lang=it><meta charset=utf-8><style>{TESTO_CSS}.d .nota{{margin:0 0 1mm}}</style><body>
-<div class="sopra">{CORSO} · Capitolo {c['n']}</div><h1>Domande ed esercizi</h1><hr class="linea">
+<div class="sopra">{CORSO} · {ETICH} {c['n']}</div><h1>Domande ed esercizi</h1><hr class="linea">
 <p class="nota">{esc(INFO.get("nota_esame", "Le domande qui sotto sono costruite dal programma e dagli appunti: non sono domande vere d'esame."))}</p>
 <h2>Domande aperte</h2>{d}<h2>Esercizi</h2>{e}</body></html>"""
 
@@ -258,7 +259,7 @@ MARGINE_NOTE = "55mm"   # spazio libero a destra negli appunti, per le note a ma
 
 def nome_cartella(c):
     t = re.sub(r"[:/\\?*\"<>|]", "", c["titolo"]).strip()
-    return f"Capitolo {c['n']:02d} - {t}"
+    return f"{ETICH} {c['n']:02d} - {t}"
 
 
 def main():

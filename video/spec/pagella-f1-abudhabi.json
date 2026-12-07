@@ -1,0 +1,118 @@
+{
+ "serie": "F1",
+ "titolo_breve": "Abu Dhabi: la pagella",
+ "fonte": "risultati ufficiali, calcolo GP Oggi",
+ "velocita": "+31%",
+ "scene": [
+  {
+   "foto": "Valtteri Bottas",
+   "hook": true,
+   "hook_titolo": "Bottas tra i peggiori",
+   "testo": "[Bottas] tra i peggiori del weekend: si è ritirato al giro 24."
+  },
+  {
+   "foto": "Valtteri Bottas",
+   "testo": "[Bottas]: ventunesimo in qualifica e ritirato al giro 24. Voto *cinque*."
+  },
+  {
+   "foto": "Charles Leclerc",
+   "alt": "pista_cina",
+   "pista": true,
+   "testo": "[Leclerc]: ottavo in qualifica e settimo in gara. Per lui oggi *sei*."
+  },
+  {
+   "foto": "Lewis Hamilton",
+   "alt": "pista_suzuka",
+   "pista": true,
+   "testo": "[Hamilton]: sesto in qualifica e sesto in gara. Si prende *sei e mezzo*."
+  },
+  {
+   "foto": "George Russell",
+   "alt": "pista_suzuka",
+   "pista": true,
+   "testo": "[Russell]: terzo in qualifica e quarto in gara. Gli diamo *sette e mezzo*."
+  },
+  {
+   "foto": "Kimi Antonelli",
+   "alt": "pista_suzuka",
+   "pista": true,
+   "testo": "[Antonelli]: secondo in qualifica e terzo in gara. Ha fatto 4 sorpassi. Voto *otto*."
+  },
+  {
+   "foto": "Oscar Piastri",
+   "alt": "pista_suzuka",
+   "pista": true,
+   "testo": "[Piastri]: quinto in qualifica e secondo in gara, partendo quinto. Per lui oggi *otto e mezzo*."
+  },
+  {
+   "foto": "Max Verstappen",
+   "alt": "pista_cina",
+   "pista": true,
+   "testo": "E poi il migliore: [Verstappen]. Quarto in qualifica e primo in gara, partendo quarto. Una prova da applausi. Voto *nove e mezzo*."
+  },
+  {
+   "foto": "Max Verstappen",
+   "pista": true,
+   "classifica": {
+    "titolo": "I nostri voti",
+    "righe": [
+     {
+      "pos": "",
+      "colore": "4781D7",
+      "nome": "Verstappen",
+      "voto": "9,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "F47600",
+      "nome": "Piastri",
+      "voto": "8,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "00D7B6",
+      "nome": "Antonelli",
+      "voto": "8",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "00D7B6",
+      "nome": "Russell",
+      "voto": "7,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "ED1131",
+      "nome": "Hamilton",
+      "voto": "6,5",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "ED1131",
+      "nome": "Leclerc",
+      "voto": "6",
+      "nota": " "
+     },
+     {
+      "pos": "",
+      "colore": "909090",
+      "nome": "Bottas",
+      "voto": "5",
+      "nota": " "
+     }
+    ]
+   },
+   "sub_top": 1360,
+   "testo": "Ecco la pagella completa."
+  }
+ ],
+ "finale": {
+  "foto": "Max Verstappen",
+  "domanda": "Che voto dai tu a Abu Dhabi?"
+ }
+}

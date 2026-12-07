@@ -43,7 +43,7 @@
    "team": "Mercedes",
    "colore": "00D7B6",
    "posizione": 3,
-   "punti": 292.0,
+   "punti": 294.0,
    "foto": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg/500px-KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg",
     "grande": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg/1280px-KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg",
@@ -60,7 +60,7 @@
    "team": "McLaren",
    "colore": "F47600",
    "posizione": 4,
-   "punti": 286.0,
+   "punti": 284.0,
    "foto": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg/500px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg",
     "grande": "https://upload.wikimedia.org/wikipedia/commons/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg",
@@ -433,7 +433,7 @@
    "posizione": 1,
    "team": "Mercedes",
    "colore": "00D7B6",
-   "punti": 734.0
+   "punti": 736.0
   },
   {
    "posizione": 2,
@@ -443,15 +443,15 @@
   },
   {
    "posizione": 3,
-   "team": "McLaren",
-   "colore": "F47600",
-   "punti": 486.0
-  },
-  {
-   "posizione": 4,
    "team": "Red Bull Racing",
    "colore": "4781D7",
    "punti": 485.0
+  },
+  {
+   "posizione": 4,
+   "team": "McLaren",
+   "colore": "F47600",
+   "punti": 484.0
   },
   {
    "posizione": 5,

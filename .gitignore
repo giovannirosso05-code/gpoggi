@@ -4,3 +4,7 @@ __pycache__/
 cache/
 foto_extra_lavoro/
 video/_cache/
+
+# Graphify (grafo della codebase)
+graphify-out/
+.graphify/

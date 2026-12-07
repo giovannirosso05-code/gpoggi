@@ -1,3 +1,31 @@
+# Guida tecnica del progetto (per Claude)
+
+## Regola ferrea
+Prima di cercare file o fare grep su tutta la repo, consulta sempre il grafo di Graphify/indice del progetto (`graphify-out/GRAPH_REPORT.md`, `graphify explain "X"`, `graphify path "A" "B"`, o il server MCP `graphify`). Leggi solo le righe strettamente necessarie dei file coinvolti. Non riscrivere interi file se basta una modifica mirata.
+
+## Stack
+- Python 3 (requests, pillow, beautifulsoup4, lxml: `requirements.txt`) per scraper, generatori del sito e video.
+- Sito statico in `docs/` (HTML/CSS/JS, GitHub Pages, dominio in `docs/CNAME`).
+- Cloudflare Worker in JavaScript (`worker/`: bot Telegram, voti), pubblicato a mano (`worker/LEGGIMI.md`).
+- Automazioni con GitHub Actions (`.github/workflows/`): dati, video, Telegram.
+- Video con Python (`video/`), voce edge-tts/Azure/Piper, browser Playwright/Chromium per rendering e controlli.
+
+## Directory principali
+- `/` → script `build_*.py` (generano le pagine e i dati di `docs/`), `scraper_f1.py`, `foto_*.py`, `telegram_*.py`, cache `*.json`.
+- `docs/` → sito pubblicato (`data/` JSON, `js/`, `css/`, `img/`, pagine generate).
+- `video/` → generatori video (`notizia_sub.py`, `pagella_auto.py`, `lezione.py`, `orari_gp.py`…), `spec/` scalette, `lezione_testi_*` testi delle lezioni.
+- `studio/` → strumenti per le lezioni universitarie (`cartelle.py`, `corsi/<sigla>/`).
+- `worker/` → Cloudflare Worker. `tools/` → `controllo_geometria.py`. `invio/` → file da mandare su Telegram.
+
+## Comandi
+- Installazione: `pip install -r requirements.txt`
+- Build dei dati e del sito (come il workflow `update-data.yml`): `python scraper_f1.py && python build_news.py && python build_orari_gara.py && python build_formule.py && python build_calendari.py && python build_pagine_gp.py && python build_pagine_seo.py && python build_sitemap.py`
+- Dev (anteprima locale del sito): `python3 -m http.server 8000 -d docs`
+- Test/controllo prima di pubblicare: `python3 tools/controllo_geometria.py` (deve dare 0 segnalazioni). Non esiste una suite di test automatici.
+- Grafo della codebase: `graphify update .`
+
+---
+
 # GP Oggi: regole fisse per video, copertine e didascalie
 
 Decise con il proprietario del canale (TikTok @gp.oggi, sito gpoggi.it). Valgono per ogni video fatto a mano o in sessione.

@@ -1,7 +1,8 @@
 /* Domande aperte probabili (costruite dagli appunti e dai documenti del corso: NON sono domande vere d'esame)
    e esercizi svolti. d = domanda, p = punti da toccare nella risposta. */
-const DOMANDE = {
-13: [
+const DOMANDE = {};
+const ESERCIZI = {};
+DOMANDE[13] = [
  {d:"Qual è la nozione di contratto di trasporto e chi sono le parti nel trasporto di persone e di cose?",
   p:["<b>Articolo 1678 c.c.</b>: il vettore si obbliga, verso corrispettivo, a trasferire persone o cose da un luogo a un altro",
      "Definizione <b>unica</b>: vale per tutte le modalità, nazionali e internazionali, di persone e di cose",
@@ -48,11 +49,8 @@ const DOMANDE = {
      "Misura: <b>collo</b>, <b>unità</b>, <b>peso lordo</b>; moneta: euro o <b>diritti speciali di prelievo</b> (unità di conto creata dal FMI)",
      "Non si possono fissare limiti inferiori a quelli di legge",
      "Si supera con: <b>dolo/colpa grave</b> (atto intenzionale, atto temerario e consapevole); <b>accordo</b> o dichiarazione unilaterale; <b>dichiarazione di valore</b>"]},
-],
-};
-
-const ESERCIZI = {
-13: [
+];
+ESERCIZI[13] = [
  {t:"Una merce di 200 kg del valore di 5.000 euro viene danneggiata durante il trasporto. Il limite del debito previsto dalla normativa è di 10 euro al chilo. Quanto deve risarcire il vettore, se non c'è dolo né colpa grave e non c'è dichiarazione di valore?",
   s:["Limite = 10 euro/kg × 200 kg = 2.000 euro","Il danno reale (5.000 euro) è più alto del limite","Il risarcimento è fermato al limite"],
   r:"2.000 euro (numeri di esempio, inventati per allenarsi)", src:"allenamento"},
@@ -65,5 +63,4 @@ const ESERCIZI = {
  {t:"Un'impresa italiana vende una partita di merce a un cliente in Marocco. Il vettore trasporta il carico. Chi sono caricatore/mittente e destinatario? Quando il destinatario può chiedere il risarcimento per un danno al carico?",
   s:["Caricatore (mare) o mittente = il venditore, che stipula con il vettore","Destinatario = l'acquirente, terzo a favore del quale è stipulato il contratto","Acquista i diritti quando chiede la riconsegna, a carico arrivato (o termine scaduto)","Solo dopo aver pagato ciò che deve (trasporto se a suo carico; prezzo delle merci se riscuote il vettore)"],
   r:"Venditore = caricatore/mittente · acquirente = destinatario · diritti alla richiesta di riconsegna, dopo il pagamento", src:"allenamento"},
-],
-};
+];

@@ -1,0 +1,87 @@
+from lezione_testi_dtn import S
+
+TITOLO = "Le autostrade"
+INTRO = """Le autostrade sono un caso di studio perfetto per una domanda che attraversa tutto il corso: le infrastrutture le deve gestire il pubblico o il privato? La storia italiana oscilla tra i due modelli, dal 1924 a oggi, con una svolta drammatica nel 2018, il crollo del ponte Morandi. Vediamo che cos'è un'autostrada per il codice della strada, i tre regimi possibili con vantaggi e svantaggi, la storia, le criticità del sistema e quello che cambierà con la nuova società Autostrade dello Stato."""
+
+SCHERMATE = [
+    S("lista", "Che cos'è un'autostrada", [
+        ("**Demanio eventuale**|infrastruttura lineare, di regola dello Stato",
+         """Le autostrade, come le strade, fanno parte del demanio eventuale, e di regola sono infrastrutture lineari di proprietà dello Stato. Le loro caratteristiche le descrive il codice della strada."""),
+        ("Caratteristiche|carreggiate separate da spartitraffico, almeno 2 corsie, emergenza, recinzione",
+         """Carreggiate indipendenti o separate da uno spartitraffico invalicabile; almeno due corsie per carreggiata; dovrebbe esserci sempre la corsia di emergenza; recinzione completa ai lati."""),
+        ("E ancora|niente accessi privati, segnali di inizio e fine, aree di servizio, divieti per alcuni veicoli",
+         """E poi niente accessi privati, segnali di inizio e fine, aree di servizio e parcheggio, servizi di assistenza agli utenti, divieto di accesso per alcune categorie di veicoli."""),
+        ("Il **pedaggio** non è essenziale|esistono autostrade gratuite",
+         """Attenzione a una domanda trabocchetto: il pedaggio non è un elemento che definisce l'autostrada. Esistono autostrade gratuite."""),
+    ]),
+    S("tabella", "Tre regimi di costruzione e gestione", [
+        ("**Stato diretto**|paga il **contribuente**, anche chi non la usa; accesso gratuito|lo Stato fa l'**imprenditore**",
+         """Ci sono tre modi di organizzare costruzione e gestione. Primo: le costruisce e gestisce direttamente lo Stato. Il costo ricade sui contribuenti, anche su chi l'autostrada non la usa mai; l'accesso è gratuito, quindi sono avvantaggiati gli utenti e svantaggiati i contribuenti. E lo Stato fa l'imprenditore."""),
+        ("**Privati**|gara e concessione a termine; paga l'**utente** con il pedaggio|lo Stato **vigila**; tariffe controllate",
+         """Secondo: le gestiscono i privati. Si risparmiano risorse pubbliche e si sfruttano le competenze dei privati. I privati si scelgono con gara, e il vincitore ottiene una concessione con una durata massima, per garantire la concorrenza per il mercato. I costi ricadono sulla società, che li copre con il pedaggio. Lo Stato non è più imprenditore ma vigila, e controlla le tariffe, perché ogni privato è monopolista nella sua tratta."""),
+        ("**Misto**|alcune tratte statali gratuite, la maggior parte a pedaggio|è il modello italiano",
+         """Terzo: il regime misto, alcune autostrade statali e gratuite, la maggioranza gestita da privati e a pedaggio. È il caso italiano."""),
+    ], colonne=["Regime", "Chi paga e come", "Ruolo dello Stato"]),
+    S("flusso", "La storia: un pendolo tra privato e pubblico", [
+        ("**1924**: Milano–Laghi|prima autostrada, **privata** in concessione",
+         """Ora la storia, che gli appunti raccontano come un pendolo. Nel 1924 nasce la prima tratta autostradale italiana, la Milano Laghi: modello privato. I privati costruiscono con i propri soldi, avendo una concessione dallo Stato."""),
+        ("**Anni '30**: i privati falliscono|nasce l'**ANAS**, azienda pubblica",
+         """Negli anni trenta i privati falliscono: non ce la fanno a costruire e gestire con le proprie risorse. Il pendolo va verso il pubblico: lo Stato istituisce l'ANAS, azienda nazionale autonoma delle strade statali."""),
+        ("**Anni '60-'70**: si costruisce la rete|Stato o società a partecipazione pubblica",
+         """All'ANAS viene affidato il compito di costruire, gestire e mantenere le autostrade, che vengono costruite negli anni sessanta e settanta, dallo Stato o da società autostradali a partecipazione pubblica. Alla fine degli anni settanta la costruzione è finita, e il problema diventa mantenere e migliorare."""),
+        ("**Anni '90**: privatizzazione|Autostrade per l'Italia (Benetton), gruppo Gavio",
+         """Negli anni novanta prevale ovunque l'idea della privatizzazione: si pensa che i privati investano meglio. Le società nate pubbliche vengono privatizzate. Le due principali: Autostrade per l'Italia, controllata dalla famiglia Benetton, e il gruppo Gavio."""),
+        ("**14 agosto 2018**: crollo del ponte Morandi|svolta pubblica: MEF e ART",
+         """Il 14 agosto 2018 crolla il ponte Morandi. Si accendono i fari sul modello privato: il timore che il privato, guidato dal profitto, non voglia spendere in manutenzione, e la critica all'assenza di controlli pubblici. La svolta: Autostrade per l'Italia passa sotto il controllo del MEF, e all'autorità di regolazione dei trasporti vengono dati poteri regolatori su canoni e pedaggi."""),
+    ]),
+    S("lista", "L'ANAS oggi", [
+        ("**SpA a controllo pubblico**|dal 2018 nel **Polo infrastrutture** del gruppo FS",
+         """L'ANAS oggi è una società per azioni a controllo pubblico, e dal 2018 fa parte del polo infrastrutture del gruppo Ferrovie dello Stato, partecipato interamente dal MEF."""),
+        ("Durata fino al **2100**|scioglimento anticipato o proroga possibili",
+         """La sua durata è fissata fino al 2100, salvo scioglimento anticipato o proroga. Vedrete che la stessa data torna per Ferrovie dello Stato e per Autostrade dello Stato."""),
+        ("⚠ Frase confusa negli appunti|«controllo… all'interno delle **ferrovie**»",
+         """Una nota sugli appunti: quando raccontano la nascita dell'ANAS negli anni trenta, dicono che lo Stato comincia a esercitare un controllo su un'attività imprenditoriale «all'interno delle ferrovie». Nel contesto si parla di strade: è quasi certamente un errore di trascrizione. Anche la privatizzazione di Autostrade per l'Italia è collocata genericamente negli anni novanta."""),
+    ]),
+    S("lista", "Cinque criticità del sistema", [
+        ("1. **Frammentazione** della rete|tante tratte, niente uniformità né economie di scala",
+         """Gli appunti elencano cinque criticità. La prima è la frammentazione: la rete è divisa in tante tratte, ciascuna con il suo gestore monopolista. Manca uniformità e si perdono le economie di scala."""),
+        ("2. **Affidamenti diretti** e proroghe|la gara c'è sulla carta, non nei fatti",
+         """La seconda: le gare sono state pochissime, le concessioni continuamente prorogate. La concorrenza per il mercato, che dovrebbe venire dalla gara, di fatto non c'è stata. La gara è sulla carta, non nei fatti."""),
+        ("3. **Norme frammentate**|disorganiche e confuse",
+         """La terza: le norme sono frammentate, disorganiche e abbastanza confuse."""),
+        ("4. **Troppi controllori**|MIT, MEF, ANSFISA, ART, ANAC, AGCM, Corte dei conti",
+         """La quarta: troppi soggetti con poteri di regolazione e controllo. Il MIT, il MEF, l'agenzia nazionale per la sicurezza delle ferrovie e delle infrastrutture stradali e autostradali, l'autorità di regolazione dei trasporti, l'autorità anticorruzione, l'antitrust e la Corte dei conti. Quando controllano in sette, spesso nessuno controlla davvero."""),
+        ("5. Nessuna **visione politica di lungo termine**",
+         """La quinta: manca una visione politica di lungo termine sulla gestione delle autostrade."""),
+    ]),
+    S("tabella", "Oggi e domani", [
+        ("**A pedaggio**|società autostradali in concessione: pubbliche, partecipate ANAS, private|**Autostrade dello Stato SpA**, affidamenti **in house**",
+         """Oggi le autostrade a pedaggio, la maggior parte, sono date in concessione a società autostradali: alcune pubbliche, alcune controllate dall'ANAS, alcune ancora private. Domani la loro gestione passerà ad Autostrade dello Stato, una società istituita nel 2024 ma non ancora operativa: lo diventerà man mano che scadono le concessioni attuali."""),
+        ("**Gratuite**|ANAS|restano all'ANAS",
+         """Le autostrade gratuite, molte meno, sono gestite dall'ANAS, e continueranno a esserlo."""),
+    ], colonne=["Autostrade", "Oggi", "Domani"]),
+    S("lista", "Autostrade dello Stato SpA", [
+        ("Società **pubblica**|interamente del MEF, controllo del MIT, durata fino al 2100",
+         """Vediamola meglio. È una società pubblica, interamente partecipata dal MEF e sotto controllo del MIT, con durata fino al 2100, prorogabile o anticipabile."""),
+        ("Come gestirà|costituendo società pubbliche o comprando quote delle private esistenti",
+         """Gestirà le autostrade a pedaggio costituendo società autostradali pubbliche, oppure acquisendo partecipazioni nelle società private esistenti."""),
+        ("Affidamento **in house**|diretto, **senza gara**: niente concorrenza per il mercato",
+         """E affiderà la gestione delle tratte in house, cioè direttamente, senza gara, a queste società pubbliche. Notate la conseguenza: modello fortemente pubblico, e nessuno spazio per la concorrenza per il mercato."""),
+        ("Perché|si ritiene che il privato insegua il profitto e non sappia gestirle",
+         """E niente più società private nelle autostrade a pedaggio. La ragione, secondo gli appunti: si ritiene che il privato insegua il profitto e non sia in grado di gestirle. È il pendolo che, dopo il Morandi, torna verso il pubblico."""),
+    ]),
+    S("lista", "I servizi autostradali", [
+        ("Che cosa sono|funzionali al transito: soccorso ai veicoli guasti, carburante",
+         """Ultimo punto: i servizi autostradali, cioè quelli che servono al transito, come l'assistenza ai veicoli guasti e il rifornimento di carburante."""),
+        ("Chi li presta|ANAS, domani Autostrade dello Stato; fornitori terzi (autogrill); società autostradali, direttamente o con gara",
+         """Possono prestarli l'ANAS, e domani anche Autostrade dello Stato; fornitori terzi, come gli autogrill; o le società autostradali, direttamente o affidandoli a terzi con gara."""),
+    ]),
+    S("ricorda", "Da ricordare per l'esame", [
+        ("Il pedaggio **non** definisce l'autostrada",
+         """Riepilogo. Il pedaggio non è un elemento essenziale dell'autostrada."""),
+        ("Il pendolo|1924 privato → anni '30 ANAS → anni '90 privatizzazione → 2018 Morandi → 2024 Autostrade dello Stato",
+         """La storia è un pendolo: privato nel 1924, pubblico con l'ANAS negli anni trenta, privatizzazione negli anni novanta, svolta pubblica dopo il Morandi, e dal 2024 Autostrade dello Stato."""),
+        ("Il futuro|**in house**, senza gara: modello fortemente pubblico",
+         """E il futuro è un affidamento in house, senza gara: il contrario della concorrenza per il mercato che abbiamo visto in porti e aeroporti. È un buon punto di confronto da portare all'esame."""),
+    ]),
+]

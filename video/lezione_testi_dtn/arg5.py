@@ -1,0 +1,83 @@
+from lezione_testi_dtn import S
+
+TITOLO = "Le ferrovie: l'infrastruttura"
+INTRO = """In questo capitolo guardiamo la ferrovia come infrastruttura: chi possiede e gestisce la rete, e con quali regole. La particolarità italiana è che chi gestisce i binari e chi fa viaggiare i treni appartengono allo stesso gruppo, Ferrovie dello Stato. L'Unione europea lo permette, ma solo con regole precise per evitare favoritismi. Vediamo il gruppo, l'integrazione verticale, RFI con i suoi atti, compiti ed entrate, e i quattro tipi di servizi ferroviari."""
+
+SCHERMATE = [
+    S("mappa", "Il gruppo Ferrovie dello Stato", [
+        ("**FS SpA** capogruppo|formalmente privata, capitale del **MEF**, fino al 2100",
+         """Le ferrovie sono organizzate in un gruppo societario. Al vertice c'è Ferrovie dello Stato SpA: formalmente una società privata, ma tutto il suo capitale, e quindi il controllo di tutte le società del gruppo, è in mano al MEF. Durata fino al 2100, con possibilità di scioglimento anticipato o proroga."""),
+        ("**Polo infrastrutture**|RFI, e anche ANAS",
+         """Il gruppo ha quattro poli. Il polo infrastrutture, con RFI, che gestisce la rete; e, come abbiamo visto, anche l'ANAS."""),
+        ("**Polo passeggeri**|Trenitalia",
+         """Il polo passeggeri, con Trenitalia."""),
+        ("**Polo logistica**|Mercitalia Logistics",
+         """Il polo logistica, cioè il trasporto merci, con Mercitalia Logistics."""),
+        ("**Polo urbano**",
+         """E il polo urbano."""),
+    ]),
+    S("lista", "Gestore e prestatori", [
+        ("**RFI**: gestore dell'infrastruttura|in **monopolio**, unico a gestire la rete",
+         """RFI, rete ferroviaria italiana, è il gestore dell'infrastruttura: opera in monopolio, perché è l'unico soggetto che gestisce la rete."""),
+        ("**Trenitalia** e **Mercitalia**: prestatori|in **concorrenza** con altre imprese ferroviarie",
+         """Trenitalia e Mercitalia invece non gestiscono la rete: prestano il servizio di trasporto, e lo fanno in concorrenza con altre imprese ferroviarie."""),
+        ("**Principio di separazione**|gestione della rete ≠ servizio di trasporto, ma **stesso gruppo**",
+         """C'è quindi un principio di separazione tra gestione dell'infrastruttura e prestazione del servizio. Con una peculiarità: le società sono separate, ma appartengono allo stesso gruppo. Ed è qui che nasce il problema."""),
+    ]),
+    S("lista", "L'integrazione verticale e le sue regole", [
+        ("**Impresa a integrazione verticale**|il gestore è controllato da chi controlla anche i prestatori",
+         """Per il diritto dell'Unione c'è integrazione verticale quando il gestore della rete è controllato da un'impresa, qui Ferrovie dello Stato, che controlla anche i fornitori del servizio, qui Trenitalia e Mercitalia. Il rischio è un conflitto di interessi: il gestore potrebbe favorire i treni di famiglia, alterando la concorrenza."""),
+        ("Entità **giuridicamente distinta**|e **divieto di influenza** dei prestatori sulle decisioni del gestore",
+         """Per questo l'Unione fissa alcune regole. Il gestore deve essere un'entità giuridicamente distinta dai prestatori. E chi presta i servizi non deve influire sulle decisioni del gestore."""),
+        ("**Divieto di trasferimenti finanziari**|il gestore non finanzia i prestatori",
+         """C'è il divieto di trasferimenti finanziari dal gestore ai prestatori: se uno finanziasse l'altro, il gioco concorrenziale sarebbe falsato."""),
+        ("Persone diverse|niente doppi incarichi; **2 anni** di attesa dopo l'incarico",
+         """E ci sono regole sulle persone: i membri del consiglio di amministrazione e i responsabili del gestore non possono sedere anche nel consiglio di Trenitalia; e chi ha preso decisioni per il gestore non può farlo per un prestatore per due anni dalla fine dell'incarico. È lo stesso spirito della separazione nei porti, applicato dentro un gruppo."""),
+    ]),
+    S("flusso", "RFI e lo Stato: tre atti", [
+        ("**Concessione**|rilasciata dal **MIT**",
+         """RFI gestisce la maggior parte della rete italiana, e il suo rapporto con lo Stato passa per tre atti. Primo, la concessione, rilasciata dal MIT."""),
+        ("**Contratto di programma**|parte servizi + parte investimenti (con eventuali finanziamenti statali)",
+         """Secondo, il contratto di programma: lo Stato vuole sapere che cosa farà chi gestisce la rete. Ha due parti: la parte servizi, con i servizi che RFI copre, e la parte investimenti, con gli investimenti previsti e gli eventuali finanziamenti statali."""),
+        ("**Autorizzazione di sicurezza**|ANSFISA; 5 anni, rinnovabile senza limiti, controllo ogni 5 anni",
+         """Terzo, l'autorizzazione di sicurezza, rilasciata dall'ANSFISA: accerta che RFI abbia i requisiti per operare in sicurezza. Se cambiano i requisiti va rivista, se vengono meno può decadere. Dura cinque anni, è rinnovabile senza limiti, ma ogni cinque anni c'è un controllo."""),
+    ]),
+    S("lista", "I compiti di RFI e il PIR", [
+        ("Progettare, costruire, gestire, mantenere|e **controllare la circolazione** in sicurezza",
+         """I compiti di RFI: progettare, costruire, gestire e mantenere la rete, e controllare che i treni circolino in sicurezza."""),
+        ("**Assegnare le tracce**|il diritto di occupare la linea in un certo giorno e ora",
+         """Assegnare capacità e tracce: un treno per circolare ha bisogno del diritto di occupare la linea in un certo giorno e a una certa ora. Chi decide chi va dove? RFI. Lo vedremo in dettaglio nel capitolo sul mercato ferroviario."""),
+        ("Determinare e riscuotere i **canoni**",
+         """Determinare e riscuotere i canoni."""),
+        ("**PIR**, prospetto informativo di rete|accesso, tracce, canoni, manutenzioni, controversie; online e cartaceo; lo controlla l'**ART**",
+         """E pubblicare il prospetto informativo di rete, il PIR. Dice alle imprese a quali condizioni accedere, con quali criteri si assegnano le tracce e si calcolano i canoni, quali manutenzioni sono programmate, e come si risolvono le controversie con RFI. Sta sul sito, e su carta, per cui RFI può chiedere solo il costo della fotocopia. Che sia veritiero lo controlla l'autorità di regolazione dei trasporti."""),
+    ]),
+    S("lista", "Le entrate di RFI", [
+        ("**Canoni** di utilizzo della rete|li fissa RFI sui criteri di massima dell'**ART**, pubblicati nel PIR",
+         """Le entrate. Prima di tutto i canoni pagati dalle imprese ferroviarie per usare la rete. Li fissa RFI, ma sulla base di criteri di massima stabiliti dall'ART e pubblicati nel PIR. Ci sono state controversie proprio su questo: i criteri dovrebbero essere abbastanza ampi da lasciare un po' di autonomia a RFI."""),
+        ("**Corrispettivi** per servizi|es. binari morti",
+         """Poi i corrispettivi per servizi specifici, come i binari morti."""),
+        ("**Contributi statali** ed entrate eventuali|investimenti, manutenzione",
+         """I contributi statali, per esempio per nuovi investimenti e manutenzione, e altre entrate pubbliche o private eventuali."""),
+        ("**Equilibrio economico entro 5 anni**|entrate contro costi, ammortamenti, remunerazione del capitale",
+         """E un obbligo: raggiungere l'equilibrio economico entro cinque anni tra entrate da una parte, e costi dell'infrastruttura, ammortamenti e remunerazione del capitale investito dall'altra."""),
+    ]),
+    S("tabella", "I quattro tipi di servizi ferroviari", [
+        ("**Pacchetto minimo di accesso**|tracce, uso dell'infrastruttura, scambi, circolazione, informazioni|obbligatorio, **gratuito** (secondo gli appunti)",
+         """Ultimo tema, i servizi ferroviari, in quattro gradini. Il pacchetto minimo di accesso: assegnazione delle tracce, diritto di usare l'infrastruttura, scambi e raccordi, regolazione della circolazione e informazioni indispensabili. Ci devono essere sempre. Gli appunti dicono che sono offerti gratuitamente; tenete presente che normalmente sono compresi nel canone di accesso, quindi chiarite questo punto sul manuale."""),
+        ("**Servizi obbligatori**|stazioni passeggeri, scali merci, aree di manovra, manutenzione|obbligatori, **a pagamento**",
+         """I servizi obbligatori: stazioni passeggeri, scali merci, aree di manovra, centri di manutenzione. RFI deve fornirli, a pagamento."""),
+        ("**Complementari**|preriscaldamento, acqua, treni speciali|facoltativi, a pagamento",
+         """I servizi complementari, come il preriscaldamento dei treni, il rifornimento idrico, l'assistenza ai treni speciali: forniti facoltativamente, a pagamento."""),
+        ("**Accessori**|informazioni complementari, ispezione del materiale rotabile|solo **se disponibili**, a pagamento",
+         """E gli accessori, come informazioni complementari e ispezione tecnica del materiale rotabile, forniti solo se disponibili, a pagamento. Un trucco per ricordarli: si scende da «sempre e gratis» a «solo se c'è»."""),
+    ], colonne=["Servizio", "Esempi", "Regime"]),
+    S("ricorda", "Da ricordare per l'esame", [
+        ("RFI = gestore in monopolio|Trenitalia e Mercitalia = prestatori in concorrenza",
+         """Riepilogo. RFI gestisce la rete in monopolio; Trenitalia e Mercitalia fanno trasporto in concorrenza."""),
+        ("Integrazione verticale ammessa **con regole**|entità distinte, niente influenza, niente soldi, niente doppi incarichi, 2 anni",
+         """Stare nello stesso gruppo è ammesso, ma con cinque regole contro il conflitto di interessi."""),
+        ("Tre atti|concessione MIT, contratto di programma, autorizzazione ANSFISA (5 anni)",
+         """Tre atti con lo Stato, e il PIR come documento chiave, controllato dall'ART."""),
+    ]),
+]

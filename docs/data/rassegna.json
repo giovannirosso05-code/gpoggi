@@ -1,6 +1,90 @@
 {
- "generato_il": "2026-12-12T09:06:32+00:00",
+ "generato_il": "2026-12-12T11:48:56+00:00",
  "articoli": [
+  {
+   "titolo": "FIA Global Kart, arriva nel 2027 la nuova generazione di kart a costo ridotto: Antonelli ambasciatore",
+   "estratto": "Il fresco campione del mondo sponsorizza la nuova iniziativa FIA che promette di più che dimezzare il costo d'ingresso dei giovani nel motorsport",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/fia-global-kart-2027-nuova-generazione-kart-low-cost-kimi-antonelli-ambasciatore",
+   "pubblicato": "2026-12-12T11:15:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 11.9,
+   "testate": 1
+  },
+  {
+   "titolo": "Masi, Latifi, Wheatley…cosa fanno oggi i protagonisti del GP di Abu Dhabi 2021?",
+   "estratto": "Sono ormai trascorsi già 5 anni dalla conclusione del GP più controverso nella storia recente della Formula 1",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/masi-latifi-wheatley-cosa-fanno-oggi-i-protagonisti-del-gp-di-abu-dhabi-2021",
+   "pubblicato": "2026-12-12T10:52:42+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.8,
+   "testate": 1
+  },
+  {
+   "titolo": "F1, respinto il diritto di revisione della McLaren: la classifica mondiale non cambia",
+   "estratto": "La McLaren incassa il no definitivo della FIA e deve arrendersi: il risultato del Gran Premio di Abu Dhabi 2026 non cambia e il terzo posto nel Mondiale Costruttori resta nelle mani della Red Bull…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/f1-respinto-il-diritto-di-revisione-della-mclaren-la-classifica-mondiale-non-cambia/",
+   "pubblicato": "2026-12-12T10:04:42+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 1.6,
+   "testate": 2
+  },
+  {
+   "titolo": "MotoGP | Le Mans avvia i lavori per il nuovo asfalto del Circuito Bugatti",
+   "estratto": "Al fine di preservare la qualità della pista e garantire condizioni ottimali di aderenza e planarità, all’inizio di ottobre il Syndicat Mixte delle 24 Ore di Le Mans e l’Automobile Club de l’Ouest…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-le-mans-avvia-i-lavori-per-il-nuovo-asfalto-del-circuito-bugatti/10879286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-12T10:00:05+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.5,
+   "testate": 1
+  },
+  {
+   "titolo": "La FIA respinge il ricorso McLaren: Norris è penalizzato, la Red Bull resta terza nel Costruttori",
+   "estratto": "La Federazione respinge l'appello della scuderia di Woking al Diritto di Revisione della penalità inflitta a Lando dopo la fine del GP di Abu Dhabi",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/fia-respinge-ricorso-mclaren-norris-penalizzato-red-bull-resta-terza-costruttori",
+   "pubblicato": "2026-12-12T09:55:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 13.5,
+   "testate": 2
+  },
+  {
+   "titolo": "Valentino Rossi prevede: “Acosta, Bezzecchi e Bagnaia i favoriti per il 2027 in MotoGP. Spero in Bulega”",
+   "estratto": "Il mercato piloti e gli equilibri tecnici della MotoGP guardano già al 2027, con una griglia che si prepara a cambiare volto e nuovi protagonisti pronti a contendersi il titolo iridato. A tracciare…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/valentino-rossi-prevede-acosta-bezzecchi-e-bagnaia-i-favoriti-per-il-2027-in-motogp-spero-in-bulega/",
+   "pubblicato": "2026-12-12T09:24:33+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 36.4,
+   "testate": 3
+  },
+  {
+   "titolo": "Verstappen salta il Galà FIA di Shangai: assente per “ragioni personali”",
+   "estratto": "Il quattro volte campione, giunto secondo nel Mondiale quest'anno, non sarà presente alla premiazione di fine stagione",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/verstappen-salta-il-gala-fia-di-shangai-assente-per-ragioni-personali",
+   "pubblicato": "2026-12-12T09:02:11+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 8.3,
+   "testate": 1
+  },
   {
    "titolo": "F1 | La FIA respinge il ricorso McLaren sulla penalità a Norris: Red Bull resta terza nel costruttori",
    "estratto": "La FIA ha respinto la richiesta di revisione presentata dalla McLaren in merito alla penalità inflitta a Lando Norris per il duello con George Russell ad Abu Dhabi, confermando così la decisione…",
@@ -10,8 +94,8 @@
    "pubblicato": "2026-12-12T09:02:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.0,
-   "testate": 1
+   "punteggio": 13.3,
+   "testate": 2
   },
   {
    "titolo": "Verstappen cannibale: “Spettacolo? No grazie. Meglio 10 vittorie prevedibili che 3 sofferte. Conta solo diventare campioni”",
@@ -22,7 +106,7 @@
    "pubblicato": "2026-12-12T08:44:02+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.9,
+   "punteggio": 8.2,
    "testate": 1
   },
   {
@@ -34,8 +118,20 @@
    "pubblicato": "2026-12-12T08:43:27+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 26.9,
+   "punteggio": 26.2,
    "testate": 2
+  },
+  {
+   "titolo": "F1 | Ghini: \"Il 'vincerò' di Domenicali non sfiora la Ferrari\"",
+   "estratto": "... Continua a leggere",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-ghini-il-vincero-di-domenicali-non-sfiora-la-ferrari/10882305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-12T08:01:26+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 16.1,
+   "testate": 1
   },
   {
    "titolo": "FIA Awards 2026: Kimi Antonelli riceve il premio da campione del mondo F1, diretta dalle 13.00",
@@ -46,7 +142,7 @@
    "pubblicato": "2026-12-12T08:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.7,
+   "punteggio": 11.0,
    "testate": 1
   },
   {
@@ -58,7 +154,7 @@
    "pubblicato": "2026-12-12T07:59:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.7,
+   "punteggio": 3.0,
    "testate": 1
   },
   {
@@ -70,7 +166,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.5,
+   "punteggio": 12.8,
    "testate": 2
   },
   {
@@ -82,7 +178,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.5,
+   "punteggio": 15.8,
    "testate": 1
   },
   {
@@ -94,7 +190,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.5,
+   "punteggio": 7.8,
    "testate": 1
   },
   {
@@ -106,7 +202,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.5,
+   "punteggio": 7.8,
    "testate": 1
   },
   {
@@ -118,7 +214,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.5,
+   "punteggio": 7.8,
    "testate": 1
   },
   {
@@ -130,7 +226,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 26.5,
+   "punteggio": 25.8,
    "testate": 2
   },
   {
@@ -142,7 +238,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.5,
+   "punteggio": 7.8,
    "testate": 1
   },
   {
@@ -154,7 +250,7 @@
    "pubblicato": "2026-12-12T06:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.2,
+   "punteggio": 10.5,
    "testate": 1
   },
   {
@@ -166,7 +262,7 @@
    "pubblicato": "2026-12-12T05:18:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.0,
+   "punteggio": -9.6,
    "testate": 1
   },
   {
@@ -178,7 +274,7 @@
    "pubblicato": "2026-12-11T18:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.2,
+   "punteggio": 12.5,
    "testate": 1
   },
   {
@@ -190,8 +286,8 @@
    "pubblicato": "2026-12-11T17:54:10+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.2,
-   "testate": 1
+   "punteggio": 17.5,
+   "testate": 2
   },
   {
    "titolo": "MotoGP | Graziano Rossi rilancia la cena di pace: \"Io, Valentino, Agostini e Marquez, senza cronometri e senza rivalità\"",
@@ -202,7 +298,7 @@
    "pubblicato": "2026-12-11T17:04:26+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 33.0,
+   "punteggio": 32.3,
    "testate": 3
   },
   {
@@ -214,7 +310,7 @@
    "pubblicato": "2026-12-11T16:38:13+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.9,
+   "punteggio": 12.2,
    "testate": 1
   },
   {
@@ -226,7 +322,7 @@
    "pubblicato": "2026-12-11T16:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.8,
+   "punteggio": 4.2,
    "testate": 1
   },
   {
@@ -238,7 +334,7 @@
    "pubblicato": "2026-12-11T16:11:08+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.8,
+   "punteggio": 7.1,
    "testate": 1
   },
   {
@@ -250,7 +346,7 @@
    "pubblicato": "2026-12-11T15:38:12+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 22.6,
+   "punteggio": 22.0,
    "testate": 2
   },
   {
@@ -262,7 +358,7 @@
    "pubblicato": "2026-12-11T15:03:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.5,
+   "punteggio": 6.8,
    "testate": 1
   },
   {
@@ -274,7 +370,7 @@
    "pubblicato": "2026-12-11T15:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 32.5,
+   "punteggio": 31.8,
    "testate": 3
   },
   {
@@ -286,7 +382,7 @@
    "pubblicato": "2026-12-11T13:57:35+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.2,
+   "punteggio": 3.5,
    "testate": 1
   },
   {
@@ -298,7 +394,7 @@
    "pubblicato": "2026-12-11T13:45:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 32.2,
+   "punteggio": 31.5,
    "testate": 3
   },
   {
@@ -310,7 +406,7 @@
    "pubblicato": "2026-12-11T12:32:33+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 34.9,
+   "punteggio": 34.2,
    "testate": 3
   },
   {
@@ -322,7 +418,7 @@
    "pubblicato": "2026-12-11T12:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.7,
+   "punteggio": 3.0,
    "testate": 1
   },
   {
@@ -334,7 +430,7 @@
    "pubblicato": "2026-12-11T11:48:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.7,
+   "punteggio": 11.0,
    "testate": 1
   },
   {
@@ -346,7 +442,7 @@
    "pubblicato": "2026-12-11T11:03:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.5,
+   "punteggio": -2.2,
    "testate": 1
   },
   {
@@ -358,7 +454,7 @@
    "pubblicato": "2026-12-11T10:35:18+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.4,
+   "punteggio": 10.7,
    "testate": 1
   },
   {
@@ -370,7 +466,7 @@
    "pubblicato": "2026-12-11T10:16:19+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 34.3,
+   "punteggio": 33.6,
    "testate": 3
   },
   {
@@ -382,7 +478,7 @@
    "pubblicato": "2026-12-11T10:04:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.8,
+   "punteggio": -2.4,
    "testate": 1
   },
   {
@@ -394,7 +490,7 @@
    "pubblicato": "2026-12-11T09:31:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 16.1,
+   "punteggio": 15.4,
    "testate": 2
   },
   {
@@ -406,7 +502,7 @@
    "pubblicato": "2026-12-11T08:21:59+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.8,
+   "punteggio": 10.1,
    "testate": 1
   },
   {
@@ -418,7 +514,7 @@
    "pubblicato": "2026-12-11T08:21:16+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.8,
+   "punteggio": 2.1,
    "testate": 1
   },
   {
@@ -430,7 +526,7 @@
    "pubblicato": "2026-12-11T08:16:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.2,
+   "punteggio": -2.9,
    "testate": 1
   },
   {
@@ -442,7 +538,7 @@
    "pubblicato": "2026-12-11T07:45:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.3,
+   "punteggio": -3.0,
    "testate": 1
   },
   {
@@ -454,7 +550,7 @@
    "pubblicato": "2026-12-11T07:27:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.6,
+   "punteggio": 9.9,
    "testate": 1
   },
   {
@@ -466,7 +562,7 @@
    "pubblicato": "2026-12-11T07:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.4,
+   "punteggio": -3.1,
    "testate": 1
   },
   {
@@ -478,7 +574,7 @@
    "pubblicato": "2026-12-11T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.5,
+   "punteggio": 1.8,
    "testate": 1
   },
   {
@@ -490,7 +586,7 @@
    "pubblicato": "2026-12-11T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.5,
+   "punteggio": 9.8,
    "testate": 1
   },
   {
@@ -502,7 +598,7 @@
    "pubblicato": "2026-12-11T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.5,
+   "punteggio": 9.8,
    "testate": 1
   },
   {
@@ -514,19 +610,7 @@
    "pubblicato": "2026-12-11T07:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 3.5,
-   "testate": 1
-  },
-  {
-   "titolo": "Marko ignora il libro di Horner e cita Verstappen vs Russell: “È così al di sotto del mio livello che è inutile considerarlo”",
-   "estratto": "L'ex Red Bull non ha intenzione di leggere l'autobiografia del manager inglese",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/marko-ignora-libro-horner-cita-verstappen-vs-russell-cosi-sotto-mio-livello-inutile",
-   "pubblicato": "2026-12-11T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 2.5,
+   "punteggio": 2.8,
    "testate": 1
   },
   {
@@ -538,7 +622,7 @@
    "pubblicato": "2026-12-11T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.5,
+   "punteggio": 9.8,
    "testate": 1
   },
   {
@@ -550,7 +634,7 @@
    "pubblicato": "2026-12-10T22:52:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 19.4,
+   "punteggio": 18.8,
    "testate": 3
   },
   {
@@ -562,20 +646,8 @@
    "pubblicato": "2026-12-10T19:33:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.6,
-   "testate": 3
-  },
-  {
-   "titolo": "TKO (proprietaria di UFC e WWE) bolla come fake news le voci su una trattativa per acquisire la F1",
-   "estratto": "Liberty Media starebbe valutando la vendita: a riferirlo gli americani di Semafor. Immediata smentita",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/voci-su-trattativa-cessione-f1-a-tko-group-holding-proprietaria-di-ufc-e-wwe",
-   "pubblicato": "2026-12-10T19:08:04+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -9.5,
-   "testate": 1
+   "punteggio": -0.1,
+   "testate": 2
   },
   {
    "titolo": "100 km dei Campioni: ecco i 46 partecipanti in azione al Ranch di Valentino Rossi",
@@ -586,32 +658,8 @@
    "pubblicato": "2026-12-10T17:14:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.0,
+   "punteggio": 7.4,
    "testate": 2
-  },
-  {
-   "titolo": "Motori V8 2030: i quattro punti in sospeso",
-   "estratto": "Dal rumore alle prestazioni, c’è ancora tanto da chiarire sulle nuove power unit che debutteranno il prossimo decennio",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/motori-v8-2030-quattro-punti-sospeso",
-   "pubblicato": "2026-12-10T17:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -10.0,
-   "testate": 1
-  },
-  {
-   "titolo": "Ufficiale, Wheatley nuovo team principal Aston Martin. Newey si concentrerà sulla tecnica, Cardile promosso",
-   "estratto": "Finalmente arriva l'ufficialità di Wheatley in Aston Martin, dove sarà team principal al posto di Newey (che torna a concentrarsi sul lato tecnico). Cardile promosso a direttore generale della…",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/ufficiale-wheatley-nuovo-team-principal-aston-martin-newey-cardile",
-   "pubblicato": "2026-12-10T16:59:24+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 10.0,
-   "testate": 3
   },
   {
    "titolo": "F1 | Aston Martin ufficializza Wheatley come team principal, confermando la nostra anticipazione",
@@ -622,8 +670,8 @@
    "pubblicato": "2026-12-10T16:30:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.9,
-   "testate": 3
+   "punteggio": -0.8,
+   "testate": 2
   },
   {
    "titolo": "Agostini: “Ho vinto più di Rossi, dovrebbe essere lui quello geloso. Ma l’ho sempre ammirato”",
@@ -634,7 +682,7 @@
    "pubblicato": "2026-12-10T16:28:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.8,
+   "punteggio": 12.2,
    "testate": 2
   },
   {
@@ -646,8 +694,8 @@
    "pubblicato": "2026-12-10T15:51:44+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.7,
-   "testate": 3
+   "punteggio": -1.0,
+   "testate": 2
   },
   {
    "titolo": "F1 | Racing Bulls, è un 5° posto storico: quali sono i tre pilastri su cui ha costruito un anno da record",
@@ -658,7 +706,7 @@
    "pubblicato": "2026-12-10T15:15:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.5,
+   "punteggio": -11.1,
    "testate": 1
   },
   {
@@ -670,7 +718,7 @@
    "pubblicato": "2026-12-10T14:45:57+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.6,
+   "punteggio": -3.3,
    "testate": 1
   },
   {
@@ -682,7 +730,7 @@
    "pubblicato": "2026-12-10T13:51:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 22.2,
+   "punteggio": 21.5,
    "testate": 3
   },
   {
@@ -694,7 +742,7 @@
    "pubblicato": "2026-12-10T13:15:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 22.0,
+   "punteggio": 21.4,
    "testate": 3
   },
   {
@@ -706,7 +754,7 @@
    "pubblicato": "2026-12-10T11:32:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.4,
+   "punteggio": -12.1,
    "testate": 1
   },
   {
@@ -718,7 +766,7 @@
    "pubblicato": "2026-12-10T11:27:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.6,
+   "punteggio": 5.9,
    "testate": 2
   },
   {
@@ -730,7 +778,7 @@
    "pubblicato": "2026-12-10T10:35:28+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 1.4,
+   "punteggio": 0.7,
    "testate": 1
   },
   {
@@ -742,7 +790,7 @@
    "pubblicato": "2026-12-10T10:20:40+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.3,
+   "punteggio": 5.6,
    "testate": 2
   },
   {
@@ -754,7 +802,7 @@
    "pubblicato": "2026-12-10T09:35:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.1,
+   "punteggio": 10.4,
    "testate": 2
   },
   {
@@ -766,7 +814,7 @@
    "pubblicato": "2026-12-10T09:26:41+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.9,
+   "punteggio": -4.6,
    "testate": 1
   },
   {
@@ -778,7 +826,7 @@
    "pubblicato": "2026-12-10T08:58:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.0,
+   "punteggio": 10.3,
    "testate": 2
   },
   {
@@ -790,7 +838,7 @@
    "pubblicato": "2026-12-10T08:51:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -12.1,
+   "punteggio": -12.7,
    "testate": 1
   },
   {
@@ -802,7 +850,7 @@
    "pubblicato": "2026-12-10T08:44:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 20.9,
+   "punteggio": 20.2,
    "testate": 3
   },
   {
@@ -814,7 +862,7 @@
    "pubblicato": "2026-12-10T08:24:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.2,
+   "punteggio": -4.9,
    "testate": 1
   },
   {
@@ -826,7 +874,7 @@
    "pubblicato": "2026-12-10T07:00:00+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 3.5,
+   "punteggio": 2.8,
    "testate": 1
   },
   {
@@ -838,7 +886,7 @@
    "pubblicato": "2026-12-09T17:55:15+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.2,
+   "punteggio": 6.5,
    "testate": 2
   },
   {
@@ -850,7 +898,7 @@
    "pubblicato": "2026-12-09T17:52:31+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.8,
+   "punteggio": -8.5,
    "testate": 1
   },
   {
@@ -862,8 +910,8 @@
    "pubblicato": "2026-12-09T17:29:35+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.9,
-   "testate": 1
+   "punteggio": -6.6,
+   "testate": 2
   },
   {
    "titolo": "Melandri lancia l’allarme: “Valentino Rossi soffre, non sta bene. Parla di eventi in prescrizione”",
@@ -874,7 +922,7 @@
    "pubblicato": "2026-12-09T16:39:45+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.9,
+   "punteggio": 16.2,
    "testate": 3
   },
   {
@@ -886,7 +934,7 @@
    "pubblicato": "2026-12-09T16:30:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.1,
+   "punteggio": -16.8,
    "testate": 1
   },
   {
@@ -898,7 +946,7 @@
    "pubblicato": "2026-12-09T15:59:58+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.3,
+   "punteggio": -17.0,
    "testate": 1
   },
   {
@@ -910,7 +958,7 @@
    "pubblicato": "2026-12-09T15:21:30+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -28.4,
+   "punteggio": -29.1,
    "testate": 1
   },
   {
@@ -922,7 +970,7 @@
    "pubblicato": "2026-12-09T14:53:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.4,
+   "punteggio": 15.8,
    "testate": 3
   },
   {
@@ -934,7 +982,7 @@
    "pubblicato": "2026-12-09T14:33:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.6,
+   "punteggio": -12.3,
    "testate": 1
   },
   {
@@ -946,7 +994,7 @@
    "pubblicato": "2026-12-09T14:00:46+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.8,
+   "punteggio": -12.5,
    "testate": 1
   },
   {
@@ -958,7 +1006,7 @@
    "pubblicato": "2026-12-09T12:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.3,
+   "punteggio": -10.0,
    "testate": 1
   },
   {
@@ -970,7 +1018,7 @@
    "pubblicato": "2026-12-09T11:45:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -17.3,
+   "punteggio": -18.0,
    "testate": 1
   },
   {
@@ -982,7 +1030,7 @@
    "pubblicato": "2026-12-09T11:07:20+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 8.5,
+   "punteggio": 7.8,
    "testate": 2
   },
   {
@@ -994,7 +1042,7 @@
    "pubblicato": "2026-12-09T10:49:57+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.6,
+   "punteggio": -3.2,
    "testate": 2
   },
   {
@@ -1006,7 +1054,7 @@
    "pubblicato": "2026-12-09T10:10:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.7,
+   "punteggio": -5.4,
    "testate": 1
   },
   {
@@ -1018,7 +1066,7 @@
    "pubblicato": "2026-12-09T10:00:59+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 18.2,
+   "punteggio": 17.6,
    "testate": 3
   },
   {
@@ -1030,7 +1078,7 @@
    "pubblicato": "2026-12-09T09:39:16+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.1,
+   "punteggio": 14.5,
    "testate": 3
   },
   {
@@ -1042,7 +1090,7 @@
    "pubblicato": "2026-12-09T09:34:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -12.9,
+   "punteggio": -13.6,
    "testate": 1
   },
   {
@@ -1054,7 +1102,7 @@
    "pubblicato": "2026-12-09T09:22:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 6.1,
+   "punteggio": 5.4,
    "testate": 2
   },
   {
@@ -1066,7 +1114,7 @@
    "pubblicato": "2026-12-09T09:00:46+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -18.0,
+   "punteggio": -18.7,
    "testate": 1
   },
   {
@@ -1078,7 +1126,7 @@
    "pubblicato": "2026-12-09T08:06:10+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.3,
+   "punteggio": -10.9,
    "testate": 1
   },
   {
@@ -1090,7 +1138,7 @@
    "pubblicato": "2026-12-09T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.5,
+   "punteggio": -6.2,
    "testate": 1
   },
   {
@@ -1102,7 +1150,7 @@
    "pubblicato": "2026-12-09T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.5,
+   "punteggio": -6.2,
    "testate": 1
   },
   {
@@ -1114,8 +1162,8 @@
    "pubblicato": "2026-12-09T05:54:39+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.2,
-   "testate": 3
+   "punteggio": -9.5,
+   "testate": 2
   },
   {
    "titolo": "F1 | McLaren non si arrende: chiesta la revisione sulla penalità a Norris per tornare terza nel Costruttori",
@@ -1126,8 +1174,8 @@
    "pubblicato": "2026-12-08T20:39:40+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -21.1,
-   "testate": 1
+   "punteggio": -11.8,
+   "testate": 2
   },
   {
    "titolo": "F1, Hamilton dopo il test ad Abu Dhabi: “Fatta una prima valutazione delle Pirelli, ma non è andata come previsto”",
@@ -1138,7 +1186,7 @@
    "pubblicato": "2026-12-08T18:51:31+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.6,
+   "punteggio": -9.2,
    "testate": 1
   },
   {
@@ -1150,7 +1198,7 @@
    "pubblicato": "2026-12-08T18:10:53+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.7,
+   "punteggio": -7.4,
    "testate": 2
   },
   {
@@ -1162,7 +1210,7 @@
    "pubblicato": "2026-12-08T17:23:35+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -15.9,
+   "punteggio": -16.6,
    "testate": 1
   },
   {
@@ -1174,7 +1222,7 @@
    "pubblicato": "2026-12-08T17:22:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.9,
+   "punteggio": -9.6,
    "testate": 1
   },
   {
@@ -1186,7 +1234,7 @@
    "pubblicato": "2026-12-08T17:09:02+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 1.0,
+   "punteggio": 0.3,
    "testate": 2
   },
   {
@@ -1198,7 +1246,7 @@
    "pubblicato": "2026-12-08T17:08:59+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 14.0,
+   "punteggio": 13.3,
    "testate": 3
   },
   {
@@ -1210,7 +1258,7 @@
    "pubblicato": "2026-12-08T16:19:28+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -8.2,
+   "punteggio": -8.9,
    "testate": 1
   },
   {
@@ -1222,7 +1270,7 @@
    "pubblicato": "2026-12-08T15:52:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.3,
+   "punteggio": -5.0,
    "testate": 2
   },
   {
@@ -1234,7 +1282,7 @@
    "pubblicato": "2026-12-08T15:50:38+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.7,
+   "punteggio": 10.0,
    "testate": 3
   },
   {
@@ -1246,7 +1294,7 @@
    "pubblicato": "2026-12-08T15:36:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -22.4,
+   "punteggio": -23.1,
    "testate": 1
   },
   {
@@ -1258,7 +1306,7 @@
    "pubblicato": "2026-12-08T15:08:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -17.5,
+   "punteggio": -18.2,
    "testate": 1
   },
   {
@@ -1270,7 +1318,7 @@
    "pubblicato": "2026-12-08T15:00:19+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -9.5,
+   "punteggio": -10.2,
    "testate": 1
   },
   {
@@ -1282,7 +1330,7 @@
    "pubblicato": "2026-12-08T14:57:13+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -22.5,
+   "punteggio": -23.2,
    "testate": 1
   },
   {
@@ -1294,7 +1342,7 @@
    "pubblicato": "2026-12-08T14:31:10+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.6,
+   "punteggio": -5.3,
    "testate": 2
   },
   {
@@ -1306,7 +1354,7 @@
    "pubblicato": "2026-12-08T11:53:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -23.3,
+   "punteggio": -24.0,
    "testate": 1
   },
   {
@@ -1318,7 +1366,7 @@
    "pubblicato": "2026-12-08T10:45:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.6,
+   "punteggio": -14.3,
    "testate": 2
   },
   {
@@ -1330,20 +1378,8 @@
    "pubblicato": "2026-12-08T10:11:44+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.3,
+   "punteggio": 3.6,
    "testate": 3
-  },
-  {
-   "titolo": "F1 | Verstappen oggi non gira: \"Non toccherò mai più la RB22. Forse... solo per pulirla\"",
-   "estratto": "Tutti i top team di Formula 1 sono impegnati oggi nel test post-stagionale a Yas Marina, Abu Dhabi, per valutare alcune mescole della gamma 2027 realizzata da Pirelli, e lo sono con tutti e due i…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-verstappen-oggi-non-gira-non-tocchero-mai-piu-la-rb22-forse-solo-per-pulirla/10881460/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-08T10:08:48+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -18.7,
-   "testate": 1
   },
   {
    "titolo": "Piola: “La Williams era un garage piccolo e aveva l’ufficio in una roulotte. Ecclestone aveva prestato dei soldi a Sir Frank…”",
@@ -1354,7 +1390,7 @@
    "pubblicato": "2026-12-08T09:30:17+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -17.9,
+   "punteggio": -18.6,
    "testate": 1
   },
   {
@@ -1366,7 +1402,7 @@
    "pubblicato": "2026-12-08T08:35:28+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -19.1,
+   "punteggio": -19.8,
    "testate": 1
   },
   {
@@ -1378,7 +1414,7 @@
    "pubblicato": "2026-12-08T08:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.2,
+   "punteggio": -16.8,
    "testate": 1
   },
   {
@@ -1390,7 +1426,7 @@
    "pubblicato": "2026-12-08T08:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.2,
+   "punteggio": -16.8,
    "testate": 1
   },
   {
@@ -1402,43 +1438,7 @@
    "pubblicato": "2026-12-08T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.5,
-   "testate": 1
-  },
-  {
-   "titolo": "Rossi: “Il 10° titolo di Marquez non mi ha dato particolarmente fastidio. La pace con Marc? Se ammettesse le colpe del 2015…”",
-   "estratto": "Il campione italiano ha commentato la vittoria iridata e il ritiro del rivale spagnolo",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/rossi-10-titolo-marquez-non-mi-ha-dato-fastidio-pace-con-marc-se-ammettesse-colpe-del-2015",
-   "pubblicato": "2026-12-08T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 8.5,
-   "testate": 3
-  },
-  {
-   "titolo": "Valentino Rossi: “Nessuna pace con Marc Marquez, Agostini non si intrometta”",
-   "estratto": "Valentino Rossi è stato protagonista su YouTube del podcast di Gianluca Gazzoli insieme a Giorgio Terruzzi: il Dottore nell’occasione ha rispedito al mittente la proposta avanzata da Giacomo Agostini…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/12/valentino-rossi-nessuna-pace-con-marc-marquez-agostini-non-si-intrometta/",
-   "pubblicato": "2026-12-07T22:45:54+00:00",
-   "tipo": "intervista",
-   "citazione": true,
-   "punteggio": 11.4,
-   "testate": 3
-  },
-  {
-   "titolo": "Il Presidente FMI Giovanni Copiolieletto nel Board of Directorse nominato Vice Presidente FIM",
-   "estratto": "L'Italia del motociclismo continua ad essere rappresentata ai più alti livelli istituzionali. Il Presidente della Federazione Motociclistica Italiana, Giovanni Copioli, è stato infatti eletto nel…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/il-presidente-fmi-giovanni-copiolieletto-nel-board-of-directorse-nominato-vice-presidente-fim-/10881204/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-07T17:00:08+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -24.0,
+   "punteggio": -12.2,
    "testate": 1
   }
  ]

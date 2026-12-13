@@ -1,6 +1,378 @@
 {
- "generato_il": "2026-12-13T03:46:29+00:00",
+ "generato_il": "2026-12-13T19:51:56+00:00",
  "articoli": [
+  {
+   "titolo": "Aston Martin interrompe con effetto immediato la partnership con l’azienda che produce droni per Israele",
+   "estratto": "Il team inglese ha rotto il contratto con Ondas",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/aston-martin-interrompe-con-effetto-immediato-partnership-con-azienda-che-produce-droni-per-israele",
+   "pubblicato": "2026-12-13T19:11:40+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 13.8,
+   "testate": 2
+  },
+  {
+   "titolo": "Processo Ferrari, anatomia di una stagione incompiuta: I Doppiati F1 Podcast – VIDEO",
+   "estratto": "Sventolate le bandiere blu, I Doppiati sono in diretta su YouTube, Spotify e Apple Podcast per l'analisi della stagione della Ferrari tra alti e (molti) bassi",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/processo-ferrari-anatomia-di-una-stagione-incompiuta-leclerc-hamilton-vasseur-i-doppiati-f1-podcast-video",
+   "pubblicato": "2026-12-13T19:00:00+00:00",
+   "tipo": "intervista",
+   "citazione": true,
+   "punteggio": 17.8,
+   "testate": 1
+  },
+  {
+   "titolo": "F1 | Aston Martin ha uno sponsor che produce droni per Israele: tre dipendenti in dissenso lasciano",
+   "estratto": "Acque agitate in casa Aston Martin. Secondo l’anticipazione del “The Guardian” alcuni membri del team hanno deciso di lasciare la squadra di Silverstone in dissenso con il progetto di supportare un…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-aston-martin-ha-uno-sponsor-che-produce-droni-per-israele-tre-dipendenti-in-dissenso-lasciano/10882640/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T18:07:48+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 13.6,
+   "testate": 2
+  },
+  {
+   "titolo": "Ducati-Fernandez, le cifre: 6 milioni a Trackhouse e 4 al pilota per un biennale",
+   "estratto": "Il giornalista Mat Oxley ha svelato l'importo della trattativa che porterà in rosso il pilota spagnolo",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/ducati-fernandez-le-cifre-6-milioni-a-trackhouse-e-4-al-pilota-per-un-biennale",
+   "pubblicato": "2026-12-13T18:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 21.5,
+   "testate": 2
+  },
+  {
+   "titolo": "MotoGP | Anche Iker Lecuona dovrà andare sotto ai ferri del chirurgo dopo il suo impegnativo finale del 2026",
+   "estratto": "Iker Lecuona si opererà nei prossimi giorni dopo un impegnativo finale di stagione 2026 per risolvere alcuni postumi che gli restano ancora della dura caduta subita nel round d'Ungheria del 2025 del…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-anche-iker-lecuona-dovra-andare-sotto-ai-ferri-del-chirurgo-dopo-il-suo-impegnativo-finale-d/10882571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T17:36:11+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.4,
+   "testate": 1
+  },
+  {
+   "titolo": "Russell cita Lauda e sogna la rinascita: “Il discorso di Niki sarà la mia ispirazione nel 2027”",
+   "estratto": "L'inglese durante il Galà di Shanghai ha riesumato un vecchio discorso del campione austriaco per darsi la carica in vista del 2027",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/russell-cita-lauda-sogna-rinascita-discorso-di-niki-sara-mia-ispirazione-2027",
+   "pubblicato": "2026-12-13T16:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 8.0,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Di Giannantonio: \"Il primo approccio con la KTM è stato positivo\"",
+   "estratto": "Essendo uno di tanti piloti che cambieranno marchio nella stagione 2027, Fabio Di Giannantonio non ha potuto raccontare le sue impressioni dopo aver provato per la prima volta la KTM in occasione dei…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-di-giannantonio-il-primo-approccio-con-la-ktm-e-stato-positivo/10882555/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T15:53:58+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 16.0,
+   "testate": 1
+  },
+  {
+   "titolo": "F1 | Williams userà lo stesso telaio di quest'anno per la vettura 2027, ma sarà modificato più di quanto si pensi",
+   "estratto": "Il 2026 avrebbe dovuto rappresentare un altro passo nel percorso di crescita della Williams. Invece, si è trasformato nella stagione che ha messo a nudo i limiti con cui la squadra di Grove sta…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-williams-usera-lo-stesso-telaio-di-questanno-per-la-vettura-2027-ma-sara-modificato-piu-di-quant/10882422/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T14:47:23+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 2.7,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Video: Marc Marquez celebra il suo decimo titolo a Cervera insieme alla Ducati e ad una... capra!",
+   "estratto": "Anche se la celebrazione del decimo titolo mondiale di Marc Marquez non ha potuto svolgersi sabato scorso sul circuito di Montmeló insieme ai suoi tifosi, alla fine il pilota spagnolo ha potuto…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-video-marc-marquez-celebra-il-suo-decimo-titolo-a-cervera-insieme-alla-ducati/10882611/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T14:02:36+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 20.5,
+   "testate": 2
+  },
+  {
+   "titolo": "Marquez, che festa a Cervera per il 10° titolo. E spunta una capretta…",
+   "estratto": "Lo spagnolo è tornato a casa, nel suo paese natale in Catalogna, per festeggiare la conquista dello storico titolo 2026",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-che-festa-a-cervera-per-il-10-titolo-e-spunta-una-capretta",
+   "pubblicato": "2026-12-13T14:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 12.5,
+   "testate": 2
+  },
+  {
+   "titolo": "Caso Aston Martin: staff in fuga per la controversa partnership con Ondas",
+   "estratto": "Diversi membri del team si sono dimessi in seguito all'accordo con l'azienda che fornisce droni militari al Ministero della Difesa israeliano",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/caso-aston-martin-staff-in-fuga-per-controversa-partnership-con-ondas",
+   "pubblicato": "2026-12-13T13:28:01+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 2.4,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | La regola della pressione minima resta, ma le Pirelli garantiscono una finestra più ampia",
+   "estratto": "Pirelli ha ufficialmente sostituito Michelin come fornitore di pneumatici della MotoGP. L’azienda italiana equipaggerà così tutte e tre le classi del Motomondiale. Per la classe regina ci sono tre…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-la-regola-della-pressione-minima-resta-ma-le-pirelli-garantiscono-una-finestra-piu-ampia/10880226/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T11:51:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 2.0,
+   "testate": 1
+  },
+  {
+   "titolo": "Domenicali: “Marquez sa ammettere gli errori e non dare solo colpe alla moto. Non è una cosa diffusa tra i campioni”",
+   "estratto": "L'a.d. di Ducati Corse ha parlato al quotidiano Il Foglio della stagione che si è da poco conclusa, celebrando il titolo vinto da Marquez",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/domenicali-marquez-sa-ammettere-gli-errori-e-non-dare-solo-colpe-alla-moto-non-e-una-cosa-diffusa-tra-i-campioni",
+   "pubblicato": "2026-12-13T11:15:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 14.8,
+   "testate": 1
+  },
+  {
+   "titolo": "F1 | Wolff regala un pistone Mercedes a Ben Sulayem: ma qual è il vero messaggio subliminale del dono?",
+   "estratto": "Con Toto Wolff non accade mai niente che sia per caso. Il team principal della Mercedes era sul palco della premiazione FIA in programma sabato a Shanghai per ricevere il trofeo del mondiale…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-wolff-regala-un-pistone-mercedes-a-ben-sulayem-ma-qual-e-il-vero-messaggio-subliminale-del-dono/10882559/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T10:43:14+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 11.7,
+   "testate": 2
+  },
+  {
+   "titolo": "Kimi Antonelli si gode il trionfo ai FIA Awards: “Trofeo per la famiglia e il team, ma è solo l’inizio”",
+   "estratto": "Con la cerimonia di Shanghai cala definitivamente il sipario sulla stagione 2026 di F1, consegnando agli archivi l’incoronazione ufficiale del nuovo re del Circus. Sotto i riflettori del West Bund…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/kimi-antonelli-si-gode-il-trionfo-ai-fia-awards-trofeo-per-la-famiglia-e-il-team-ma-e-solo-linizio/",
+   "pubblicato": "2026-12-13T10:27:47+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 44.6,
+   "testate": 4
+  },
+  {
+   "titolo": "Addio a Sante Ghedini, ex team principal della Ferrari e Direttore del Mugello",
+   "estratto": "Scomparso all'età di 87 anni, fu lo stretto collaboratore di Niki Lauda nel periodo dell'austriaco in Ferrari e in Brabham",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/addio-sante-ghedini-ex-team-principal-ferrari-e-direttore-mugello",
+   "pubblicato": "2026-12-13T10:06:15+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 9.6,
+   "testate": 1
+  },
+  {
+   "titolo": "Norris si sfoga contro il regolamento 2026: “Io odio le batterie. L’anno prossimo andrà meglio, ma non vedo l’ora arrivi il 2030”",
+   "estratto": "Ad Abu Dhabi l'inglese della McLaren aveva messo in chiaro in maniera netta il suo pensiero sull'attuale struttura delle power unit",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/norris-si-sfoga-contro-il-regolamento-2026-io-odio-le-batterie-lanno-prossimo-andra-meglio-ma-non-vedo-lora-arrivi-il-2030",
+   "pubblicato": "2026-12-13T10:01:30+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 6.5,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Rossi: \"Bezzecchi e Bagnaia partiranno per vincere il Mondiale, poi c'è anche Acosta\"",
+   "estratto": "Nelle ultime settimane si è parlato di Valentino Rossi soprattutto per le parole poco carine che ha rivolto a Giacomo Agostini e per tutto il polverone che hanno finito per sollevare. Questo fine…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-rossi-bezzecchi-e-bagnaia-partiranno-per-vincere-il-mondiale-poi-ce-anche-acosta/10882548/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T09:45:36+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 34.5,
+   "testate": 3
+  },
+  {
+   "titolo": "Ufficiale: la FIA elimina i limiti di età. Ben Sulayem può rimanere Presidente a vita",
+   "estratto": "Il limite di età, precedentemente fissato a 75 anni, è stato abolito nell'ultimo Consiglio Generale della Federazione tenutosi a Shanghai",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/ufficiale-fia-elimina-limiti-eta-ben-sulayem-puo-candidarsi-presidente-a-vita",
+   "pubblicato": "2026-12-13T09:17:15+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 1.4,
+   "testate": 1
+  },
+  {
+   "titolo": "Russell rilancia la sfida ad Antonelli: “Kimi straordinario, ma io voglio tornare più forte e lottare nel 2027”",
+   "estratto": "L'inglese nonostante il terzo posto finale nel Mondiale è il grande deluso di questa stagione",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/russell-rilancia-la-sfida-ad-antonelli-kimi-straordinario-ma-io-voglio-tornare-piu-forte-e-lottare-nel-2027",
+   "pubblicato": "2026-12-13T09:13:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 24.3,
+   "testate": 2
+  },
+  {
+   "titolo": "F1 | Caso Norris: il ricorso respinto lascia irrisolto uno dei problemi più grandi delle linee guida sui sorpassi",
+   "estratto": "Il caso della penalità (e del successivo ricorso) di Lando Norris ad Abu Dhabi ha lasciato aperti diversi interrogativi, ma soprattutto ha messo in luce uno dei limiti più evidenti delle attuali…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-caso-norris-il-ricorso-respinto-lascia-irrisolto-uno-dei-problemi-piu-grandi-delle-linee-guida-s/10882525/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T08:58:56+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 1.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Mercedes in festa a Shangai, Wolff: “Vedere Kimi incoronato è speciale, ma nel 2027 gli avversari daranno il massimo”",
+   "estratto": "Serata di festa Quella andata in scena ieri a Shanghai, con il tradizionale Galà FIA di fine stagione, è stata la festa per eccellenza per la Mercedes. La scuderia di Brackley ha potuto celebrare…",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/mercedes-in-festa-a-shangai-wolff-vedere-kimi-incoronato-e-speciale-ma-nel-2027-gli-avversari-daranno-il-massimo",
+   "pubblicato": "2026-12-13T08:47:10+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 6.2,
+   "testate": 1
+  },
+  {
+   "titolo": "Augusto Fernández e Filippo Farioli vincono la 100 km dei Campioni al Ranch di Valentino Rossi, che è 11°",
+   "estratto": "Augusto Fernández e Filippo Farioli si sono portati a casa la 12a edizione della 100 km dei Campioni, gara che si è svolta al VR46 Motor Ranch di Valentino Rossi in quel di Tavullia, in un freddo ma…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/augusto-fernandez-e-filippo-farioli-vincono-la-100km-dei-campioni-al-ranch-di-valentino-rossi-che-e/10882539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-13T08:01:58+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 19.0,
+   "testate": 2
+  },
+  {
+   "titolo": "Historic Minardi Day: porte aperte a Imola il 18 e 19 settembre 2027",
+   "estratto": "Confermate le prossime date di uno degli appuntamenti più amati dagli appassionati di storia delle quattro ruote",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/historic-minardi-day-porte-aperte-imola-anche-2027-18-19-settembre",
+   "pubblicato": "2026-12-13T07:34:47+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 18.9,
+   "testate": 2
+  },
+  {
+   "titolo": "Rivalità tra compagni di squadra, Wolff schietto: “I piloti sono ragazzini traumatizzati”",
+   "estratto": "Dopo i duelli vista tra Hamilton e Leclerc, il team principal della Mercedes ha espresso il suo pensiero sulle rivalità tra i piloti e la gestione di questi ultimi",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/wolff-rivalita-tra-compagni-di-squadra-piloti-sono-ragazzini-traumatizzati",
+   "pubblicato": "2026-12-13T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 5.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Daytona sì, Indy no, Verstappen: “Conosco bene le conseguenze dell’incidente con cui convive mio suocero Nelson Piquet”",
+   "estratto": "Il quattro volte iridato è deciso sul fatto di non voler partecipare alla famosa gara statunitense, prendendo invece in considerazione altri campionati",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/verstappen-500-miglia-indianapolis-no-troppi-rischi-suocero-nelson-piquet-incidente-insegna-conseguenze",
+   "pubblicato": "2026-12-13T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 5.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Lambiase in McLaren, Brown non si nasconde: “C’è anche un vantaggio ‘collaterale’ nell’averlo con noi”",
+   "estratto": "Il manager americano ha ammesso una certa soddisfazione nell'aver 'spezzato' la coppia che l'ingegnere italo-inglese formava con Verstappen",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/lambiase-in-mclaren-brown-non-si-nasconde-ce-anche-un-vantaggio-collaterale-nellaverlo-con-noi",
+   "pubblicato": "2026-12-13T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 5.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Patrese: “Con una macchina veloce, Ferrari scelga tra Leclerc e Hamilton”",
+   "estratto": "Secondo Riccardo Patrese, Ferrari dovrebbe subito stabilire gerarchie chiare tra i due piloti",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/patrese-con-una-macchina-veloce-ferrari-scelga-tra-leclerc-e-hamilton",
+   "pubblicato": "2026-12-13T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 13.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Dovizioso: “Ogura impressionante, non suda, non fa fatica, quindi ha tanto talento”",
+   "estratto": "Il collaudatore Yamaha ha potuto osservare da vicino il debutto del pilota nipponico in sella alla M1",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/dovizioso-ogura-impressionante-non-suda-non-fa-fatica-tanto-talento-debutto-yamaha",
+   "pubblicato": "2026-12-13T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 13.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Quartararo e Honda: i due giganti addormentati della MotoGP",
+   "estratto": "Il pit reporter del sito ufficiale della MotoGP Jack Appleyard non ha dubbi sulle potenzialità del pilota francese",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/dopo-marquez-quartararo-nuovo-poster-guy-motogp-honda-giganti-addormentati",
+   "pubblicato": "2026-12-13T07:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 10.8,
+   "testate": 2
+  },
+  {
+   "titolo": "Kimi Antonelli alza la coppa del numero uno: \"Questo è solo l'inizio\"",
+   "estratto": "\"È stato un anno incredibile, da ricordare\" ha affermato il campione azzurro in Formula 1 della Mercedes. E sul riposo...",
+   "fonte": "Tuttosport",
+   "serie": "F1",
+   "url": "https://www.tuttosport.com/news/formula-1/2026/12/13-153251021/kimi_antonelli_alza_la_coppa_del_numero_uno_questo_solo_l_inizio/",
+   "pubblicato": "2026-12-13T05:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 33.3,
+   "testate": 3
+  },
   {
    "titolo": "Atreju, sorpresa Antonelli: “Un saluto ai ragazzi del Circo Massimo e alla presidente Meloni. Il mio messaggio è non mollare mai”",
    "estratto": "Intervento del campione del mondo di F1 alla kermesse politica della destra giovanile italiana",
@@ -10,7 +382,7 @@
    "pubblicato": "2026-12-12T18:29:55+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.7,
+   "punteggio": 10.7,
    "testate": 1
   },
   {
@@ -22,8 +394,8 @@
    "pubblicato": "2026-12-12T18:00:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.6,
-   "testate": 1
+   "punteggio": 7.5,
+   "testate": 2
   },
   {
    "titolo": "Gabarrini: “Non andare in Aprilia è stata una scelta molto difficile. Pecco ha bisogno di un taglio netto”",
@@ -34,7 +406,7 @@
    "pubblicato": "2026-12-12T18:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 15.6,
+   "punteggio": 11.5,
    "testate": 1
   },
   {
@@ -46,8 +418,8 @@
    "pubblicato": "2026-12-12T16:08:51+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.1,
-   "testate": 1
+   "punteggio": 7.1,
+   "testate": 2
   },
   {
    "titolo": "F1 | Da Farina ad Antonelli: la storia del trofeo senza tempo che unisce tutti i campioni del mondo",
@@ -58,7 +430,7 @@
    "pubblicato": "2026-12-12T16:00:22+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.1,
+   "punteggio": 5.0,
    "testate": 1
   },
   {
@@ -70,8 +442,8 @@
    "pubblicato": "2026-12-12T15:30:38+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.9,
-   "testate": 1
+   "punteggio": 19.9,
+   "testate": 2
   },
   {
    "titolo": "F1 | Antonelli incoronato campione del mondo al gala della FIA. E lancia la sfida per il 2027: “È solo l’inizio”",
@@ -82,8 +454,8 @@
    "pubblicato": "2026-12-12T14:53:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 23.8,
-   "testate": 2
+   "punteggio": 39.8,
+   "testate": 4
   },
   {
    "titolo": "MotoGP | Tech3 è ancora alla ricerca di un nuovo title sponsor per rimpiazzare Red Bull",
@@ -94,7 +466,7 @@
    "pubblicato": "2026-12-12T14:00:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.6,
+   "punteggio": -3.5,
    "testate": 1
   },
   {
@@ -106,7 +478,7 @@
    "pubblicato": "2026-12-12T12:29:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.2,
+   "punteggio": 6.2,
    "testate": 2
   },
   {
@@ -118,7 +490,7 @@
    "pubblicato": "2026-12-12T12:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.1,
+   "punteggio": 11.0,
    "testate": 2
   },
   {
@@ -130,8 +502,8 @@
    "pubblicato": "2026-12-12T11:59:47+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.1,
-   "testate": 2
+   "punteggio": 1.0,
+   "testate": 1
   },
   {
    "titolo": "FIA Global Kart, arriva nel 2027 la nuova generazione di kart a costo ridotto: Antonelli ambasciatore",
@@ -142,7 +514,7 @@
    "pubblicato": "2026-12-12T11:15:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.9,
+   "punteggio": 3.8,
    "testate": 1
   },
   {
@@ -154,7 +526,7 @@
    "pubblicato": "2026-12-12T10:52:42+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.2,
+   "punteggio": -4.2,
    "testate": 1
   },
   {
@@ -166,7 +538,7 @@
    "pubblicato": "2026-12-12T10:04:42+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.4,
+   "punteggio": -6.4,
    "testate": 2
   },
   {
@@ -178,19 +550,7 @@
    "pubblicato": "2026-12-12T10:00:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.6,
-   "testate": 2
-  },
-  {
-   "titolo": "La FIA respinge il ricorso McLaren: Norris è penalizzato, la Red Bull resta terza nel Costruttori",
-   "estratto": "La Federazione respinge l'appello della scuderia di Woking al Diritto di Revisione della penalità inflitta a Lando dopo la fine del GP di Abu Dhabi",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/fia-respinge-ricorso-mclaren-norris-penalizzato-red-bull-resta-terza-costruttori",
-   "pubblicato": "2026-12-12T09:55:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 9.5,
+   "punteggio": 5.5,
    "testate": 2
   },
   {
@@ -202,20 +562,8 @@
    "pubblicato": "2026-12-12T09:24:33+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 32.4,
+   "punteggio": 28.4,
    "testate": 3
-  },
-  {
-   "titolo": "Verstappen salta il Galà FIA di Shangai: assente per “ragioni personali”",
-   "estratto": "Il quattro volte campione, giunto secondo nel Mondiale quest'anno, non sarà presente alla premiazione di fine stagione",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/verstappen-salta-il-gala-fia-di-shangai-assente-per-ragioni-personali",
-   "pubblicato": "2026-12-12T09:02:11+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 4.3,
-   "testate": 1
   },
   {
    "titolo": "F1 | La FIA respinge il ricorso McLaren sulla penalità a Norris: Red Bull resta terza nel costruttori",
@@ -226,20 +574,8 @@
    "pubblicato": "2026-12-12T09:02:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.3,
+   "punteggio": 5.3,
    "testate": 2
-  },
-  {
-   "titolo": "Verstappen cannibale: “Spettacolo? No grazie. Meglio 10 vittorie prevedibili che 3 sofferte. Conta solo diventare campioni”",
-   "estratto": "L'olandese ha fatto capire chiaramente che per lui l'unico risultato accettabile è il primo posto",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/verstappen-cannibale-spettacolo-no-grazie-meglio-10-vittorie-prevedibili-che-3-sofferte-conta-solo-diventare-campioni",
-   "pubblicato": "2026-12-12T08:44:02+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 4.2,
-   "testate": 1
   },
   {
    "titolo": "Kimi Antonelli ammette: “Quanto fatto è surreale, ci sono stati momenti incredibili”",
@@ -250,8 +586,8 @@
    "pubblicato": "2026-12-12T08:43:27+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 22.2,
-   "testate": 2
+   "punteggio": 8.2,
+   "testate": 1
   },
   {
    "titolo": "F1 | Ghini: \"Il 'vincerò' di Domenicali non sfiora la Ferrari\"",
@@ -262,20 +598,8 @@
    "pubblicato": "2026-12-12T08:01:26+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.1,
+   "punteggio": 8.0,
    "testate": 1
-  },
-  {
-   "titolo": "FIA Awards 2026: Kimi Antonelli riceve il premio da campione del mondo F1 – Rivivi la diretta",
-   "estratto": "La diretta streaming integrale della manifestazione che vedrà il 20enne italiano incoronato per la prima volta campione del mondo di F1",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/fia-awards-2026-kimi-antonelli-riceve-il-premio-da-campione-del-mondo-f1-diretta-dalle-13-00",
-   "pubblicato": "2026-12-12T08:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 17.1,
-   "testate": 2
   },
   {
    "titolo": "F1, nuova rivoluzione: dal 2030 tornano i motori V8",
@@ -286,67 +610,19 @@
    "pubblicato": "2026-12-12T07:59:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.9,
+   "punteggio": -5.0,
    "testate": 1
   },
   {
-   "titolo": "McLaren rivoluziona il suo vivaio. Tra i nuovi arrivi una figlia d’arte: Ella Hakkinen",
-   "estratto": "Cambio di filosofia nella gestione dei giovani talenti in quel di Woking, dove farà il suo ingresso la figlia del due volte iridato Mika",
+   "titolo": "Test Valencia, Appleyard (MotoGP): “Forse Aprilia si è trattenuta un po’”",
+   "estratto": "Secondo il pit reporter del sito ufficiale della MotoGP la casa di Noale è quella che si è 'scoperta' meno nella prima giornata della nuova era",
    "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/mclaren-rivoluziona-suo-vivaio-tra-nuovi-arrivi-figlia-arte-ella-hakkinen",
-   "pubblicato": "2026-12-12T07:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -1.2,
-   "testate": 1
-  },
-  {
-   "titolo": "Patrese: “Ferrari, una stagione non promettente per il futuro. Gli altri migliorano, lei fatica”",
-   "estratto": "Riccardo Patrese è pessimista sul 2027 della Ferrari, vista la forza della Mercedes, la crescita di Red Bull e McLaren e dell'inefficacia degli sviluppi",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/patrese-ferrari-una-stagione-non-promettente-per-il-futuro-gli-altri-migliorano-lei-fatica",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/aprilia-nascosta-test-valencia-appleyard-carte-coperte-ducati",
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.8,
-   "testate": 1
-  },
-  {
-   "titolo": "Hamilton resta concentrato sulla F1: “Voglio il Mondiale. Ma in futuro potrei gareggiare altrove, mai dire mai”",
-   "estratto": "Lewis Hamilton mantiene la concentrazione esclusivamente sulla F1, senza pensare ad altre competizioni",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/hamilton-resta-concentrato-sulla-f1-voglio-il-mondiale-ma-in-futuro-potrei-gareggiare-altrove-mai-dire-mai",
-   "pubblicato": "2026-12-12T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.8,
-   "testate": 1
-  },
-  {
-   "titolo": "I piani di Binotto sul nuovo motore Audi: “Arriverà nel 2028, e punteremo al titolo nel 2030”",
-   "estratto": "Il progetto della casa tedesca spiegato dal proprio team principal, che guarda principalmente al 2028 con l'obiettivo del campionato fissato al 2030",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/piani-binotto-nuovo-motore-audi-arrivera-2028-punteremo-al-titolo-nel-2030",
-   "pubblicato": "2026-12-12T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.8,
-   "testate": 1
-  },
-  {
-   "titolo": "Dall’Austria con furore, Marko: “I figli di Berger e Wolff sono sulla strada giusta verso la F1, vedremo quando avranno 14 anni”",
-   "estratto": "L'ex Red Bull attende al varco due rampolli molto veloci",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/marko-figli-wolff-berger-strada-giusta-f1-kart-vedremo-14-anni",
-   "pubblicato": "2026-12-12T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.8,
+   "punteggio": -0.2,
    "testate": 1
   },
   {
@@ -358,32 +634,8 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.8,
-   "testate": 2
-  },
-  {
-   "titolo": "Test Valencia, Appleyard (MotoGP): “Forse Aprilia si è trattenuta un po’”",
-   "estratto": "Secondo il pit reporter del sito ufficiale della MotoGP la casa di Noale è quella che si è 'scoperta' meno nella prima giornata della nuova era",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/aprilia-nascosta-test-valencia-appleyard-carte-coperte-ducati",
-   "pubblicato": "2026-12-12T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.8,
-   "testate": 1
-  },
-  {
-   "titolo": "Attenti al loop",
-   "estratto": "Gli sviluppi interrotti in anticipo per concentrarsi sull'anno seguente: un giro a vuoto che si ripete di stagione in stagione in casa Ferrari",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-commento/attenti-al-loop-ferrari-vasseur",
-   "pubblicato": "2026-12-12T06:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 6.6,
-   "testate": 1
+   "punteggio": 27.8,
+   "testate": 3
   },
   {
    "titolo": "MotoGP, rivoluzionati gli orari dei Gran Premi: cosa cambia dalla stagione 2027",
@@ -394,7 +646,7 @@
    "pubblicato": "2026-12-12T05:18:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.6,
+   "punteggio": -17.6,
    "testate": 1
   },
   {
@@ -406,7 +658,7 @@
    "pubblicato": "2026-12-11T18:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.6,
+   "punteggio": 4.5,
    "testate": 1
   },
   {
@@ -418,7 +670,7 @@
    "pubblicato": "2026-12-11T17:54:10+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.5,
+   "punteggio": 9.5,
    "testate": 2
   },
   {
@@ -430,7 +682,7 @@
    "pubblicato": "2026-12-11T17:04:26+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 28.3,
+   "punteggio": 24.3,
    "testate": 3
   },
   {
@@ -442,19 +694,7 @@
    "pubblicato": "2026-12-11T16:38:13+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.2,
-   "testate": 1
-  },
-  {
-   "titolo": "Steiner, consiglio a Piastri: “Guardati intorno, sei ancora giovane”",
-   "estratto": "Günther Steiner ritiene che Oscar Piastri debba mettersi sul mercato adesso, lasciando la McLaren appena possibile",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/steiner-consiglio-a-piastri-guardati-intorno-sei-ancora-giovane",
-   "pubblicato": "2026-12-11T16:30:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 0.2,
+   "punteggio": 4.2,
    "testate": 1
   },
   {
@@ -466,20 +706,8 @@
    "pubblicato": "2026-12-11T16:11:08+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.1,
+   "punteggio": -0.9,
    "testate": 1
-  },
-  {
-   "titolo": "Antonelli, che show in Malesia: “Quello che abbiamo fatto nel 2026 è stato surreale” – VIDEO",
-   "estratto": "Kimi Antonelli ha regalato donut per le strade di Kuala Lumpur, in Malesia, al volante della Mercedes W13 nell'evento con lo sponsor Petronas",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/kimi-antonelli-che-show-in-malesia-quello-che-abbiamo-fatto-nel-2026-e-stato-surreale-video",
-   "pubblicato": "2026-12-11T15:38:12+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 18.0,
-   "testate": 2
   },
   {
    "titolo": "F1 | Antonelli-Mercedes, non solo gli iridi: ecco gli altri premi che hanno vinto alla fine della stagione 2026",
@@ -490,7 +718,7 @@
    "pubblicato": "2026-12-11T15:03:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.8,
+   "punteggio": -1.2,
    "testate": 1
   },
   {
@@ -502,20 +730,8 @@
    "pubblicato": "2026-12-11T15:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 27.8,
+   "punteggio": 23.8,
    "testate": 3
-  },
-  {
-   "titolo": "Villeneuve: “Leclerc non ha dato il giusto peso a Hamilton sul piano politico”",
-   "estratto": "Secondo il campione del mondo 1997, il monegasco ha tenuto aperte le porte a Hamilton per consentire a quest'ultimo di fare 'sua' la squadra",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/villeneuve-leclerc-non-ha-dato-giusto-peso-a-hamilton-sul-piano-politico",
-   "pubblicato": "2026-12-11T13:57:35+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -0.5,
-   "testate": 1
   },
   {
    "titolo": "Caso Rossi-Marquez-Agostini: anche papà Graziano dice la sua. “Spero possa viverla con più leggerezza”",
@@ -526,7 +742,7 @@
    "pubblicato": "2026-12-11T13:45:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 27.5,
+   "punteggio": 23.5,
    "testate": 3
   },
   {
@@ -538,8 +754,8 @@
    "pubblicato": "2026-12-11T12:32:33+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 30.2,
-   "testate": 3
+   "punteggio": 16.2,
+   "testate": 2
   },
   {
    "titolo": "Gonzalez pronto a liberarsi per l’Aprilia Trackhouse: “Nel contratto ho la clausola d’uscita per la MotoGP”",
@@ -550,7 +766,7 @@
    "pubblicato": "2026-12-11T12:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.9,
+   "punteggio": -5.0,
    "testate": 1
   },
   {
@@ -562,7 +778,7 @@
    "pubblicato": "2026-12-11T11:48:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.0,
+   "punteggio": 3.0,
    "testate": 1
   },
   {
@@ -574,7 +790,7 @@
    "pubblicato": "2026-12-11T11:03:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.2,
+   "punteggio": -10.2,
    "testate": 1
   },
   {
@@ -586,7 +802,7 @@
    "pubblicato": "2026-12-11T10:35:18+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.7,
+   "punteggio": 2.7,
    "testate": 1
   },
   {
@@ -598,8 +814,8 @@
    "pubblicato": "2026-12-11T10:16:19+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 29.6,
-   "testate": 3
+   "punteggio": 15.6,
+   "testate": 2
   },
   {
    "titolo": "La MotoGP conferma il cambio di orario delle gare della prossima stagione",
@@ -610,7 +826,7 @@
    "pubblicato": "2026-12-11T10:04:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.4,
+   "punteggio": -10.4,
    "testate": 1
   },
   {
@@ -622,8 +838,8 @@
    "pubblicato": "2026-12-11T09:31:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.4,
-   "testate": 2
+   "punteggio": -2.6,
+   "testate": 1
   },
   {
    "titolo": "“È veramente un invasato”, “Vediamo quanto dura”: Valentino Rossi tra Verstappen e Antonelli",
@@ -634,19 +850,7 @@
    "pubblicato": "2026-12-11T08:21:59+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.1,
-   "testate": 1
-  },
-  {
-   "titolo": "Perez fissa il 2029 come l’anno del suo ritiro dalla F1: “Questo è il mio ultimo capitolo”",
-   "estratto": "Al termine del suo contratto con la Cadillac, il messicano lascerà il Circus: \"La famiglia e i figli sono la priorità assoluta\"",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/perez-fissa-anno-del-suo-ritiro-questo-e-mio-ultimo-capitolo",
-   "pubblicato": "2026-12-11T08:21:16+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -1.9,
+   "punteggio": 2.1,
    "testate": 1
   },
   {
@@ -658,7 +862,7 @@
    "pubblicato": "2026-12-11T08:16:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.9,
+   "punteggio": -10.9,
    "testate": 1
   },
   {
@@ -670,7 +874,7 @@
    "pubblicato": "2026-12-11T07:45:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.0,
+   "punteggio": -11.0,
    "testate": 1
   },
   {
@@ -682,7 +886,7 @@
    "pubblicato": "2026-12-11T07:27:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.9,
+   "punteggio": 1.9,
    "testate": 1
   },
   {
@@ -694,7 +898,7 @@
    "pubblicato": "2026-12-11T07:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.1,
+   "punteggio": -11.1,
    "testate": 1
   },
   {
@@ -706,7 +910,7 @@
    "pubblicato": "2026-12-11T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.8,
+   "punteggio": 1.8,
    "testate": 1
   },
   {
@@ -718,7 +922,7 @@
    "pubblicato": "2026-12-10T22:52:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 14.8,
+   "punteggio": 10.8,
    "testate": 3
   },
   {
@@ -730,7 +934,7 @@
    "pubblicato": "2026-12-10T19:33:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.1,
+   "punteggio": -8.1,
    "testate": 2
   },
   {
@@ -742,7 +946,7 @@
    "pubblicato": "2026-12-10T17:14:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.4,
+   "punteggio": -0.7,
    "testate": 2
   },
   {
@@ -754,7 +958,7 @@
    "pubblicato": "2026-12-10T16:30:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.8,
+   "punteggio": -8.8,
    "testate": 2
   },
   {
@@ -766,7 +970,7 @@
    "pubblicato": "2026-12-10T16:28:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.2,
+   "punteggio": 4.2,
    "testate": 2
   },
   {
@@ -778,7 +982,7 @@
    "pubblicato": "2026-12-10T15:51:44+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.0,
+   "punteggio": -9.0,
    "testate": 2
   },
   {
@@ -790,7 +994,7 @@
    "pubblicato": "2026-12-10T15:15:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.1,
+   "punteggio": -19.2,
    "testate": 1
   },
   {
@@ -802,7 +1006,7 @@
    "pubblicato": "2026-12-10T14:45:57+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.3,
+   "punteggio": -11.3,
    "testate": 1
   },
   {
@@ -814,7 +1018,7 @@
    "pubblicato": "2026-12-10T13:51:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.5,
+   "punteggio": 13.5,
    "testate": 3
   },
   {
@@ -826,8 +1030,8 @@
    "pubblicato": "2026-12-10T13:15:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.4,
-   "testate": 3
+   "punteggio": 3.3,
+   "testate": 2
   },
   {
    "titolo": "F1 | Il Consiglio Mondiale FIA ha definito il ritorno ai motori V8 dal 2030",
@@ -838,7 +1042,7 @@
    "pubblicato": "2026-12-10T11:32:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.1,
+   "punteggio": -20.1,
    "testate": 1
   },
   {
@@ -850,7 +1054,7 @@
    "pubblicato": "2026-12-10T11:27:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.9,
+   "punteggio": -2.1,
    "testate": 2
   },
   {
@@ -862,7 +1066,7 @@
    "pubblicato": "2026-12-10T10:35:28+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -3.3,
+   "punteggio": -7.3,
    "testate": 1
   },
   {
@@ -874,7 +1078,7 @@
    "pubblicato": "2026-12-10T10:20:40+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.6,
+   "punteggio": -2.4,
    "testate": 2
   },
   {
@@ -886,8 +1090,8 @@
    "pubblicato": "2026-12-10T09:35:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.5,
-   "testate": 2
+   "punteggio": -7.6,
+   "testate": 1
   },
   {
    "titolo": "F1 | Ferrari: cosa non torna in un amaro finale di stagione che lascia una domanda senza risposta",
@@ -898,7 +1102,7 @@
    "pubblicato": "2026-12-10T09:26:41+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.6,
+   "punteggio": -12.6,
    "testate": 1
   },
   {
@@ -910,7 +1114,7 @@
    "pubblicato": "2026-12-10T08:58:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.3,
+   "punteggio": 2.3,
    "testate": 2
   },
   {
@@ -922,7 +1126,7 @@
    "pubblicato": "2026-12-10T08:51:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.7,
+   "punteggio": -20.8,
    "testate": 1
   },
   {
@@ -934,7 +1138,7 @@
    "pubblicato": "2026-12-10T08:44:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.2,
+   "punteggio": 12.2,
    "testate": 3
   },
   {
@@ -946,19 +1150,7 @@
    "pubblicato": "2026-12-10T08:24:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.8,
-   "testate": 1
-  },
-  {
-   "titolo": "Bonora (Aprilia): “Il sorriso di Bagnaia dopo il primo run significa moltissimo, pronti a lavorare 25 ore al giorno per lui”",
-   "estratto": "Il team manager di Aprilia Racing ha condiviso l'entusiasmo che si respira all'interno della squadra",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/aprilia-sorriso-bagnaia-impagabile-lavoreremo-25-ore-giorno-per-lui-test-valencia",
-   "pubblicato": "2026-12-10T07:00:00+00:00",
-   "tipo": "social",
-   "citazione": true,
-   "punteggio": -1.2,
+   "punteggio": -12.9,
    "testate": 1
   },
   {
@@ -970,7 +1162,7 @@
    "pubblicato": "2026-12-09T17:55:15+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.5,
+   "punteggio": -1.5,
    "testate": 2
   },
   {
@@ -982,7 +1174,7 @@
    "pubblicato": "2026-12-09T17:52:31+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -12.5,
+   "punteggio": -16.5,
    "testate": 1
   },
   {
@@ -994,7 +1186,7 @@
    "pubblicato": "2026-12-09T17:29:35+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.6,
+   "punteggio": -4.6,
    "testate": 3
   },
   {
@@ -1006,8 +1198,8 @@
    "pubblicato": "2026-12-09T16:39:45+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.2,
-   "testate": 3
+   "punteggio": -1.8,
+   "testate": 2
   },
   {
    "titolo": "Verstappen già proiettato al 2027: ecco la livrea della Mecedes GT3 con cui correrà la 24H di Daytona",
@@ -1018,7 +1210,7 @@
    "pubblicato": "2026-12-09T16:30:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -20.8,
+   "punteggio": -24.8,
    "testate": 1
   },
   {
@@ -1030,7 +1222,7 @@
    "pubblicato": "2026-12-09T15:59:58+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -20.9,
+   "punteggio": -25.0,
    "testate": 1
   },
   {
@@ -1042,7 +1234,7 @@
    "pubblicato": "2026-12-09T15:21:30+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -33.1,
+   "punteggio": -37.1,
    "testate": 1
   },
   {
@@ -1054,8 +1246,8 @@
    "pubblicato": "2026-12-09T14:53:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.8,
-   "testate": 3
+   "punteggio": -2.2,
+   "testate": 2
   },
   {
    "titolo": "Flavio Briatore punta in alto verso il 2027: “Vogliamo ridurre il distacco dai top team”",
@@ -1066,7 +1258,7 @@
    "pubblicato": "2026-12-09T14:33:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -16.3,
+   "punteggio": -20.3,
    "testate": 1
   },
   {
@@ -1078,8 +1270,8 @@
    "pubblicato": "2026-12-09T14:00:46+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -16.4,
-   "testate": 1
+   "punteggio": -10.5,
+   "testate": 2
   },
   {
    "titolo": "Ferrari, quanti guai. Tutto al simulatore",
@@ -1090,7 +1282,7 @@
    "pubblicato": "2026-12-09T12:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.9,
+   "punteggio": -18.0,
    "testate": 1
   },
   {
@@ -1102,20 +1294,8 @@
    "pubblicato": "2026-12-09T11:45:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -22.0,
+   "punteggio": -26.0,
    "testate": 1
-  },
-  {
-   "titolo": "Rossi-Marquez, dice la sua pure Vasco: “Ingiustificabile correre per far perdere un altro”. E spunta il like di Bezzecchi",
-   "estratto": "Su Instagram il cantautore di Zocca ha preso le difese di Valentino nell'ormai infinita polemica sui fatti risalenti alla stagione 2015",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/rossi-marquez-dice-la-sua-pure-vasco-ingiustificabile-correre-per-far-perdere-un-altro-e-spunta-il-like-di-bezzecchi",
-   "pubblicato": "2026-12-09T11:07:20+00:00",
-   "tipo": "social",
-   "citazione": true,
-   "punteggio": 3.8,
-   "testate": 2
   },
   {
    "titolo": "Jorge Martin ammette: “Non sono mai stato il più forte quest’anno, mi sono mancate alcune vittorie”",
@@ -1126,7 +1306,7 @@
    "pubblicato": "2026-12-09T10:49:57+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -7.2,
+   "punteggio": -11.3,
    "testate": 2
   },
   {
@@ -1138,20 +1318,8 @@
    "pubblicato": "2026-12-09T10:10:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -9.4,
+   "punteggio": -13.4,
    "testate": 1
-  },
-  {
-   "titolo": "Melandri: “Rossi-Marquez? Il 2015 sarebbe in prescrizione ovunque. Vedo una persona che soffre. Chi gli è vicino gli dia una mano”",
-   "estratto": "L'ex pilota ravennate ha fatto un appello molto serio su Instagram, lanciando un messaggio all'entourage del Dottore",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/melandri-rossi-marquez-il-2015-sarebbe-in-prescrizione-ovunque-vedo-una-persona-che-soffre-chi-gli-e-vicino-gli-dia-una-mano",
-   "pubblicato": "2026-12-09T10:00:59+00:00",
-   "tipo": "social",
-   "citazione": true,
-   "punteggio": 13.6,
-   "testate": 3
   },
   {
    "titolo": "Agostini risponde a Valentino Rossi: “Dichiarazioni volgari. Preso a parolacce per un invito a cena”",
@@ -1162,7 +1330,7 @@
    "pubblicato": "2026-12-09T09:39:16+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.5,
+   "punteggio": 6.4,
    "testate": 3
   },
   {
@@ -1174,7 +1342,7 @@
    "pubblicato": "2026-12-09T09:34:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -17.5,
+   "punteggio": -21.6,
    "testate": 1
   },
   {
@@ -1186,7 +1354,7 @@
    "pubblicato": "2026-12-09T09:22:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 1.4,
+   "punteggio": -2.6,
    "testate": 2
   },
   {
@@ -1198,7 +1366,7 @@
    "pubblicato": "2026-12-09T09:00:46+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -22.7,
+   "punteggio": -26.7,
    "testate": 1
   },
   {
@@ -1210,31 +1378,7 @@
    "pubblicato": "2026-12-09T08:06:10+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -14.9,
-   "testate": 1
-  },
-  {
-   "titolo": "Dall’Igna saluta Bagnaia: “Per noi sarà sempre il ragazzino che sognava la Ducati”",
-   "estratto": "Il Direttore Generale di Ducati Corse ha salutato così Pecco",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/dalligna-saluta-bagnaia-sara-sempre-ragazzino-che-sognava-ducati-pecco",
-   "pubblicato": "2026-12-09T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -10.2,
-   "testate": 1
-  },
-  {
-   "titolo": "Pernat: “Dal 2015 Rossi è cambiato. Per lui è una guerra, o sei con Valentino o sei contro”",
-   "estratto": "Il manager genovese ha commentato il recente triangolo Rossi-Marquez-Agostini",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/pernat-dal-2015-rossi-e-cambiato-per-lui-e-una-guerra-o-sei-con-valentino-o-sei-contro",
-   "pubblicato": "2026-12-09T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -10.2,
+   "punteggio": -18.9,
    "testate": 1
   },
   {
@@ -1246,7 +1390,7 @@
    "pubblicato": "2026-12-09T05:54:39+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.5,
+   "punteggio": -17.5,
    "testate": 2
   },
   {
@@ -1258,7 +1402,7 @@
    "pubblicato": "2026-12-08T20:39:40+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.8,
+   "punteggio": -19.8,
    "testate": 2
   },
   {
@@ -1270,7 +1414,7 @@
    "pubblicato": "2026-12-08T18:51:31+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -13.2,
+   "punteggio": -17,
    "testate": 1
   },
   {
@@ -1282,20 +1426,8 @@
    "pubblicato": "2026-12-08T18:10:53+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.4,
+   "punteggio": -15,
    "testate": 2
-  },
-  {
-   "titolo": "Hamilton torna alla carica su Musk: \"Sono ricco e privilegiato, ma non è una scusa per stare in silenzio\"",
-   "estratto": "Lewis Hamilton non sta zitto. Torna alla carica nella polemica con Elon Musk che nei giorni scorsi lo aveva accusato di essere un ipocrita dopo le dichiarazioni fatte nella conferenza stampa del…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/hamilton-torna-alla-carica-su-musk-sono-ricco-e-privilegiato-ma-non-e-una-scusa-per-stare-in-silenz/10881621/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-08T17:23:35+00:00",
-   "tipo": "intervista",
-   "citazione": true,
-   "punteggio": -20.6,
-   "testate": 1
   },
   {
    "titolo": "Charles Leclerc guarda il bicchiere mezzo pieno dopo il test di Abu Dhabi: “Raccolto dati interessanti”",
@@ -1306,139 +1438,7 @@
    "pubblicato": "2026-12-08T17:22:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -13.6,
-   "testate": 1
-  },
-  {
-   "titolo": "Kimi Antonelli saluta la W17: “Macchina speciale, raccolti dati per le gomme Pirelli 2027”",
-   "estratto": "Non è facile per Kimi Antonelli descrivere la sua ultima volta a bordo della W17. Nella giornata odierna l’italiano ha svolto il ballo finale con la macchina con cui ha vinto il Campionato Mondiale…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/antonelli-saluta-la-w17-dopo-il-test-di-abu-dhabi-macchina-speciale-conservo-ricordi-meravigliosi/",
-   "pubblicato": "2026-12-08T17:09:02+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -3.7,
-   "testate": 2
-  },
-  {
-   "titolo": "MotoGP: è Raul Fernandez il prescelto della Ducati per il post-Marquez? L’indiscrezione",
-   "estratto": "Come sappiamo, la griglia di partenza della stagione 2027 di MotoGP non è ancora completata. In occasione dell’ultimo appuntamento di questa annata sportiva, il GP di Valencia, Marc Marquez ha…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/12/motogp-e-raul-fernandez-il-prescelto-della-ducati-lindiscrezione/",
-   "pubblicato": "2026-12-08T17:08:59+00:00",
-   "tipo": "social",
-   "citazione": true,
-   "punteggio": 9.3,
-   "testate": 3
-  },
-  {
-   "titolo": "Vigna: \"La Ferrari in F1 deve continuare a lavorare con determinazione, ma ai clienti piace di più l'Endurance\"",
-   "estratto": "Benedetto Vigna non ama parlare troppo. Specie di F1 o in generale di corse. Il CEO della Ferrari si è concesso in una lunga intervista ai colleghi del Sole 24 Ore e fra i tanti argomenti che sono…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/vigna-la-ferrari-in-f1-deve-continuare-a-lavorare-con-determinazione-ma-ai-clienti-piace-di-piu-len/10881597/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-08T16:19:28+00:00",
-   "tipo": "intervista",
-   "citazione": true,
-   "punteggio": -12.9,
-   "testate": 1
-  },
-  {
-   "titolo": "F1, Isack Hadjar il più veloce dei test post-stagionali di Abu Dhabi, problemi per la Ferrari",
-   "estratto": "La stagione 2026 di Formula 1 può ritenersi ufficialmente conclusa. Pochi minuti fa sono finiti infatti i lavori in pista al tracciato di Yas Marina di Abu Dhabi, circuito che dopo aver ospitato…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/f1-isack-hadjar-il-piu-veloce-dei-test-post-stagionali-di-abu-dhabi-problemi-per-la-ferrari/",
-   "pubblicato": "2026-12-08T15:52:23+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -19.0,
-   "testate": 1
-  },
-  {
-   "titolo": "MotoGP | Agostini replica a Rossi: \"Sono dispiaciuto delle sue parole volgari. Ora attenti a chi invitate a cena...\"",
-   "estratto": "A oltre un decennio dai fatti di Sepang 2015, il rapporto tra Valentino Rossi e Marc Marquez continua a non trovare un punto d’incontro e, anzi, al contrario diventa una quasi sempre un’occasione per…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp-agostini-replica-a-rossi-sono-dispiaciuto-dalle-sue-parole-volgari-ora-attenti-a-chi-invitat/10881594/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-08T15:50:38+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 6.0,
-   "testate": 3
-  },
-  {
-   "titolo": "F1 | Abu Dhabi: l’ultimo giorno del 2026 è stato il primo del 2027",
-   "estratto": "Il sipario sulla stagione 2026 di Formula 1 è calato alle 18:00 di Abu Dhabi. L’ultima giornata di attività in pista ha visto Isack Hadjar confermarsi al vertice della classifica dei tempi davanti a…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-abu-dhabi-lultimo-giorno-del-2026-e-stato-il-primo-del-2027/10881595/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-08T15:36:15+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -27.0,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Hamilton provoca, Marko risponde (al vetriolo): \"Se guardo la griglia, credo abbia altre cose di cui preoccuparsi\"",
-   "estratto": "Helmut Marko ha lasciato la Red Bull esattamente un anno fa e a tenere alto il megafono esposto ai box del team di Milton Keynes è stato Max Verstappen nel corso di questa stagione. Ma a motori ormai…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-hamilton-provoca-marko-risponde-al-vetriolo-se-guardo-la-griglia-credo-abbia-altre-cose-di-cui-p/10881577/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-08T15:08:58+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -22.2,
-   "testate": 1
-  },
-  {
-   "titolo": "F1, la Ferrari “vincerà l’anno prossimo”! Quale? Quello del “Duemilamai”?",
-   "estratto": "La Ferrari si trova a dover archiviare l’ennesima stagione deludente. Quel che è peggio, per la Scuderia di Maranello, è rappresentato dal fatto di aver seguito un trend palesemente calante. Da unica…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/f1-la-ferrari-vincera-lanno-prossimo-quale-quello-del-duemilamai/",
-   "pubblicato": "2026-12-08T15:00:19+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -14.2,
-   "testate": 1
-  },
-  {
-   "titolo": "Valentino Rossi bacchetta Giacomo Agostini: cosa è successo e da cosa nasce la lite a distanza",
-   "estratto": "La ferita è ancora apertissima e ci vorrà ancora molto tempo per richiuderla. Sono passati undici anni da quel 2015, ma è come se le vicende di quel Mondiale continuino a tornare ogni giorno nella…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/12/valentino-rossi-bacchetta-giacomo-agostini-cosa-e-successo-e-da-cosa-nasce-la-lite-a-distanza/",
-   "pubblicato": "2026-12-08T10:11:44+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -0.4,
-   "testate": 3
-  },
-  {
-   "titolo": "Piola: “La Williams era un garage piccolo e aveva l’ufficio in una roulotte. Ecclestone aveva prestato dei soldi a Sir Frank…”",
-   "estratto": "Giorgio Piola prosegue a sfogliare il suo album dei ricordi nel mondo della Formula Uno. Il massimo esperto italiano di tecnica nel motorsport racconta nel corso di Motor News, in onda sul canale…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/piola-la-williams-era-un-garage-piccolo-e-aveva-lufficio-in-una-roulotte-ecclestone-aveva-prestato-dei-soldi-a-sir-frank/",
-   "pubblicato": "2026-12-08T09:30:17+00:00",
-   "tipo": "intervista",
-   "citazione": true,
-   "punteggio": -22.6,
-   "testate": 1
-  },
-  {
-   "titolo": "MotoGP | Guidotti esclusivo: \"Il 2027 ha tante incognite, ma è anche un'opportunità. Trackhouse non deve porsi limiti\"",
-   "estratto": "La stagione 2026 è stata quella della definitiva consacrazione per il Trackhouse Racing. La squadra americana ha contribuito attivamente a regalare all'Aprilia la corona Costruttori, conquistando la…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp-guidotti-esclusivo-il-2027-ha-tante-incognite-ma-e-anche-unopportunita-trackhouse-non-deve-p/10881318/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-08T08:35:28+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -23.8,
+   "punteggio": -17,
    "testate": 1
   }
  ]

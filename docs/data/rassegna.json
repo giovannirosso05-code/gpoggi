@@ -1,6 +1,174 @@
 {
- "generato_il": "2026-12-14T11:59:24+00:00",
+ "generato_il": "2026-12-15T05:44:56+00:00",
  "articoli": [
+  {
+   "titolo": "The Times: dall’entourage di Hamilton nessun veto su Horner",
+   "estratto": "Il giornale inglese ha svelato un retroscena delle ultime ore in casa Ferrari",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/ferrari-the-times-dallentourage-di-hamilton-nessun-veto-su-horner",
+   "pubblicato": "2026-12-15T05:30:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 7.9,
+   "testate": 1
+  },
+  {
+   "titolo": "La lettera aperta di Zak Brown: \"McLaren sta puntando alla Tripla Corona\"",
+   "estratto": "McLaren saluta il 2026 senza titoli. Una situazione diametralmente diversa rispetto all'anno scorso, quando il team di Woking riuscì a vincere entrambi i titoli di Formula 1 dopo un finale al…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/la-lettera-aperta-di-zak-brown-mclaren-sta-puntando-alla-tripla-corona/10882825/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-14T17:28:08+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 5.9,
+   "testate": 1
+  },
+  {
+   "titolo": "Daily Mail: “Dimissioni di Vasseur? Sciocchezze, Elkann l’ha licenziato”",
+   "estratto": "Il giornalista Jonathan McEvoy ha raccontato alcuni retroscena sull'addio di Vasseur alla Ferrari",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/ferrari-daily-mail-dimissioni-di-vasseur-sciocchezze-elkann-lha-licenziato",
+   "pubblicato": "2026-12-14T17:00:00+00:00",
+   "tipo": "intervista",
+   "citazione": true,
+   "punteggio": 24.8,
+   "testate": 2
+  },
+  {
+   "titolo": "Sarà Raul Fernandez a fare coppia con Pedro Acosta nel team Ducati Factory",
+   "estratto": "È solo questione di tempo (forse ore) ma la notizia è ormai certa: sarà Raul Fernandez a fare coppia con Pedro Acosta all’interno del team ufficiale della Ducati in vista del Mondiale di MotoGP 2027…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2026/12/sara-raul-fernandez-a-fare-coppia-con-pedro-acosta-nel-team-ducati-factory/",
+   "pubblicato": "2026-12-14T16:21:47+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 28.7,
+   "testate": 3
+  },
+  {
+   "titolo": "Si chiude il quadriennio di Frederic Vasseur a Maranello. Numeri negativi per il team Ferrari con il francese",
+   "estratto": "Si chiude, quindi, l’era di Frederic Vasseur al timone della Ferrari. Il manager francese, venticinquesimo team principal della scuderia di Maranello, ha deciso di rassegnare le dimissioni nella…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/si-chiude-il-quadriennio-di-frederic-vasseur-a-maranello-numeri-negativi-per-il-team-ferrari-con-il-francese/",
+   "pubblicato": "2026-12-14T16:03:43+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 28.6,
+   "testate": 3
+  },
+  {
+   "titolo": "Dimissioni Vasseur, Ecclestone: “Leclerc e Hamilton pensano di poter fare tutto. Ma solo Todt ha cambiato la Ferrari”",
+   "estratto": "Bernie Ecclestone incolpa duramente i piloti, che avrebbero una parte importante di responsabilità sulle dimissioni di Fred Vasseur",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/dimissioni-vasseur-ecclestone-leclerc-e-hamilton-pensano-di-poter-fare-tutto-ma-solo-todt-ha-cambiato-ferrari",
+   "pubblicato": "2026-12-14T15:30:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 33.4,
+   "testate": 3
+  },
+  {
+   "titolo": "La Ferrari cerca il successore di Vasseur: i possibili nomi sul tavolo. Soluzione interna da non escludere",
+   "estratto": "Le dimissioni con effetto immediato di Frederic Vasseur sono arrivate come un fulmine a ciel sereno in quel di Maranello, con la Ferrari che si vede costretta a ridisegnare improvvisamente gli…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/la-ferrari-cerca-il-successore-di-vasseur-i-possibili-nomi-sul-tavolo-soluzione-interna-da-non-escludere/",
+   "pubblicato": "2026-12-14T15:22:31+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 8.4,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Raúl Fernández sarà il sostituto di Marc Márquez in Ducati",
+   "estratto": "La Ducati completerà la formazione della squadra ufficiale per le prossime due stagioni con Pedro Acosta e Raúl Fernández, dopo aver raggiunto un accordo con il team Trackhouse-Aprilia per rescindere…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-raul-fernandez-sara-il-sostituto-di-marc-marquez-in-ducati/10882770/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-14T15:01:05+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 8.3,
+   "testate": 1
+  },
+  {
+   "titolo": "Sky Uk: “Ferrari, nessun contatto con Horner. In pole c’è Rivola”",
+   "estratto": "Nessun approccio con il manager inglese ex Red Bull",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/sky-uk-ferrari-nessun-contatto-con-horner-in-pole-ce-rivola",
+   "pubblicato": "2026-12-14T15:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 23.3,
+   "testate": 2
+  },
+  {
+   "titolo": "F1 | Aston Martin ha annullato il rapporto con Ondas, la società che dava droni d'attacco a Israele",
+   "estratto": "Il caso Ondas è stato risolto in fretta. Il team di Silverstone ha ufficializzato sui suoi social che “Aston Martin Aramco Formula One Team ha deciso di terminare la sua collaborazione con Ondas con…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-aston-martin-ha-annullato-il-rapporto-con-ondas-la-societa-che-dava-droni-dattacco-a-israele/10882756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-14T14:35:01+00:00",
+   "tipo": "social",
+   "citazione": true,
+   "punteggio": 18.2,
+   "testate": 2
+  },
+  {
+   "titolo": "Vasseur out, Ecclestone: “Fred, te lo avevo detto! Hamilton e Leclerc volevano sbarazzarsi di te”",
+   "estratto": "Per Bernie Ecclestone, Charles Leclerc e Lewis Hamilton hanno lavorato dietro le quinte per estromettere Fred Vasseur",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/vasseur-out-ecclestone-fred-te-lo-avevo-detto-hamilton-e-leclerc-volevano-sbarazzarsi-di-te",
+   "pubblicato": "2026-12-14T13:42:10+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 5.0,
+   "testate": 1
+  },
+  {
+   "titolo": "Dimissioni Vasseur, Turrini: “Imbarazzante gestione del dualismo Hamilton-Leclerc”",
+   "estratto": "L'autorevole giornalista ha commentato la notizia del giorno",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/dimissioni-vasseur-turrini-gestione-imbarazzante-dualismo-hamilton-leclerc-ora-datemi-rivola",
+   "pubblicato": "2026-12-14T12:45:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 4.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Da Giberti a Vasseur: tutti i team principal della storia della Ferrari",
+   "estratto": "I Direttori Sportivi della Rossa, con Benedetto Vigna che occupa attualmente questo incarico ad interim dopo le dimissioni del francese",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-storia/da-gilberti-a-vasseur-tutti-team-principal-della-storia-ferrari",
+   "pubblicato": "2026-12-14T12:38:42+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 27.7,
+   "testate": 3
+  },
+  {
+   "titolo": "Ferrari-Vasseur: cambiamenti di superficie",
+   "estratto": "Si chiude l’era Vasseur, dopo quattro anni di cambiamenti di organico che non sono bastati a rinnovare la squadra nel profondo",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-commento/ferrari-vasseur-cambiamenti-superficie",
+   "pubblicato": "2026-12-14T11:54:48+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 7.5,
+   "testate": 1
+  },
   {
    "titolo": "F1 | Ferrari: chi verrà al posto di Vasseur? Non Horner, Coletta non sembra interessato, si parla di Rivola",
    "estratto": "Fred Vasseur la decisione di lasciare la Ferrari l’ha maturata giù qualche giorno fa: l'ex team principal ha comunicato la sua decisione ai vertici del Cavallino. Si dice che il francese abbia…",
@@ -10,7 +178,7 @@
    "pubblicato": "2026-12-14T11:37:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 36.9,
+   "punteggio": 32.5,
    "testate": 3
   },
   {
@@ -22,7 +190,7 @@
    "pubblicato": "2026-12-14T11:30:00+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 11.9,
+   "punteggio": 7.4,
    "testate": 1
   },
   {
@@ -34,7 +202,7 @@
    "pubblicato": "2026-12-14T11:12:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.8,
+   "punteggio": 12.4,
    "testate": 1
   },
   {
@@ -46,7 +214,7 @@
    "pubblicato": "2026-12-14T10:55:44+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.7,
+   "punteggio": 12.3,
    "testate": 1
   },
   {
@@ -58,7 +226,7 @@
    "pubblicato": "2026-12-14T10:43:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 21.7,
+   "punteggio": 17.2,
    "testate": 2
   },
   {
@@ -70,7 +238,7 @@
    "pubblicato": "2026-12-14T10:40:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.7,
+   "punteggio": 9.2,
    "testate": 2
   },
   {
@@ -82,7 +250,7 @@
    "pubblicato": "2026-12-14T10:35:43+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.7,
+   "punteggio": 7.2,
    "testate": 1
   },
   {
@@ -94,7 +262,7 @@
    "pubblicato": "2026-12-14T10:34:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 21.6,
+   "punteggio": 17.2,
    "testate": 2
   },
   {
@@ -106,7 +274,7 @@
    "pubblicato": "2026-12-14T09:45:27+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 18.4,
+   "punteggio": 14.0,
    "testate": 2
   },
   {
@@ -118,7 +286,7 @@
    "pubblicato": "2026-12-14T09:36:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 21.4,
+   "punteggio": 17.0,
    "testate": 2
   },
   {
@@ -130,7 +298,7 @@
    "pubblicato": "2026-12-14T09:30:17+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 9.4,
+   "punteggio": 4.9,
    "testate": 1
   },
   {
@@ -142,7 +310,7 @@
    "pubblicato": "2026-12-14T09:27:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 31.4,
+   "punteggio": 26.9,
    "testate": 3
   },
   {
@@ -154,8 +322,8 @@
    "pubblicato": "2026-12-14T09:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 31.4,
-   "testate": 3
+   "punteggio": 36.9,
+   "testate": 4
   },
   {
    "titolo": "Vasseur, l’era Ferrari è finita: dimissioni accettate, “Ragioni personali”. Le parole di Elkann",
@@ -166,7 +334,7 @@
    "pubblicato": "2026-12-14T09:19:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 36.3,
+   "punteggio": 31.9,
    "testate": 3
   },
   {
@@ -178,7 +346,7 @@
    "pubblicato": "2026-12-14T09:11:44+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.3,
+   "punteggio": -1.1,
    "testate": 1
   },
   {
@@ -190,7 +358,7 @@
    "pubblicato": "2026-12-14T08:01:06+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 26.0,
+   "punteggio": 21.6,
    "testate": 2
   },
   {
@@ -202,7 +370,7 @@
    "pubblicato": "2026-12-14T08:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.0,
+   "punteggio": 3.6,
    "testate": 1
   },
   {
@@ -214,7 +382,7 @@
    "pubblicato": "2026-12-14T07:44:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.9,
+   "punteggio": 6.5,
    "testate": 1
   },
   {
@@ -226,7 +394,7 @@
    "pubblicato": "2026-12-14T07:00:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.8,
+   "punteggio": 11.3,
    "testate": 1
   },
   {
@@ -238,7 +406,7 @@
    "pubblicato": "2026-12-14T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.8,
+   "punteggio": 3.3,
    "testate": 1
   },
   {
@@ -250,7 +418,7 @@
    "pubblicato": "2026-12-14T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.8,
+   "punteggio": 3.3,
    "testate": 1
   },
   {
@@ -262,7 +430,7 @@
    "pubblicato": "2026-12-14T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.8,
+   "punteggio": 3.3,
    "testate": 1
   },
   {
@@ -274,7 +442,7 @@
    "pubblicato": "2026-12-14T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.8,
+   "punteggio": 11.3,
    "testate": 1
   },
   {
@@ -286,20 +454,8 @@
    "pubblicato": "2026-12-13T19:11:40+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.8,
+   "punteggio": 5.4,
    "testate": 2
-  },
-  {
-   "titolo": "Processo Ferrari, anatomia di una stagione incompiuta: I Doppiati F1 Podcast – VIDEO",
-   "estratto": "Sventolate le bandiere blu, I Doppiati sono in diretta su YouTube, Spotify e Apple Podcast per l'analisi della stagione della Ferrari tra alti e (molti) bassi",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/processo-ferrari-anatomia-di-una-stagione-incompiuta-leclerc-hamilton-vasseur-i-doppiati-f1-podcast-video",
-   "pubblicato": "2026-12-13T19:00:00+00:00",
-   "tipo": "intervista",
-   "citazione": true,
-   "punteggio": 13.8,
-   "testate": 1
   },
   {
    "titolo": "F1 | Aston Martin ha uno sponsor che produce droni per Israele: tre dipendenti in dissenso lasciano",
@@ -310,7 +466,7 @@
    "pubblicato": "2026-12-13T18:07:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.5,
+   "punteggio": 5.1,
    "testate": 2
   },
   {
@@ -322,7 +478,7 @@
    "pubblicato": "2026-12-13T18:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.5,
+   "punteggio": 13.1,
    "testate": 2
   },
   {
@@ -334,19 +490,7 @@
    "pubblicato": "2026-12-13T17:36:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.6,
-   "testate": 1
-  },
-  {
-   "titolo": "Russell cita Lauda e sogna la rinascita: “Il discorso di Niki sarà la mia ispirazione nel 2027”",
-   "estratto": "L'inglese durante il Galà di Shanghai ha riesumato un vecchio discorso del campione austriaco per darsi la carica in vista del 2027",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/russell-cita-lauda-sogna-rinascita-discorso-di-niki-sara-mia-ispirazione-2027",
-   "pubblicato": "2026-12-13T16:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 4.0,
+   "punteggio": -5.0,
    "testate": 1
   },
   {
@@ -358,7 +502,7 @@
    "pubblicato": "2026-12-13T15:53:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.0,
+   "punteggio": 7.5,
    "testate": 1
   },
   {
@@ -370,7 +514,7 @@
    "pubblicato": "2026-12-13T14:47:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.3,
+   "punteggio": -5.7,
    "testate": 1
   },
   {
@@ -382,7 +526,7 @@
    "pubblicato": "2026-12-13T14:02:36+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 16.5,
+   "punteggio": 12.1,
    "testate": 2
   },
   {
@@ -394,20 +538,8 @@
    "pubblicato": "2026-12-13T14:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.5,
+   "punteggio": 4.1,
    "testate": 2
-  },
-  {
-   "titolo": "Caso Aston Martin: staff in fuga per la controversa partnership con Ondas",
-   "estratto": "Diversi membri del team si sono dimessi in seguito all'accordo con l'azienda che fornisce droni militari al Ministero della Difesa israeliano",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/caso-aston-martin-staff-in-fuga-per-controversa-partnership-con-ondas",
-   "pubblicato": "2026-12-13T13:28:01+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -1.6,
-   "testate": 1
   },
   {
    "titolo": "MotoGP | La regola della pressione minima resta, ma le Pirelli garantiscono una finestra più ampia",
@@ -418,7 +550,7 @@
    "pubblicato": "2026-12-13T11:51:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.0,
+   "punteggio": -6.5,
    "testate": 1
   },
   {
@@ -430,7 +562,7 @@
    "pubblicato": "2026-12-13T11:15:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.8,
+   "punteggio": 6.4,
    "testate": 1
   },
   {
@@ -442,7 +574,7 @@
    "pubblicato": "2026-12-13T10:43:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.3,
+   "punteggio": -6.8,
    "testate": 1
   },
   {
@@ -454,32 +586,8 @@
    "pubblicato": "2026-12-13T10:27:47+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 30.6,
+   "punteggio": 26.2,
    "testate": 3
-  },
-  {
-   "titolo": "Addio a Sante Ghedini, ex team principal della Ferrari e Direttore del Mugello",
-   "estratto": "Scomparso all'età di 87 anni, fu lo stretto collaboratore di Niki Lauda nel periodo dell'austriaco in Ferrari e in Brabham",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/addio-sante-ghedini-ex-team-principal-ferrari-e-direttore-mugello",
-   "pubblicato": "2026-12-13T10:06:15+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 15.5,
-   "testate": 2
-  },
-  {
-   "titolo": "Norris si sfoga contro il regolamento 2026: “Io odio le batterie. L’anno prossimo andrà meglio, ma non vedo l’ora arrivi il 2030”",
-   "estratto": "Ad Abu Dhabi l'inglese della McLaren aveva messo in chiaro in maniera netta il suo pensiero sull'attuale struttura delle power unit",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/norris-si-sfoga-contro-il-regolamento-2026-io-odio-le-batterie-lanno-prossimo-andra-meglio-ma-non-vedo-lora-arrivi-il-2030",
-   "pubblicato": "2026-12-13T10:01:30+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 2.5,
-   "testate": 1
   },
   {
    "titolo": "MotoGP | Rossi: \"Bezzecchi e Bagnaia partiranno per vincere il Mondiale, poi c'è anche Acosta\"",
@@ -490,32 +598,8 @@
    "pubblicato": "2026-12-13T09:45:36+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 30.4,
+   "punteggio": 26.0,
    "testate": 3
-  },
-  {
-   "titolo": "Ufficiale: la FIA elimina i limiti di età. Ben Sulayem può rimanere Presidente a vita",
-   "estratto": "Il limite di età, precedentemente fissato a 75 anni, è stato abolito nell'ultimo Consiglio Generale della Federazione tenutosi a Shanghai",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/ufficiale-fia-elimina-limiti-eta-ben-sulayem-puo-candidarsi-presidente-a-vita",
-   "pubblicato": "2026-12-13T09:17:15+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -2.7,
-   "testate": 1
-  },
-  {
-   "titolo": "Russell rilancia la sfida ad Antonelli: “Kimi straordinario, ma io voglio tornare più forte e lottare nel 2027”",
-   "estratto": "L'inglese nonostante il terzo posto finale nel Mondiale è il grande deluso di questa stagione",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/russell-rilancia-la-sfida-ad-antonelli-kimi-straordinario-ma-io-voglio-tornare-piu-forte-e-lottare-nel-2027",
-   "pubblicato": "2026-12-13T09:13:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 20.3,
-   "testate": 2
   },
   {
    "titolo": "F1 | Caso Norris: il ricorso respinto lascia irrisolto uno dei problemi più grandi delle linee guida sui sorpassi",
@@ -526,19 +610,7 @@
    "pubblicato": "2026-12-13T08:58:56+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.8,
-   "testate": 1
-  },
-  {
-   "titolo": "Mercedes in festa a Shangai, Wolff: “Vedere Kimi incoronato è speciale, ma nel 2027 gli avversari daranno il massimo”",
-   "estratto": "Serata di festa Quella andata in scena ieri a Shanghai, con il tradizionale Galà FIA di fine stagione, è stata la festa per eccellenza per la Mercedes. La scuderia di Brackley ha potuto celebrare…",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/mercedes-in-festa-a-shangai-wolff-vedere-kimi-incoronato-e-speciale-ma-nel-2027-gli-avversari-daranno-il-massimo",
-   "pubblicato": "2026-12-13T08:47:10+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 2.2,
+   "punteggio": -7.2,
    "testate": 1
   },
   {
@@ -550,7 +622,7 @@
    "pubblicato": "2026-12-13T08:01:58+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 15.0,
+   "punteggio": 10.6,
    "testate": 2
   },
   {
@@ -562,7 +634,7 @@
    "pubblicato": "2026-12-13T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 9.8,
+   "punteggio": 5.3,
    "testate": 1
   },
   {
@@ -574,7 +646,7 @@
    "pubblicato": "2026-12-13T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.8,
+   "punteggio": 2.3,
    "testate": 2
   },
   {
@@ -586,7 +658,7 @@
    "pubblicato": "2026-12-13T05:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 29.3,
+   "punteggio": 24.8,
    "testate": 3
   },
   {
@@ -598,7 +670,7 @@
    "pubblicato": "2026-12-12T18:00:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.5,
+   "punteggio": -10.9,
    "testate": 1
   },
   {
@@ -610,7 +682,7 @@
    "pubblicato": "2026-12-12T18:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 7.5,
+   "punteggio": 3.1,
    "testate": 1
   },
   {
@@ -622,7 +694,7 @@
    "pubblicato": "2026-12-12T16:00:22+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.0,
+   "punteggio": -3.4,
    "testate": 1
   },
   {
@@ -634,8 +706,8 @@
    "pubblicato": "2026-12-12T14:53:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 35.7,
-   "testate": 4
+   "punteggio": 21.3,
+   "testate": 3
   },
   {
    "titolo": "MotoGP | Tech3 è ancora alla ricerca di un nuovo title sponsor per rimpiazzare Red Bull",
@@ -646,7 +718,7 @@
    "pubblicato": "2026-12-12T14:00:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.5,
+   "punteggio": -11.9,
    "testate": 1
   },
   {
@@ -658,7 +730,7 @@
    "pubblicato": "2026-12-12T12:29:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.1,
+   "punteggio": -2.3,
    "testate": 2
   },
   {
@@ -670,7 +742,7 @@
    "pubblicato": "2026-12-12T11:59:47+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -3.0,
+   "punteggio": -7.4,
    "testate": 1
   },
   {
@@ -682,7 +754,7 @@
    "pubblicato": "2026-12-12T10:04:42+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.5,
+   "punteggio": -14.9,
    "testate": 2
   },
   {
@@ -694,7 +766,7 @@
    "pubblicato": "2026-12-12T10:00:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.5,
+   "punteggio": -2.9,
    "testate": 2
   },
   {
@@ -706,7 +778,7 @@
    "pubblicato": "2026-12-12T09:24:33+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 24.4,
+   "punteggio": 19.9,
    "testate": 3
   },
   {
@@ -718,7 +790,7 @@
    "pubblicato": "2026-12-12T09:02:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.7,
+   "punteggio": -13.2,
    "testate": 1
   },
   {
@@ -730,7 +802,7 @@
    "pubblicato": "2026-12-12T08:43:27+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.2,
+   "punteggio": -0.3,
    "testate": 1
   },
   {
@@ -742,7 +814,7 @@
    "pubblicato": "2026-12-12T08:01:26+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.0,
+   "punteggio": -0.4,
    "testate": 1
   },
   {
@@ -754,7 +826,7 @@
    "pubblicato": "2026-12-12T07:59:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.0,
+   "punteggio": -13.4,
    "testate": 1
   },
   {
@@ -766,7 +838,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 23.8,
+   "punteggio": 19.3,
    "testate": 3
   },
   {
@@ -778,7 +850,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.2,
+   "punteggio": -8.7,
    "testate": 1
   },
   {
@@ -790,7 +862,7 @@
    "pubblicato": "2026-12-12T05:18:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -21.7,
+   "punteggio": -26.1,
    "testate": 1
   },
   {
@@ -802,7 +874,7 @@
    "pubblicato": "2026-12-11T18:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.5,
+   "punteggio": -3.9,
    "testate": 1
   },
   {
@@ -814,7 +886,7 @@
    "pubblicato": "2026-12-11T17:54:10+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.5,
+   "punteggio": 1.0,
    "testate": 2
   },
   {
@@ -826,7 +898,7 @@
    "pubblicato": "2026-12-11T17:04:26+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 20.3,
+   "punteggio": 15.8,
    "testate": 3
   },
   {
@@ -838,7 +910,7 @@
    "pubblicato": "2026-12-11T16:38:13+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.2,
+   "punteggio": -4.3,
    "testate": 1
   },
   {
@@ -850,7 +922,7 @@
    "pubblicato": "2026-12-11T16:11:08+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.0,
+   "punteggio": -9.4,
    "testate": 1
   },
   {
@@ -862,7 +934,7 @@
    "pubblicato": "2026-12-11T15:03:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.2,
+   "punteggio": -9.7,
    "testate": 1
   },
   {
@@ -874,7 +946,7 @@
    "pubblicato": "2026-12-11T15:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 19.8,
+   "punteggio": 15.3,
    "testate": 3
   },
   {
@@ -886,7 +958,7 @@
    "pubblicato": "2026-12-11T13:45:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 19.4,
+   "punteggio": 15.0,
    "testate": 3
   },
   {
@@ -898,8 +970,8 @@
    "pubblicato": "2026-12-11T12:32:33+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 12.1,
-   "testate": 2
+   "punteggio": 17.7,
+   "testate": 3
   },
   {
    "titolo": "Gonzalez pronto a liberarsi per l’Aprilia Trackhouse: “Nel contratto ho la clausola d’uscita per la MotoGP”",
@@ -910,7 +982,7 @@
    "pubblicato": "2026-12-11T12:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -9.0,
+   "punteggio": -13.4,
    "testate": 1
   },
   {
@@ -922,7 +994,7 @@
    "pubblicato": "2026-12-11T11:48:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -1.0,
+   "punteggio": -5.5,
    "testate": 1
   },
   {
@@ -934,7 +1006,7 @@
    "pubblicato": "2026-12-11T11:03:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -14.2,
+   "punteggio": -18.7,
    "testate": 1
   },
   {
@@ -946,7 +1018,7 @@
    "pubblicato": "2026-12-11T10:35:18+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -1.4,
+   "punteggio": -5.8,
    "testate": 1
   },
   {
@@ -958,8 +1030,8 @@
    "pubblicato": "2026-12-11T10:16:19+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 11.6,
-   "testate": 2
+   "punteggio": 17.1,
+   "testate": 3
   },
   {
    "titolo": "La MotoGP conferma il cambio di orario delle gare della prossima stagione",
@@ -970,7 +1042,7 @@
    "pubblicato": "2026-12-11T10:04:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -14.5,
+   "punteggio": -18.9,
    "testate": 1
   },
   {
@@ -982,7 +1054,7 @@
    "pubblicato": "2026-12-11T09:31:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.6,
+   "punteggio": -11.1,
    "testate": 1
   },
   {
@@ -994,7 +1066,7 @@
    "pubblicato": "2026-12-11T08:21:59+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -1.9,
+   "punteggio": -6.3,
    "testate": 1
   },
   {
@@ -1006,7 +1078,7 @@
    "pubblicato": "2026-12-11T08:16:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -14.9,
+   "punteggio": -19.4,
    "testate": 1
   },
   {
@@ -1018,7 +1090,7 @@
    "pubblicato": "2026-12-11T07:45:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.1,
+   "punteggio": -19.5,
    "testate": 1
   },
   {
@@ -1030,7 +1102,7 @@
    "pubblicato": "2026-12-11T07:27:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.1,
+   "punteggio": -6.6,
    "testate": 1
   },
   {
@@ -1042,7 +1114,7 @@
    "pubblicato": "2026-12-11T07:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.1,
+   "punteggio": -19.6,
    "testate": 1
   },
   {
@@ -1054,7 +1126,7 @@
    "pubblicato": "2026-12-11T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.2,
+   "punteggio": -6.7,
    "testate": 1
   },
   {
@@ -1066,7 +1138,7 @@
    "pubblicato": "2026-12-10T22:52:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.7,
+   "punteggio": 2.3,
    "testate": 3
   },
   {
@@ -1078,7 +1150,7 @@
    "pubblicato": "2026-12-10T19:33:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -12.1,
+   "punteggio": -16.5,
    "testate": 2
   },
   {
@@ -1090,7 +1162,7 @@
    "pubblicato": "2026-12-10T17:14:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.7,
+   "punteggio": -9.1,
    "testate": 2
   },
   {
@@ -1102,7 +1174,7 @@
    "pubblicato": "2026-12-10T16:30:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -12.9,
+   "punteggio": -17.3,
    "testate": 2
   },
   {
@@ -1114,7 +1186,7 @@
    "pubblicato": "2026-12-10T16:28:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.1,
+   "punteggio": -4.3,
    "testate": 2
   },
   {
@@ -1126,7 +1198,7 @@
    "pubblicato": "2026-12-10T15:51:44+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.0,
+   "punteggio": -17.5,
    "testate": 2
   },
   {
@@ -1138,7 +1210,7 @@
    "pubblicato": "2026-12-10T15:15:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -23.2,
+   "punteggio": -27.6,
    "testate": 1
   },
   {
@@ -1150,7 +1222,7 @@
    "pubblicato": "2026-12-10T14:45:57+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.3,
+   "punteggio": -19.7,
    "testate": 1
   },
   {
@@ -1162,7 +1234,7 @@
    "pubblicato": "2026-12-10T13:51:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 9.5,
+   "punteggio": 5.0,
    "testate": 3
   },
   {
@@ -1174,7 +1246,7 @@
    "pubblicato": "2026-12-10T13:15:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.7,
+   "punteggio": -5.1,
    "testate": 2
   },
   {
@@ -1186,7 +1258,7 @@
    "pubblicato": "2026-12-10T11:32:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -24.1,
+   "punteggio": -28.6,
    "testate": 1
   },
   {
@@ -1198,7 +1270,7 @@
    "pubblicato": "2026-12-10T11:27:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.1,
+   "punteggio": -10.6,
    "testate": 2
   },
   {
@@ -1210,7 +1282,7 @@
    "pubblicato": "2026-12-10T10:35:28+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.3,
+   "punteggio": -15.8,
    "testate": 1
   },
   {
@@ -1222,7 +1294,7 @@
    "pubblicato": "2026-12-10T10:20:40+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.4,
+   "punteggio": -10.9,
    "testate": 2
   },
   {
@@ -1234,7 +1306,7 @@
    "pubblicato": "2026-12-10T09:26:41+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.6,
+   "punteggio": -21.1,
    "testate": 1
   },
   {
@@ -1246,7 +1318,7 @@
    "pubblicato": "2026-12-10T08:51:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -24.8,
+   "punteggio": -29.2,
    "testate": 1
   },
   {
@@ -1258,7 +1330,7 @@
    "pubblicato": "2026-12-10T08:44:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -1.8,
+   "punteggio": -6.3,
    "testate": 2
   },
   {
@@ -1270,7 +1342,7 @@
    "pubblicato": "2026-12-10T08:24:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.9,
+   "punteggio": -21.3,
    "testate": 1
   },
   {
@@ -1282,7 +1354,7 @@
    "pubblicato": "2026-12-09T17:55:15+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.5,
+   "punteggio": -7,
    "testate": 2
   },
   {
@@ -1294,7 +1366,7 @@
    "pubblicato": "2026-12-09T17:52:31+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -20.5,
+   "punteggio": -22,
    "testate": 1
   },
   {
@@ -1306,7 +1378,7 @@
    "pubblicato": "2026-12-09T17:29:35+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -18.6,
+   "punteggio": -20,
    "testate": 2
   },
   {
@@ -1318,7 +1390,7 @@
    "pubblicato": "2026-12-09T16:39:45+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.8,
+   "punteggio": -7,
    "testate": 2
   },
   {
@@ -1330,7 +1402,7 @@
    "pubblicato": "2026-12-09T16:30:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -28.9,
+   "punteggio": -30,
    "testate": 1
   },
   {
@@ -1342,19 +1414,7 @@
    "pubblicato": "2026-12-09T15:59:58+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -29.0,
-   "testate": 1
-  },
-  {
-   "titolo": "Tutti gli orari di partenza delle gare di F1 2027",
-   "estratto": "Sono stati resi noti gli orari di partenza della stagione 2027 di Formula 1, la prima nella storia del campionato con 10 Sprint. Dopo la pubblicazione del calendario 2027, che segna il ritorno di…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/tutti-gli-orari-di-partenza-delle-gare-di-f1-2027/10881810/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-09T15:21:30+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -41.2,
+   "punteggio": -30,
    "testate": 1
   },
   {
@@ -1366,7 +1426,7 @@
    "pubblicato": "2026-12-09T14:53:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.3,
+   "punteggio": -7,
    "testate": 2
   },
   {
@@ -1378,68 +1438,8 @@
    "pubblicato": "2026-12-09T14:33:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -24.4,
-   "testate": 1
-  },
-  {
-   "titolo": "MotoGP | Moreira: \"Essere in Honda insieme a Quartararo mi permetterà di tirare fuori il meglio da me stesso\"",
-   "estratto": "Nell'anno del suo debutto in MotoGP, Diogo Moreira ha completato i Gran Premi disputati nel 2026 con cinque apparizioni nella top 10, un sesto posto come miglior risultato nel GP d'Ungheria, e il…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp-moreira-essere-in-honda-insieme-a-quartararo-mi-permettera-di-tirare-fuori-il-meglio-da-me-s/10881349/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-09T14:00:46+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -14.5,
-   "testate": 2
-  },
-  {
-   "titolo": "Ferrari, quanti guai. Tutto al simulatore",
-   "estratto": "Due motori ko al test di Abu Dhabi, si torna a Maranello",
-   "fonte": "Tuttosport",
-   "serie": "F1",
-   "url": "https://www.tuttosport.com/news/formula-1/2026/12/09-153162911/ferrari_quanti_guai_tutto_al_simulatore/",
-   "pubblicato": "2026-12-09T12:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -22.0,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Test Abu Dhabi: primo assaggio delle C6. Kimi fa lo stint più lungo. Usate anche le Intermedie",
-   "estratto": "La stagione 2026 di Formula 1 si è conclusa ufficialmente ieri con i test post-stagionali di Yas Marina, dove i team e i piloti schierati hanno potuto iniziare a prendere confidenza con 4 delle 6…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-test-abu-dhabi-primo-assaggio-delle-c6-kimi-fa-lo-stint-piu-lungo-usate-anche-le-intermedie/10881708/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-09T11:45:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -30,
-   "testate": 1
-  },
-  {
-   "titolo": "Jorge Martin ammette: “Non sono mai stato il più forte quest’anno, mi sono mancate alcune vittorie”",
-   "estratto": "Dopo essere stato pienamente in corsa per il titolo fino all’Indonesia grazie ad una notevole costanza di rendimento, Jorge Martin ha pagato a caro prezzo la caduta nella Sprint di Phillip Island ed…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/12/jorge-martin-ammette-non-sono-mai-stato-il-piu-forte-questanno-mi-sono-mancate-alcune-vittorie/",
-   "pubblicato": "2026-12-09T10:49:57+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
    "punteggio": -25,
    "testate": 1
-  },
-  {
-   "titolo": "Agostini risponde a Valentino Rossi: “Dichiarazioni volgari. Preso a parolacce per un invito a cena”",
-   "estratto": "Non c’è pace per il 2015. Sono passati anni, ma quella stagione maledetta continua a dividere il paddock e a trascinare dentro i suoi veleni anche i grandi nomi della storia del motociclismo. A…",
-   "fonte": "OA Sport",
-   "serie": "MotoGP",
-   "url": "https://www.oasport.it/2026/12/agostini-risponde-a-valentino-rossi-dichiarazioni-volgari-preso-a-parolacce-per-un-invito-a-cena/",
-   "pubblicato": "2026-12-09T09:39:16+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3,
-   "testate": 3
   }
  ]
 }

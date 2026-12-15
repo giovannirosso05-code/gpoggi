@@ -1,6 +1,126 @@
 {
- "generato_il": "2026-12-15T05:44:56+00:00",
+ "generato_il": "2026-12-15T09:22:36+00:00",
  "articoli": [
+  {
+   "titolo": "F1 | Ferrari: quanto ha pesato Hamilton sull’addio di Vasseur?",
+   "estratto": "Tra le tante riflessioni che accompagnano le dimissioni di Frederic Vasseur ce n’è una che riguarda il ruolo avuto da Lewis Hamilton negli ultimi mesi della stagione 2026. Non ci sono elementi per…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-ferrari-quanto-ha-pesato-hamilton-sulladdio-di-vasseur/10882891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-15T08:45:46+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 27.8,
+   "testate": 3
+  },
+  {
+   "titolo": "Il Corriere della Sera: “Ferrari una famiglia in perenne subbuglio”",
+   "estratto": "Il quotidiano sottolinea gli attriti 'incrociati' tra Vigna, Elkann, Leclerc e Hamilton",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/ferrari-attriti-incrociati-elkann-vigna-leclerc-hamilton-dimissioni-vasseur",
+   "pubblicato": "2026-12-15T08:45:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 12.8,
+   "testate": 1
+  },
+  {
+   "titolo": "Caso Antonelli-Atreju, la politica si infiamma e ci sguazza",
+   "estratto": "Si moltiplicano le reazioni da una parte e dall'altra per il videomessaggio di Antonelli alla kermesse di Atreju",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/caso-antonelli-atreju-la-politica-si-infiamma-e-ci-sguazza-polemica",
+   "pubblicato": "2026-12-15T08:20:35+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 7.7,
+   "testate": 1
+  },
+  {
+   "titolo": "John Elkann sprona la Ferrari: “Qui per vincere. Ricordiamoci gli insegnamenti di Enzo”",
+   "estratto": "John Elkann, presidente della Ferrari, ha inviato un messaggio al team di F1 dopo le dimissioni di Frederic Vasseur da team principal: secondo quanto riportato da Sport Mediaset, il numero 1 della…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/john-elkann-sprona-la-ferrari-qui-per-vincere-ricordiamoci-gli-insegnamenti-di-enzo/",
+   "pubblicato": "2026-12-15T08:10:38+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 22.7,
+   "testate": 2
+  },
+  {
+   "titolo": "Processo Ferrari, Albano: “Hamilton ha spinto per le ‘dimissioni’ di Vasseur, Leclerc esce ‘sconfitto’ da questa dinamica”",
+   "estratto": "Nell'ultima puntata della nostra trasmissione 'I Doppiati' è andato in scena il processo alla Scuderia di Maranello che ha registrato le dimissioni del team principal Frederic Vasseur",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/hamilton-spinto-dimissioni-vasseur-leclerc-sconfitto-2027-ferrari",
+   "pubblicato": "2026-12-15T08:10:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 32.7,
+   "testate": 3
+  },
+  {
+   "titolo": "Alpine: Renault vicina ad acquisire le quote di minoranza di Otro Capital",
+   "estratto": "Qualora il costruttore francese dovesse compiere questa operazione, il team passerebbe al 100% nelle mani del Gruppo Renault",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/alpine-renault-vicina-acquisire-quote-minoranza-di-otro-capital",
+   "pubblicato": "2026-12-15T07:44:40+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -0.4,
+   "testate": 1
+  },
+  {
+   "titolo": "Montezemolo: “Non è una bella cosa annunciare l’addio di Vasseur senza un successore. Che malinconia”",
+   "estratto": "Il presidente più vincente della Ferrari si è detto \"malinconico\" sull'attuale situazione di Maranello",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/montezemolo-non-e-una-bella-cosa-annunciare-laddio-di-vasseur-senza-un-successore-che-malinconia",
+   "pubblicato": "2026-12-15T07:35:11+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 12.6,
+   "testate": 1
+  },
+  {
+   "titolo": "Dimissioni con buonuscita per Vasseur?",
+   "estratto": "Il manager francese avrebbe contrattato con i vertici Ferrari una somma per l'addio",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/dimissioni-con-buonuscita-per-vasseur",
+   "pubblicato": "2026-12-15T07:23:10+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 7.5,
+   "testate": 1
+  },
+  {
+   "titolo": "Ferrari, incontro Rivola-Elkann domenica prossima",
+   "estratto": "Il candidato principale alla successione di Fred Vasseur è il manager Aprilia",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/ferrari-incontro-rivola-elkann-domenica-prossima",
+   "pubblicato": "2026-12-15T07:00:10+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 7.4,
+   "testate": 1
+  },
+  {
+   "titolo": "Lorenzo furioso contro Rossi: “Mi sono meritato il titolo 2015, è triste che parli così. Mi ha anche tolto il follow su Instagram”",
+   "estratto": "Lo spagnolo sbotta, dopo le tante dichiarazioni dell'ex compagno di squadra in Yamaha",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/lorenzo-furioso-contro-rossi-mi-sono-meritato-titolo-2015-triste-parli-cosi-mi-ha-tolto-follow-instagram",
+   "pubblicato": "2026-12-15T06:00:00+00:00",
+   "tipo": "social",
+   "citazione": true,
+   "punteggio": 15.2,
+   "testate": 1
+  },
   {
    "titolo": "The Times: dall’entourage di Hamilton nessun veto su Horner",
    "estratto": "Il giornale inglese ha svelato un retroscena delle ultime ore in casa Ferrari",
@@ -10,7 +130,7 @@
    "pubblicato": "2026-12-15T05:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.9,
+   "punteggio": 7.0,
    "testate": 1
   },
   {
@@ -22,7 +142,7 @@
    "pubblicato": "2026-12-14T17:28:08+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.9,
+   "punteggio": 5.0,
    "testate": 1
   },
   {
@@ -34,7 +154,7 @@
    "pubblicato": "2026-12-14T17:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 24.8,
+   "punteggio": 23.9,
    "testate": 2
   },
   {
@@ -46,7 +166,7 @@
    "pubblicato": "2026-12-14T16:21:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.7,
+   "punteggio": 27.7,
    "testate": 3
   },
   {
@@ -58,7 +178,7 @@
    "pubblicato": "2026-12-14T16:03:43+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 28.6,
+   "punteggio": 27.7,
    "testate": 3
   },
   {
@@ -70,7 +190,7 @@
    "pubblicato": "2026-12-14T15:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 33.4,
+   "punteggio": 32.5,
    "testate": 3
   },
   {
@@ -82,7 +202,7 @@
    "pubblicato": "2026-12-14T15:22:31+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.4,
+   "punteggio": 7.5,
    "testate": 1
   },
   {
@@ -94,7 +214,7 @@
    "pubblicato": "2026-12-14T15:01:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.3,
+   "punteggio": 7.4,
    "testate": 1
   },
   {
@@ -106,7 +226,7 @@
    "pubblicato": "2026-12-14T15:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 23.3,
+   "punteggio": 22.4,
    "testate": 2
   },
   {
@@ -118,8 +238,8 @@
    "pubblicato": "2026-12-14T14:35:01+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 18.2,
-   "testate": 2
+   "punteggio": 7.3,
+   "testate": 1
   },
   {
    "titolo": "Vasseur out, Ecclestone: “Fred, te lo avevo detto! Hamilton e Leclerc volevano sbarazzarsi di te”",
@@ -130,7 +250,7 @@
    "pubblicato": "2026-12-14T13:42:10+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.0,
+   "punteggio": 4.1,
    "testate": 1
   },
   {
@@ -142,7 +262,7 @@
    "pubblicato": "2026-12-14T12:45:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.8,
+   "punteggio": 3.8,
    "testate": 1
   },
   {
@@ -154,7 +274,7 @@
    "pubblicato": "2026-12-14T12:38:42+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 27.7,
+   "punteggio": 26.8,
    "testate": 3
   },
   {
@@ -166,7 +286,7 @@
    "pubblicato": "2026-12-14T11:54:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.5,
+   "punteggio": 6.6,
    "testate": 1
   },
   {
@@ -178,7 +298,7 @@
    "pubblicato": "2026-12-14T11:37:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 32.5,
+   "punteggio": 31.6,
    "testate": 3
   },
   {
@@ -190,7 +310,7 @@
    "pubblicato": "2026-12-14T11:30:00+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 7.4,
+   "punteggio": 6.5,
    "testate": 1
   },
   {
@@ -202,7 +322,7 @@
    "pubblicato": "2026-12-14T11:12:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.4,
+   "punteggio": 11.5,
    "testate": 1
   },
   {
@@ -214,8 +334,8 @@
    "pubblicato": "2026-12-14T10:55:44+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.3,
-   "testate": 1
+   "punteggio": 21.4,
+   "testate": 2
   },
   {
    "titolo": "Ferrari, l’addio di Vasseur spalanca le porte alla nuova era Horner? Adesso non si può più sbagliare",
@@ -226,7 +346,7 @@
    "pubblicato": "2026-12-14T10:43:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.2,
+   "punteggio": 16.3,
    "testate": 2
   },
   {
@@ -238,7 +358,7 @@
    "pubblicato": "2026-12-14T10:40:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 9.2,
+   "punteggio": 8.3,
    "testate": 2
   },
   {
@@ -250,7 +370,7 @@
    "pubblicato": "2026-12-14T10:35:43+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.2,
+   "punteggio": 6.3,
    "testate": 1
   },
   {
@@ -262,7 +382,7 @@
    "pubblicato": "2026-12-14T10:34:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.2,
+   "punteggio": 16.3,
    "testate": 2
   },
   {
@@ -274,7 +394,7 @@
    "pubblicato": "2026-12-14T09:45:27+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.0,
+   "punteggio": 13.1,
    "testate": 2
   },
   {
@@ -286,8 +406,8 @@
    "pubblicato": "2026-12-14T09:36:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.0,
-   "testate": 2
+   "punteggio": 6.1,
+   "testate": 1
   },
   {
    "titolo": "Piola racconta Jacky Ickx: “Arrivava agli appuntamenti quando voleva. Al Nurburgring aveva una marcia in più”",
@@ -298,20 +418,8 @@
    "pubblicato": "2026-12-14T09:30:17+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 4.9,
+   "punteggio": 4.0,
    "testate": 1
-  },
-  {
-   "titolo": "Terremoto Ferrari: ufficiale, Vasseur si dimette. Vigna ad interim al suo posto in attesa del sostituto",
-   "estratto": "Il team principal francese lascia la scuderia del Cavallino dopo quattro stagioni, zero titoli e le tante tensioni degli ultimi mesi",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/terremoto-ferrari-ufficiale-vasseur-si-dimette-vigna-ad-interim-al-suo-posto-in-attesa-del-sostituto",
-   "pubblicato": "2026-12-14T09:27:18+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 26.9,
-   "testate": 3
   },
   {
    "titolo": "F1 | Ribaltone Ferrari: Vasseur rassegna le dimissioni, Vigna nuovo Team Principal ad interim",
@@ -322,7 +430,7 @@
    "pubblicato": "2026-12-14T09:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 36.9,
+   "punteggio": 36.0,
    "testate": 4
   },
   {
@@ -334,7 +442,7 @@
    "pubblicato": "2026-12-14T09:19:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 31.9,
+   "punteggio": 31.0,
    "testate": 3
   },
   {
@@ -346,7 +454,7 @@
    "pubblicato": "2026-12-14T09:11:44+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.1,
+   "punteggio": -2.0,
    "testate": 1
   },
   {
@@ -358,32 +466,8 @@
    "pubblicato": "2026-12-14T08:01:06+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.6,
+   "punteggio": 20.7,
    "testate": 2
-  },
-  {
-   "titolo": "Il Corriere dello Sport: “Vasseur estremamente in bilico”",
-   "estratto": "Il team principal della Scuderia di Maranello potrebbe essere arrivato al capolinea della sua avventura alla guida del Cavallino Rampante",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/ferrari-ribaltone-vasseur-estremamente-bilico-giorni-contati-elkann-horner-hamilton-leclerc",
-   "pubblicato": "2026-12-14T08:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.6,
-   "testate": 1
-  },
-  {
-   "titolo": "Con noi o contro di noi",
-   "estratto": "L'intervento ad Atreju di Andrea Kimi Antonelli, le polemiche social e la strumentalizzazione",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/con-noi-o-contro-di-noi-antonelli-atreju",
-   "pubblicato": "2026-12-14T07:44:04+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 6.5,
-   "testate": 1
   },
   {
    "titolo": "Pirro: “Marquez? Non credo che tornerà più a correre. Va ringraziato”",
@@ -394,43 +478,7 @@
    "pubblicato": "2026-12-14T07:00:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.3,
-   "testate": 1
-  },
-  {
-   "titolo": "Le modifiche 2027 non rallenteranno le auto, Pirelli: “Carichi cresceranno sicuramente”",
-   "estratto": "Leggendo le stime di carico, Pirelli è convinta che le squadre compenseranno il carico perso con le restrizioni aerodinamiche per il prossimo anno",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/modifiche-2027-non-rallenteranno-auto-pirelli-carichi-cresceranno",
-   "pubblicato": "2026-12-14T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.3,
-   "testate": 1
-  },
-  {
-   "titolo": "Patrese: “Se Newey non farà una macchina vincente nel 2027 Lawrence Stroll si arrabbierà perché ha speso tanti soldi”",
-   "estratto": "Il progettista è chiamato a un pronto riscatto",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/newey-spalle-muro-patrese-stroll-arrabbiera-tanto-speso-sacco-soldi-honda-alonso",
-   "pubblicato": "2026-12-14T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.3,
-   "testate": 1
-  },
-  {
-   "titolo": "Leclerc ‘delude’ Sainz: “La mia previsione più audace per il 2026 era che Charles vincesse il Mondiale…”",
-   "estratto": "Lo spagnolo, ex ferrarista, ha rivelato la sua previsione fatta a inizio anno in un video pubblicato dalla F1 su YouTube",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/leclerc-delude-sainz-la-mia-previsione-piu-audace-per-il-2026-era-che-charles-vincesse-il-mondiale",
-   "pubblicato": "2026-12-14T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 3.3,
+   "punteggio": 10.4,
    "testate": 1
   },
   {
@@ -442,20 +490,8 @@
    "pubblicato": "2026-12-14T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.3,
+   "punteggio": 10.4,
    "testate": 1
-  },
-  {
-   "titolo": "Aston Martin interrompe con effetto immediato la partnership con l’azienda che produce droni per Israele",
-   "estratto": "Il team inglese ha rotto il contratto con Ondas",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/aston-martin-interrompe-con-effetto-immediato-partnership-con-azienda-che-produce-droni-per-israele",
-   "pubblicato": "2026-12-13T19:11:40+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 5.4,
-   "testate": 2
   },
   {
    "titolo": "F1 | Aston Martin ha uno sponsor che produce droni per Israele: tre dipendenti in dissenso lasciano",
@@ -466,8 +502,8 @@
    "pubblicato": "2026-12-13T18:07:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.1,
-   "testate": 2
+   "punteggio": -5.8,
+   "testate": 1
   },
   {
    "titolo": "Ducati-Fernandez, le cifre: 6 milioni a Trackhouse e 4 al pilota per un biennale",
@@ -478,7 +514,7 @@
    "pubblicato": "2026-12-13T18:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.1,
+   "punteggio": 12.2,
    "testate": 2
   },
   {
@@ -490,7 +526,7 @@
    "pubblicato": "2026-12-13T17:36:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.0,
+   "punteggio": -5.9,
    "testate": 1
   },
   {
@@ -502,7 +538,7 @@
    "pubblicato": "2026-12-13T15:53:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.5,
+   "punteggio": 6.6,
    "testate": 1
   },
   {
@@ -514,7 +550,7 @@
    "pubblicato": "2026-12-13T14:47:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.7,
+   "punteggio": -6.6,
    "testate": 1
   },
   {
@@ -526,7 +562,7 @@
    "pubblicato": "2026-12-13T14:02:36+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 12.1,
+   "punteggio": 11.2,
    "testate": 2
   },
   {
@@ -538,7 +574,7 @@
    "pubblicato": "2026-12-13T14:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.1,
+   "punteggio": 3.2,
    "testate": 2
   },
   {
@@ -550,7 +586,7 @@
    "pubblicato": "2026-12-13T11:51:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.5,
+   "punteggio": -7.4,
    "testate": 1
   },
   {
@@ -562,7 +598,7 @@
    "pubblicato": "2026-12-13T11:15:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.4,
+   "punteggio": 5.5,
    "testate": 1
   },
   {
@@ -574,7 +610,7 @@
    "pubblicato": "2026-12-13T10:43:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.8,
+   "punteggio": -7.7,
    "testate": 1
   },
   {
@@ -586,7 +622,7 @@
    "pubblicato": "2026-12-13T10:27:47+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 26.2,
+   "punteggio": 25.3,
    "testate": 3
   },
   {
@@ -598,7 +634,7 @@
    "pubblicato": "2026-12-13T09:45:36+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 26.0,
+   "punteggio": 25.1,
    "testate": 3
   },
   {
@@ -610,7 +646,7 @@
    "pubblicato": "2026-12-13T08:58:56+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.2,
+   "punteggio": -8.1,
    "testate": 1
   },
   {
@@ -622,7 +658,7 @@
    "pubblicato": "2026-12-13T08:01:58+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.6,
+   "punteggio": 9.7,
    "testate": 2
   },
   {
@@ -634,7 +670,7 @@
    "pubblicato": "2026-12-13T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.3,
+   "punteggio": 4.4,
    "testate": 1
   },
   {
@@ -646,7 +682,7 @@
    "pubblicato": "2026-12-13T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.3,
+   "punteggio": 1.4,
    "testate": 2
   },
   {
@@ -658,7 +694,7 @@
    "pubblicato": "2026-12-13T05:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 24.8,
+   "punteggio": 23.9,
    "testate": 3
   },
   {
@@ -670,7 +706,7 @@
    "pubblicato": "2026-12-12T18:00:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.9,
+   "punteggio": -11.8,
    "testate": 1
   },
   {
@@ -682,7 +718,7 @@
    "pubblicato": "2026-12-12T18:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 3.1,
+   "punteggio": 2.2,
    "testate": 1
   },
   {
@@ -694,7 +730,7 @@
    "pubblicato": "2026-12-12T16:00:22+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.4,
+   "punteggio": -4.3,
    "testate": 1
   },
   {
@@ -706,7 +742,7 @@
    "pubblicato": "2026-12-12T14:53:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.3,
+   "punteggio": 20.4,
    "testate": 3
   },
   {
@@ -718,7 +754,7 @@
    "pubblicato": "2026-12-12T14:00:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.9,
+   "punteggio": -12.8,
    "testate": 1
   },
   {
@@ -730,7 +766,7 @@
    "pubblicato": "2026-12-12T12:29:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.3,
+   "punteggio": -3.2,
    "testate": 2
   },
   {
@@ -742,7 +778,7 @@
    "pubblicato": "2026-12-12T11:59:47+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -7.4,
+   "punteggio": -8.3,
    "testate": 1
   },
   {
@@ -754,7 +790,7 @@
    "pubblicato": "2026-12-12T10:04:42+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -14.9,
+   "punteggio": -15.8,
    "testate": 2
   },
   {
@@ -766,7 +802,7 @@
    "pubblicato": "2026-12-12T10:00:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.9,
+   "punteggio": -3.8,
    "testate": 2
   },
   {
@@ -778,7 +814,7 @@
    "pubblicato": "2026-12-12T09:24:33+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 19.9,
+   "punteggio": 19.0,
    "testate": 3
   },
   {
@@ -790,7 +826,7 @@
    "pubblicato": "2026-12-12T09:02:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.2,
+   "punteggio": -14.1,
    "testate": 1
   },
   {
@@ -802,7 +838,7 @@
    "pubblicato": "2026-12-12T08:43:27+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.3,
+   "punteggio": -1.2,
    "testate": 1
   },
   {
@@ -814,7 +850,7 @@
    "pubblicato": "2026-12-12T08:01:26+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.4,
+   "punteggio": -1.3,
    "testate": 1
   },
   {
@@ -826,7 +862,7 @@
    "pubblicato": "2026-12-12T07:59:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.4,
+   "punteggio": -14.3,
    "testate": 1
   },
   {
@@ -838,7 +874,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 19.3,
+   "punteggio": 18.4,
    "testate": 3
   },
   {
@@ -850,7 +886,7 @@
    "pubblicato": "2026-12-12T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.7,
+   "punteggio": -9.6,
    "testate": 1
   },
   {
@@ -862,7 +898,7 @@
    "pubblicato": "2026-12-12T05:18:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -26.1,
+   "punteggio": -27.0,
    "testate": 1
   },
   {
@@ -874,7 +910,7 @@
    "pubblicato": "2026-12-11T18:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -3.9,
+   "punteggio": -4.8,
    "testate": 1
   },
   {
@@ -886,7 +922,7 @@
    "pubblicato": "2026-12-11T17:54:10+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.0,
+   "punteggio": 0.1,
    "testate": 2
   },
   {
@@ -898,7 +934,7 @@
    "pubblicato": "2026-12-11T17:04:26+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.8,
+   "punteggio": 14.9,
    "testate": 3
   },
   {
@@ -910,7 +946,7 @@
    "pubblicato": "2026-12-11T16:38:13+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.3,
+   "punteggio": -5.2,
    "testate": 1
   },
   {
@@ -922,7 +958,7 @@
    "pubblicato": "2026-12-11T16:11:08+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.4,
+   "punteggio": -10.3,
    "testate": 1
   },
   {
@@ -934,7 +970,7 @@
    "pubblicato": "2026-12-11T15:03:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.7,
+   "punteggio": -10.6,
    "testate": 1
   },
   {
@@ -946,7 +982,7 @@
    "pubblicato": "2026-12-11T15:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.3,
+   "punteggio": 14.4,
    "testate": 3
   },
   {
@@ -958,7 +994,7 @@
    "pubblicato": "2026-12-11T13:45:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.0,
+   "punteggio": 14.1,
    "testate": 3
   },
   {
@@ -970,7 +1006,7 @@
    "pubblicato": "2026-12-11T12:32:33+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 17.7,
+   "punteggio": 16.8,
    "testate": 3
   },
   {
@@ -982,7 +1018,7 @@
    "pubblicato": "2026-12-11T12:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -13.4,
+   "punteggio": -14.3,
    "testate": 1
   },
   {
@@ -994,7 +1030,7 @@
    "pubblicato": "2026-12-11T11:48:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.5,
+   "punteggio": -6.4,
    "testate": 1
   },
   {
@@ -1006,7 +1042,7 @@
    "pubblicato": "2026-12-11T11:03:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -18.7,
+   "punteggio": -19.6,
    "testate": 1
   },
   {
@@ -1018,7 +1054,7 @@
    "pubblicato": "2026-12-11T10:35:18+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.8,
+   "punteggio": -6.7,
    "testate": 1
   },
   {
@@ -1030,7 +1066,7 @@
    "pubblicato": "2026-12-11T10:16:19+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 17.1,
+   "punteggio": 16.2,
    "testate": 3
   },
   {
@@ -1042,7 +1078,7 @@
    "pubblicato": "2026-12-11T10:04:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -18.9,
+   "punteggio": -19.8,
    "testate": 1
   },
   {
@@ -1054,7 +1090,7 @@
    "pubblicato": "2026-12-11T09:31:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.1,
+   "punteggio": -12.0,
    "testate": 1
   },
   {
@@ -1066,7 +1102,7 @@
    "pubblicato": "2026-12-11T08:21:59+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.3,
+   "punteggio": -7.3,
    "testate": 1
   },
   {
@@ -1078,7 +1114,7 @@
    "pubblicato": "2026-12-11T08:16:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -19.4,
+   "punteggio": -20.3,
    "testate": 1
   },
   {
@@ -1090,7 +1126,7 @@
    "pubblicato": "2026-12-11T07:45:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -19.5,
+   "punteggio": -20.4,
    "testate": 1
   },
   {
@@ -1102,7 +1138,7 @@
    "pubblicato": "2026-12-11T07:27:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.6,
+   "punteggio": -7.5,
    "testate": 1
   },
   {
@@ -1114,7 +1150,7 @@
    "pubblicato": "2026-12-11T07:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -19.6,
+   "punteggio": -20.5,
    "testate": 1
   },
   {
@@ -1126,7 +1162,7 @@
    "pubblicato": "2026-12-11T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.7,
+   "punteggio": -7.6,
    "testate": 1
   },
   {
@@ -1138,7 +1174,7 @@
    "pubblicato": "2026-12-10T22:52:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.3,
+   "punteggio": 1.4,
    "testate": 3
   },
   {
@@ -1150,7 +1186,7 @@
    "pubblicato": "2026-12-10T19:33:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.5,
+   "punteggio": -17.5,
    "testate": 2
   },
   {
@@ -1162,7 +1198,7 @@
    "pubblicato": "2026-12-10T17:14:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.1,
+   "punteggio": -10.0,
    "testate": 2
   },
   {
@@ -1174,7 +1210,7 @@
    "pubblicato": "2026-12-10T16:30:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -17.3,
+   "punteggio": -18.2,
    "testate": 2
   },
   {
@@ -1186,7 +1222,7 @@
    "pubblicato": "2026-12-10T16:28:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.3,
+   "punteggio": -5.2,
    "testate": 2
   },
   {
@@ -1198,7 +1234,7 @@
    "pubblicato": "2026-12-10T15:51:44+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -17.5,
+   "punteggio": -18.4,
    "testate": 2
   },
   {
@@ -1210,7 +1246,7 @@
    "pubblicato": "2026-12-10T15:15:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -27.6,
+   "punteggio": -28.5,
    "testate": 1
   },
   {
@@ -1222,7 +1258,7 @@
    "pubblicato": "2026-12-10T14:45:57+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -19.7,
+   "punteggio": -20.7,
    "testate": 1
   },
   {
@@ -1234,20 +1270,8 @@
    "pubblicato": "2026-12-10T13:51:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.0,
+   "punteggio": 4.1,
    "testate": 3
-  },
-  {
-   "titolo": "Fernandez in Ducati, arriva la conferma indiretta di Manu Gonzalez: “Si è liberata una sella in MotoGP”",
-   "estratto": "La casa di Borgo Panigale ha scelto l'erede di Marc Marquez",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/fernandez-ducati-posto-marquez-conferma-indiretta-gonzalez-trackhouse",
-   "pubblicato": "2026-12-10T13:15:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -5.1,
-   "testate": 2
   },
   {
    "titolo": "F1 | Il Consiglio Mondiale FIA ha definito il ritorno ai motori V8 dal 2030",
@@ -1258,7 +1282,7 @@
    "pubblicato": "2026-12-10T11:32:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -28.6,
+   "punteggio": -29.5,
    "testate": 1
   },
   {
@@ -1270,7 +1294,7 @@
    "pubblicato": "2026-12-10T11:27:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.6,
+   "punteggio": -11.5,
    "testate": 2
   },
   {
@@ -1282,7 +1306,7 @@
    "pubblicato": "2026-12-10T10:35:28+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -15.8,
+   "punteggio": -16.7,
    "testate": 1
   },
   {
@@ -1294,7 +1318,7 @@
    "pubblicato": "2026-12-10T10:20:40+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.9,
+   "punteggio": -11.8,
    "testate": 2
   },
   {
@@ -1306,7 +1330,7 @@
    "pubblicato": "2026-12-10T09:26:41+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -21.1,
+   "punteggio": -22.0,
    "testate": 1
   },
   {
@@ -1318,7 +1342,7 @@
    "pubblicato": "2026-12-10T08:51:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -29.2,
+   "punteggio": -30,
    "testate": 1
   },
   {
@@ -1330,7 +1354,7 @@
    "pubblicato": "2026-12-10T08:44:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.3,
+   "punteggio": -7,
    "testate": 2
   },
   {
@@ -1342,7 +1366,7 @@
    "pubblicato": "2026-12-10T08:24:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -21.3,
+   "punteggio": -22,
    "testate": 1
   },
   {
@@ -1406,18 +1430,6 @@
    "testate": 1
   },
   {
-   "titolo": "L'Historic Minardi Day conquista la FIA Founding Members' Club Promotion Cup 2026",
-   "estratto": "Un riconoscimento internazionale che premia dieci anni di storia, passione e cultura del Motorsport. L’Historic Minardi Day è stato insignito della FIA Founding Members’ Club Promotion Cup 2026, il…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/general/news/lhistoric-minardi-day-conquista-la-fia-founding-members-club-promotion-cup-2026/10881814/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-09T15:59:58+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -30,
-   "testate": 1
-  },
-  {
    "titolo": "MotoGP | Melandri: \"Valentino Rossi è un uomo che soffre, non vedo più il 'cannibale' che esaltava le folle\"",
    "estratto": "Le ultime parole polemiche pronunciate da Valentino Rossi continuano a causare polemiche. Se il mitico pilota di Tavullia lo aveva già fatto qualche settimana fa, quando nella promozione della sua…",
    "fonte": "Motorsport.com",
@@ -1428,18 +1440,6 @@
    "citazione": true,
    "punteggio": -7,
    "testate": 2
-  },
-  {
-   "titolo": "Flavio Briatore punta in alto verso il 2027: “Vogliamo ridurre il distacco dai top team”",
-   "estratto": "L’Alpine può ritenersi tutto sommato soddisfatta per il risultato finale della stagione 2026 di Formula Uno, in cui ha conquistato la sesta piazza nel Mondiale costruttori effettuando un notevole…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/flavio-briatore-punta-in-alto-verso-il-2027-vogliamo-ridurre-il-distacco-dai-top-team/",
-   "pubblicato": "2026-12-09T14:33:43+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -25,
-   "testate": 1
   }
  ]
 }

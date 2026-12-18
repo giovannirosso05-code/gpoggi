@@ -1,6 +1,30 @@
 {
- "generato_il": "2026-12-18T11:10:46+00:00",
+ "generato_il": "2026-12-18T11:56:21+00:00",
  "articoli": [
+  {
+   "titolo": "Retroscena Togninalli: le frizioni, la difesa ad oltranza di Vasseur e poi l’addio deciso da Vigna",
+   "estratto": "Per il ruolo di responsabile dell'ingegneria di pista potrebbe essere scelto Dezoteux, secondo il Corriere della Sera",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/retroscena-togninalli-le-frizioni-la-difesa-ad-oltranza-di-vasseur-e-poi-laddio-deciso-da-vigna",
+   "pubblicato": "2026-12-18T11:16:43+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 13.8,
+   "testate": 2
+  },
+  {
+   "titolo": "F1 | Toto Wolff protegge Antonelli: \"Il video di Kimi non era né di destra, né di sinistra\"",
+   "estratto": "Toto Wolff in una lunga intervista concessa a Giulia Toninelli sulla Gazzetta dello Sport ha parlato del fresco campione del mondo di F1, Kimi Antonelli. Il team principal Mercedes è entrato in modo…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-toto-wolff-protegge-antonelli-il-video-di-kimi-non-era-ne-di-destra-ne-di-sinistra/10883658/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-18T11:12:48+00:00",
+   "tipo": "intervista",
+   "citazione": true,
+   "punteggio": 37.8,
+   "testate": 3
+  },
   {
    "titolo": "F1 | Audi punta su Emanuele Olivieri: nel 2027 correrà in Formula 3",
    "estratto": "C’è un altro giovane pilota italiano che entra nell’orbita della Formula 1. L’Audi ha ufficializzato l’ingresso di Emanuele Olivieri nel suo Driver Development Programme, il programma dedicato alla…",
@@ -10,7 +34,19 @@
    "pubblicato": "2026-12-18T10:32:24+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.8,
+   "punteggio": 3.7,
+   "testate": 1
+  },
+  {
+   "titolo": "Inizia il processo all’ex pilota di F1, Adrian Sutil: rischia fino a sei anni di reclusione",
+   "estratto": "L'ex pilota di Force India e Sauber è nei guai per un commercio illegale di automobili di lusso",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/processo-ex-pilota-f1-adrian-sutil-rischia-sei-anni-reclusione-frode-appropriazione-indebita",
+   "pubblicato": "2026-12-18T10:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.5,
    "testate": 1
   },
   {
@@ -22,7 +58,7 @@
    "pubblicato": "2026-12-18T09:47:16+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 41.7,
+   "punteggio": 41.5,
    "testate": 4
   },
   {
@@ -34,7 +70,7 @@
    "pubblicato": "2026-12-18T09:24:37+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 21.6,
+   "punteggio": 21.4,
    "testate": 2
   },
   {
@@ -46,7 +82,7 @@
    "pubblicato": "2026-12-18T09:24:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.6,
+   "punteggio": 11.4,
    "testate": 1
   },
   {
@@ -58,7 +94,7 @@
    "pubblicato": "2026-12-18T09:11:35+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 31.5,
+   "punteggio": 31.3,
    "testate": 3
   },
   {
@@ -70,7 +106,7 @@
    "pubblicato": "2026-12-18T08:44:07+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 31.4,
+   "punteggio": 31.2,
    "testate": 3
   },
   {
@@ -82,7 +118,7 @@
    "pubblicato": "2026-12-18T08:40:13+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 41.4,
+   "punteggio": 41.2,
    "testate": 4
   },
   {
@@ -94,7 +130,7 @@
    "pubblicato": "2026-12-18T08:10:22+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.2,
+   "punteggio": 3.1,
    "testate": 1
   },
   {
@@ -106,7 +142,7 @@
    "pubblicato": "2026-12-18T07:34:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.1,
+   "punteggio": 15.9,
    "testate": 1
   },
   {
@@ -118,7 +154,7 @@
    "pubblicato": "2026-12-18T07:34:20+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 18.1,
+   "punteggio": 17.9,
    "testate": 2
   },
   {
@@ -130,7 +166,7 @@
    "pubblicato": "2026-12-18T07:21:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 31.0,
+   "punteggio": 30.9,
    "testate": 3
   },
   {
@@ -142,8 +178,8 @@
    "pubblicato": "2026-12-18T07:15:59+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.0,
-   "testate": 1
+   "punteggio": 25.8,
+   "testate": 2
   },
   {
    "titolo": "Steiner: “Russell deve cambiare squadra, punterei sull’Aston Martin”",
@@ -154,7 +190,7 @@
    "pubblicato": "2026-12-18T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.0,
+   "punteggio": 7.8,
    "testate": 1
   },
   {
@@ -166,7 +202,7 @@
    "pubblicato": "2026-12-18T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.0,
+   "punteggio": 10.8,
    "testate": 1
   },
   {
@@ -178,7 +214,7 @@
    "pubblicato": "2026-12-18T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.0,
+   "punteggio": 15.8,
    "testate": 1
   },
   {
@@ -190,7 +226,7 @@
    "pubblicato": "2026-12-18T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 26.0,
+   "punteggio": 25.8,
    "testate": 2
   },
   {
@@ -202,7 +238,7 @@
    "pubblicato": "2026-12-17T19:58:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 14.2,
+   "punteggio": 14.0,
    "testate": 2
   },
   {
@@ -214,7 +250,7 @@
    "pubblicato": "2026-12-17T17:52:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.7,
+   "punteggio": 13.5,
    "testate": 2
   },
   {
@@ -226,7 +262,7 @@
    "pubblicato": "2026-12-17T17:35:22+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.4,
+   "punteggio": -4.6,
    "testate": 1
   },
   {
@@ -238,7 +274,7 @@
    "pubblicato": "2026-12-17T15:30:37+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.1,
+   "punteggio": 12.9,
    "testate": 2
   },
   {
@@ -250,7 +286,7 @@
    "pubblicato": "2026-12-17T15:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 23.1,
+   "punteggio": 22.9,
    "testate": 3
   },
   {
@@ -262,7 +298,7 @@
    "pubblicato": "2026-12-17T15:10:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.0,
+   "punteggio": 12.8,
    "testate": 2
   },
   {
@@ -274,7 +310,7 @@
    "pubblicato": "2026-12-17T15:04:50+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.0,
+   "punteggio": 2.8,
    "testate": 1
   },
   {
@@ -286,7 +322,7 @@
    "pubblicato": "2026-12-17T14:32:17+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.8,
+   "punteggio": 2.6,
    "testate": 1
   },
   {
@@ -298,7 +334,7 @@
    "pubblicato": "2026-12-17T14:02:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 12.7,
+   "punteggio": 12.5,
    "testate": 2
   },
   {
@@ -310,7 +346,7 @@
    "pubblicato": "2026-12-17T12:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.3,
+   "punteggio": 17.1,
    "testate": 2
   },
   {
@@ -322,7 +358,7 @@
    "pubblicato": "2026-12-17T11:50:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.2,
+   "punteggio": 2.0,
    "testate": 1
   },
   {
@@ -334,7 +370,7 @@
    "pubblicato": "2026-12-17T11:21:38+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.0,
+   "punteggio": -6.1,
    "testate": 1
   },
   {
@@ -346,7 +382,7 @@
    "pubblicato": "2026-12-17T10:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 26.8,
+   "punteggio": 26.6,
    "testate": 3
   },
   {
@@ -358,7 +394,7 @@
    "pubblicato": "2026-12-17T10:24:32+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 1.8,
+   "punteggio": 1.6,
    "testate": 1
   },
   {
@@ -370,7 +406,7 @@
    "pubblicato": "2026-12-17T09:50:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.7,
+   "punteggio": 16.5,
    "testate": 2
   },
   {
@@ -382,7 +418,7 @@
    "pubblicato": "2026-12-17T09:00:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.5,
+   "punteggio": 6.3,
    "testate": 1
   },
   {
@@ -394,7 +430,7 @@
    "pubblicato": "2026-12-17T09:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 7.5,
+   "punteggio": 7.3,
    "testate": 1
   },
   {
@@ -406,7 +442,7 @@
    "pubblicato": "2026-12-17T08:42:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 36.4,
+   "punteggio": 36.2,
    "testate": 4
   },
   {
@@ -418,7 +454,7 @@
    "pubblicato": "2026-12-17T08:35:06+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 26.4,
+   "punteggio": 26.2,
    "testate": 3
   },
   {
@@ -430,7 +466,7 @@
    "pubblicato": "2026-12-17T08:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.3,
+   "punteggio": 6.1,
    "testate": 1
   },
   {
@@ -442,8 +478,8 @@
    "pubblicato": "2026-12-17T08:21:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.3,
-   "testate": 1
+   "punteggio": 16.1,
+   "testate": 2
   },
   {
    "titolo": "Vigna scherza, ma non troppo: \"Non capisco perché in F1 non ci sia il tempo per avere un'esclusività tecnica\"",
@@ -454,7 +490,7 @@
    "pubblicato": "2026-12-17T08:00:02+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.2,
+   "punteggio": 6.0,
    "testate": 1
   },
   {
@@ -466,7 +502,7 @@
    "pubblicato": "2026-12-17T07:58:02+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.2,
+   "punteggio": 6.0,
    "testate": 1
   },
   {
@@ -478,7 +514,7 @@
    "pubblicato": "2026-12-17T07:30:28+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 28.1,
+   "punteggio": 27.9,
    "testate": 4
   },
   {
@@ -490,7 +526,7 @@
    "pubblicato": "2026-12-17T07:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 37.0,
+   "punteggio": 36.8,
    "testate": 4
   },
   {
@@ -502,7 +538,7 @@
    "pubblicato": "2026-12-17T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.0,
+   "punteggio": 5.8,
    "testate": 1
   },
   {
@@ -514,7 +550,7 @@
    "pubblicato": "2026-12-17T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.0,
+   "punteggio": -2.2,
    "testate": 1
   },
   {
@@ -526,7 +562,7 @@
    "pubblicato": "2026-12-17T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.0,
+   "punteggio": 5.8,
    "testate": 1
   },
   {
@@ -538,7 +574,7 @@
    "pubblicato": "2026-12-17T06:48:51+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 25.9,
+   "punteggio": 25.7,
    "testate": 3
   },
   {
@@ -550,8 +586,8 @@
    "pubblicato": "2026-12-16T20:39:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.4,
-   "testate": 2
+   "punteggio": -1.8,
+   "testate": 1
   },
   {
    "titolo": "Nuova Ferrari, il nome e quando verrà presentata. Vigna: \"Vasseur, Elkann e l'obiettivo...\"",
@@ -562,7 +598,7 @@
    "pubblicato": "2026-12-16T17:50:40+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.7,
+   "punteggio": 12.5,
    "testate": 2
   },
   {
@@ -574,8 +610,8 @@
    "pubblicato": "2026-12-16T17:01:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 22.5,
-   "testate": 3
+   "punteggio": 32.3,
+   "testate": 4
   },
   {
    "titolo": "F1 | Ferrari non contenta della curva discendente 2026. Vigna: \"Dobbiamo recuperare armonia\"",
@@ -586,7 +622,7 @@
    "pubblicato": "2026-12-16T17:00:57+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.5,
+   "punteggio": 2.3,
    "testate": 1
   },
   {
@@ -598,7 +634,7 @@
    "pubblicato": "2026-12-16T17:00:39+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.5,
+   "punteggio": 4.3,
    "testate": 2
   },
   {
@@ -610,7 +646,7 @@
    "pubblicato": "2026-12-16T17:00:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.5,
+   "punteggio": 7.3,
    "testate": 2
   },
   {
@@ -622,32 +658,8 @@
    "pubblicato": "2026-12-16T17:00:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.5,
+   "punteggio": 7.3,
    "testate": 2
-  },
-  {
-   "titolo": "Vigna: “Dal nuovo team principal voglio leadership. Horner? Non commento nomi”",
-   "estratto": "L'ad Ferrari non ha voluto commentare il nome di Chris Horner e di altri \"papabili\" al ruolo di team principal",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/vigna-dal-nuovo-team-principal-voglio-leadership-horner-ferrari-non-commento-nomi",
-   "pubblicato": "2026-12-16T17:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 22.5,
-   "testate": 3
-  },
-  {
-   "titolo": "Ufficiale, la nuova Ferrari si chiamerà SF-27. Presentazione e shakedown il 17 febbraio",
-   "estratto": "Benedetto Vigna ha confermato il nome e il battesimo della Ferrari del 2027",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/ufficiale-presentazione-ferrari-2027-sf-27-shakedown-17-febbraio-vigna",
-   "pubblicato": "2026-12-16T17:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 17.5,
-   "testate": 3
   },
   {
    "titolo": "Max Verstappen instancabile: ha provato una Mercedes DTM Class 1 a Portimao",
@@ -658,7 +670,7 @@
    "pubblicato": "2026-12-16T15:31:49+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.9,
+   "punteggio": -11.1,
    "testate": 1
   },
   {
@@ -670,7 +682,7 @@
    "pubblicato": "2026-12-16T15:00:04+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.0,
+   "punteggio": 1.8,
    "testate": 1
   },
   {
@@ -682,7 +694,7 @@
    "pubblicato": "2026-12-16T14:30:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.8,
+   "punteggio": 6.6,
    "testate": 2
   },
   {
@@ -694,7 +706,7 @@
    "pubblicato": "2026-12-16T14:01:07+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 1.7,
+   "punteggio": 1.5,
    "testate": 1
   },
   {
@@ -706,7 +718,7 @@
    "pubblicato": "2026-12-16T12:52:25+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.6,
+   "punteggio": -6.8,
    "testate": 1
   },
   {
@@ -718,7 +730,7 @@
    "pubblicato": "2026-12-16T12:05:18+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 21.2,
+   "punteggio": 21.0,
    "testate": 3
   },
   {
@@ -730,7 +742,7 @@
    "pubblicato": "2026-12-16T10:49:46+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -12.1,
+   "punteggio": -12.3,
    "testate": 1
   },
   {
@@ -742,7 +754,7 @@
    "pubblicato": "2026-12-16T10:17:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.2,
+   "punteggio": -2.4,
    "testate": 2
   },
   {
@@ -754,7 +766,7 @@
    "pubblicato": "2026-12-16T09:40:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.4,
+   "punteggio": -2.6,
    "testate": 2
   },
   {
@@ -766,7 +778,7 @@
    "pubblicato": "2026-12-16T09:31:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.4,
+   "punteggio": -4.6,
    "testate": 1
   },
   {
@@ -778,7 +790,7 @@
    "pubblicato": "2026-12-16T09:30:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 20.6,
+   "punteggio": 20.4,
    "testate": 3
   },
   {
@@ -790,7 +802,7 @@
    "pubblicato": "2026-12-16T09:00:33+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.5,
+   "punteggio": 0.3,
    "testate": 1
   },
   {
@@ -802,7 +814,7 @@
    "pubblicato": "2026-12-16T08:52:49+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 10.4,
+   "punteggio": 10.2,
    "testate": 2
   },
   {
@@ -814,7 +826,7 @@
    "pubblicato": "2026-12-16T08:06:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.8,
+   "punteggio": -5.0,
    "testate": 1
   },
   {
@@ -826,7 +838,7 @@
    "pubblicato": "2026-12-16T08:00:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -12.8,
+   "punteggio": -13.0,
    "testate": 1
   },
   {
@@ -838,7 +850,7 @@
    "pubblicato": "2026-12-16T07:29:43+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 20.1,
+   "punteggio": 19.9,
    "testate": 3
   },
   {
@@ -850,7 +862,7 @@
    "pubblicato": "2026-12-16T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.0,
+   "punteggio": -0.2,
    "testate": 1
   },
   {
@@ -862,7 +874,7 @@
    "pubblicato": "2026-12-16T06:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.3,
+   "punteggio": -0.5,
    "testate": 1
   },
   {
@@ -874,7 +886,7 @@
    "pubblicato": "2026-12-16T06:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 8.7,
+   "punteggio": 8.5,
    "testate": 3
   },
   {
@@ -886,7 +898,7 @@
    "pubblicato": "2026-12-15T17:13:08+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -3.5,
+   "punteggio": -3.7,
    "testate": 1
   },
   {
@@ -898,7 +910,7 @@
    "pubblicato": "2026-12-15T17:02:10+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -3.5,
+   "punteggio": -3.7,
    "testate": 1
   },
   {
@@ -910,7 +922,7 @@
    "pubblicato": "2026-12-15T16:50:30+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.6,
+   "punteggio": -6.8,
    "testate": 2
   },
   {
@@ -922,7 +934,7 @@
    "pubblicato": "2026-12-15T15:56:30+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 7.2,
+   "punteggio": 7.0,
    "testate": 2
   },
   {
@@ -934,7 +946,7 @@
    "pubblicato": "2026-12-15T15:48:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.8,
+   "punteggio": -17.0,
    "testate": 1
   },
   {
@@ -946,7 +958,7 @@
    "pubblicato": "2026-12-15T15:05:12+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 26.0,
+   "punteggio": 25.8,
    "testate": 4
   },
   {
@@ -958,7 +970,7 @@
    "pubblicato": "2026-12-15T14:48:40+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 25.9,
+   "punteggio": 25.7,
    "testate": 4
   },
   {
@@ -970,7 +982,7 @@
    "pubblicato": "2026-12-15T14:45:58+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 6.9,
+   "punteggio": 6.7,
    "testate": 2
   },
   {
@@ -982,7 +994,7 @@
    "pubblicato": "2026-12-15T14:22:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -17.2,
+   "punteggio": -17.4,
    "testate": 1
   },
   {
@@ -994,7 +1006,7 @@
    "pubblicato": "2026-12-15T13:22:27+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.5,
+   "punteggio": -4.6,
    "testate": 1
   },
   {
@@ -1006,7 +1018,7 @@
    "pubblicato": "2026-12-15T12:43:57+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.4,
+   "punteggio": 10.2,
    "testate": 3
   },
   {
@@ -1018,7 +1030,7 @@
    "pubblicato": "2026-12-15T12:05:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.8,
+   "punteggio": -5.0,
    "testate": 1
   },
   {
@@ -1030,7 +1042,7 @@
    "pubblicato": "2026-12-15T11:00:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.0,
+   "punteggio": -10.2,
    "testate": 1
   },
   {
@@ -1042,7 +1054,7 @@
    "pubblicato": "2026-12-15T11:00:06+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.0,
+   "punteggio": -10.2,
    "testate": 1
   },
   {
@@ -1054,7 +1066,7 @@
    "pubblicato": "2026-12-15T10:06:23+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.7,
+   "punteggio": 4.5,
    "testate": 2
   },
   {
@@ -1066,7 +1078,7 @@
    "pubblicato": "2026-12-15T09:31:34+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 5.6,
+   "punteggio": 5.4,
    "testate": 2
   },
   {
@@ -1078,7 +1090,7 @@
    "pubblicato": "2026-12-15T08:45:46+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 19.4,
+   "punteggio": 19.2,
    "testate": 4
   },
   {
@@ -1090,7 +1102,7 @@
    "pubblicato": "2026-12-15T08:10:38+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.2,
+   "punteggio": 4.1,
    "testate": 2
   },
   {
@@ -1102,7 +1114,7 @@
    "pubblicato": "2026-12-15T06:00:00+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 16.7,
+   "punteggio": 16.5,
    "testate": 3
   },
   {
@@ -1114,7 +1126,7 @@
    "pubblicato": "2026-12-14T17:28:08+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -13.4,
+   "punteggio": -13.6,
    "testate": 1
   },
   {
@@ -1126,7 +1138,7 @@
    "pubblicato": "2026-12-14T16:21:47+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.7,
+   "punteggio": -0.9,
    "testate": 2
   },
   {
@@ -1138,7 +1150,7 @@
    "pubblicato": "2026-12-14T16:03:43+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.8,
+   "punteggio": -1.0,
    "testate": 2
   },
   {
@@ -1150,7 +1162,7 @@
    "pubblicato": "2026-12-14T15:22:31+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.0,
+   "punteggio": -11.1,
    "testate": 1
   },
   {
@@ -1162,7 +1174,7 @@
    "pubblicato": "2026-12-14T15:01:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.0,
+   "punteggio": -11.2,
    "testate": 1
   },
   {
@@ -1174,7 +1186,7 @@
    "pubblicato": "2026-12-14T14:35:01+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": -11.1,
+   "punteggio": -11.3,
    "testate": 1
   },
   {
@@ -1186,7 +1198,7 @@
    "pubblicato": "2026-12-14T11:37:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.1,
+   "punteggio": 12.9,
    "testate": 3
   },
   {
@@ -1198,7 +1210,7 @@
    "pubblicato": "2026-12-14T10:55:44+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.9,
+   "punteggio": 2.7,
    "testate": 2
   },
   {
@@ -1210,7 +1222,7 @@
    "pubblicato": "2026-12-14T10:43:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.9,
+   "punteggio": 7.7,
    "testate": 3
   },
   {
@@ -1222,7 +1234,7 @@
    "pubblicato": "2026-12-14T10:34:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.9,
+   "punteggio": 7.7,
    "testate": 3
   },
   {
@@ -1234,7 +1246,7 @@
    "pubblicato": "2026-12-14T09:36:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.4,
+   "punteggio": -2.6,
    "testate": 2
   },
   {
@@ -1246,7 +1258,7 @@
    "pubblicato": "2026-12-14T09:30:17+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -14.4,
+   "punteggio": -14.6,
    "testate": 1
   },
   {
@@ -1258,7 +1270,7 @@
    "pubblicato": "2026-12-14T09:25:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.6,
+   "punteggio": 17.4,
    "testate": 4
   },
   {
@@ -1270,7 +1282,7 @@
    "pubblicato": "2026-12-14T09:19:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.5,
+   "punteggio": 2.3,
    "testate": 2
   },
   {
@@ -1282,7 +1294,7 @@
    "pubblicato": "2026-12-14T09:11:44+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -20.5,
+   "punteggio": -20.7,
    "testate": 1
   },
   {
@@ -1294,7 +1306,7 @@
    "pubblicato": "2026-12-14T08:01:06+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.2,
+   "punteggio": 12.0,
    "testate": 3
   },
   {
@@ -1306,7 +1318,7 @@
    "pubblicato": "2026-12-14T07:00:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.0,
+   "punteggio": -8.2,
    "testate": 1
   },
   {
@@ -1318,7 +1330,7 @@
    "pubblicato": "2026-12-14T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.0,
+   "punteggio": -8.2,
    "testate": 1
   },
   {
@@ -1330,7 +1342,7 @@
    "pubblicato": "2026-12-13T18:07:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -24.3,
+   "punteggio": -24.5,
    "testate": 1
   },
   {
@@ -1342,7 +1354,7 @@
    "pubblicato": "2026-12-13T18:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.3,
+   "punteggio": -6.5,
    "testate": 2
   },
   {
@@ -1354,7 +1366,7 @@
    "pubblicato": "2026-12-13T17:36:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -24.4,
+   "punteggio": -24.6,
    "testate": 1
   },
   {
@@ -1366,7 +1378,7 @@
    "pubblicato": "2026-12-13T15:53:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.8,
+   "punteggio": -12.0,
    "testate": 1
   },
   {
@@ -1378,7 +1390,7 @@
    "pubblicato": "2026-12-13T14:47:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -25.1,
+   "punteggio": -25.3,
    "testate": 1
   },
   {
@@ -1390,7 +1402,7 @@
    "pubblicato": "2026-12-13T14:02:36+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.7,
+   "punteggio": 2.5,
    "testate": 3
   },
   {
@@ -1402,7 +1414,7 @@
    "pubblicato": "2026-12-13T14:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.3,
+   "punteggio": -15.5,
    "testate": 2
   },
   {
@@ -1414,7 +1426,7 @@
    "pubblicato": "2026-12-13T11:51:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -25.8,
+   "punteggio": -26,
    "testate": 1
   },
   {
@@ -1426,19 +1438,7 @@
    "pubblicato": "2026-12-13T11:15:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -13.0,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Wolff regala un pistone Mercedes a Ben Sulayem: ma qual è il vero messaggio subliminale del dono?",
-   "estratto": "Con Toto Wolff non accade mai niente che sia per caso. Il team principal della Mercedes era sul palco della premiazione FIA in programma sabato a Shanghai per ricevere il trofeo del mondiale…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-wolff-regala-un-pistone-mercedes-a-ben-sulayem-ma-qual-e-il-vero-messaggio-subliminale-del-dono/10882559/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-13T10:43:14+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -26,
+   "punteggio": -13,
    "testate": 1
   }
  ]

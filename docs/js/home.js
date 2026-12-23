@@ -46,6 +46,42 @@ function riquadro(id, sigla, classe, trovata, link, foto, favorito, liveLink) {
 }
 setInterval(() => timer.forEach((f) => f()), 1000);
 
+// ---- Pausa invernale (dopo l'ultima gara 2026 e fino all'inizio di marzo 2027): campioni al posto del prossimo GP.
+// Dati verificati il 23/12/2026: classifica finale F1 (formula1.com, Jolpica/Ergast: 442 punti, 10 vittorie su 23 gare, +101 su Verstappen),
+// MotoGP (classifica del sito e motogp.com), calendari 2027 ufficiali (formula1.com/en/racing/2027, motogp.com/en/calendar).
+const INVERNO = {
+  da: "2026-12-07T00:00:00+01:00", fino: "2027-03-01T00:00:00+01:00",
+  f1: { nome: "Kimi Antonelli", numero: 12, team: "Mercedes", punti: 442, vittorie: 10, gare: 23, nota: "Il primo italiano campione del mondo dopo Alberto Ascari (1953)",
+    link: "pilota-f1-kimi-antonelli.html", via: "2027-03-14T00:00:00+03:00", prossima: "Si riparte: GP del Bahrain, 12-14 marzo · test dal 24 febbraio", breve: "Bahrain, 14 marzo" },
+  moto: { nome: "Marc Márquez", chiave: "Marc Marquez", team: "Ducati Lenovo Team", punti: 459, vittorie: 7, nota: "",
+    link: "pilota-motogp-marc-marquez.html", via: "2027-03-07T00:00:00+07:00", prossima: "Si riparte: GP di Thailandia, 5-7 marzo", breve: "Thailandia, 7 marzo" },
+  calendario: [
+    ["F1", "Test pre-stagione", "Bahrain International Circuit", "24-27 febbraio 2027"],
+    ["MotoGP", "GP di Thailandia", "Chang International Circuit, Buriram", "5-7 marzo 2027"],
+    ["F1", "GP del Bahrain", "Bahrain International Circuit", "12-14 marzo 2027"],
+    ["MotoGP", "GP del Qatar", "Lusail International Circuit", "12-14 marzo 2027"],
+    ["F1", "GP dell'Arabia Saudita", "Jeddah Corniche Circuit", "19-21 marzo 2027"]],
+};
+const inverno = Date.now() >= Date.parse(INVERNO.da) && Date.now() < Date.parse(INVERNO.fino);
+const giorniA = (iso) => Math.max(0, Math.ceil((Date.parse(iso) - Date.now()) / 864e5));
+function campione(id, sigla, classe, c, foto) {
+  const el = document.getElementById(id);
+  el.href = c.link + (tema ? "?" + tema.slice(1) : "");
+  el.classList.add("campione");
+  const f = foto && (foto.file_grande || foto.grande || foto.file || foto.url);
+  if (f) el.style.setProperty("--foto", `url("${new URL(f, document.baseURI).href}")`);
+  const g = giorniA(c.via);
+  el.innerHTML = `<span class="cd-sigla ${classe}">${sigla}</span>
+    <span class="hero2-kicker">🏆 Campione del mondo 2026</span>
+    <strong class="pross-gp">${esc(c.nome)}</strong>
+    <span class="pross-circ">${esc(c.team)} · ${c.punti} punti · ${c.vittorie} vittorie${c.gare ? ` su ${c.gare} gare` : ""}</span>
+    <span class="hero2-fav">${c.nota ? esc(c.nota) : "&nbsp;"}</span>
+    <span class="pross-sess">${esc(c.prossima)}</span>
+    <span class="pross-timer cd-tempo">${g === 1 ? "Domani si corre" : `Mancano ${g} giorni`}</span>
+    <span class="campione-via">Prima gara: ${esc(c.breve)}</span>
+    ${foto ? `<span class="hero2-credito">${credito(foto)}</span>` : ""}`;
+}
+
 // ---- Ultima gara
 const coloreTeam = {};
 function podioF1(g, foto) {
@@ -75,7 +111,7 @@ function blocco(sigla, classe, nome, sotto, link, podio) {
 const classifica = {};
 function tabellaF1() {
   const { standings: s, foto } = classifica;
-  document.getElementById("riassunto-nota").textContent = s.dopo ? `Dopo il ${s.dopo}` : "";
+  document.getElementById("riassunto-nota").textContent = inverno ? "Classifica finale 2026" : s.dopo ? `Dopo il ${s.dopo}` : "";
   return s.piloti.length ? `<div class="table-wrap"><table class="results"><thead><tr><th>Pos</th><th>Pilota</th><th>Team</th><th>Punti</th></tr></thead>
     <tbody>${s.piloti.slice(0, 10).map((p) => `<tr class="${p.posizione <= 3 ? "podio" : ""}"><td>${p.posizione}</td>
       <td><a class="cella-pilota" href="pilota.html?n=${p.numero}${tema}">${foto[p.numero] ? img(foto[p.numero], p.nome || "", "foto-mini") : '<span class="foto-mini"></span>'}<strong>${esc(p.nome || "Pilota #" + p.numero)}</strong></a></td>
@@ -83,7 +119,7 @@ function tabellaF1() {
 }
 function tabellaMoto() {
   const c = classifica.moto;
-  document.getElementById("riassunto-nota").textContent = "Classe MotoGP";
+  document.getElementById("riassunto-nota").textContent = inverno ? "Classe MotoGP · classifica finale 2026" : "Classe MotoGP";
   const lista = (c.categorie || {}).MotoGP || c.piloti || [];
   return lista.length ? `<div class="table-wrap"><table class="results"><thead><tr><th>Pos</th><th>Pilota</th><th>Team</th><th>Punti</th></tr></thead>
     <tbody>${lista.slice(0, 10).map((p) => `<tr class="${p.pos <= 3 ? "podio" : ""}"><td>${p.pos}</td>
@@ -108,8 +144,15 @@ const favP = prono && prono.motogp && prono.motogp.favoriti[0];
 // la foto è quella del favorito, così coincide con il nome scritto sotto
 const favMoto = favP && (FM[favP.id] || FM["nome:" + favP.nome]);
 const leaderMoto = ((clMoto && (clMoto.categorie || {}).MotoGP) || [])[0];
-riquadro("pross-f1", "F1", "", eventi && prossimaSessione(eventi), (g) => `gara.html?id=${g.id}${tema}`, (favF1 && favF1.foto) || (leaderF1 && leaderF1.foto), prono && prono.f1 && prono.f1.favoriti[0].nome, `live.html?serie=f1${tema}`);
-riquadro("pross-moto", "MotoGP", "moto", cal && prossimaSessione(cal.weekend), (g) => `gara-moto.html?gp=${encodeURIComponent(g.nome)}${tema}`, favMoto || (leaderMoto && FM["nome:" + leaderMoto.nome]), prono && prono.motogp && prono.motogp.favoriti[0].nome, `live.html?serie=moto${tema}`);
+if (inverno) {
+  const fotoAnt = ((roster || []).find((p) => p.numero === INVERNO.f1.numero) || {}).foto;
+  campione("pross-f1", "F1", "", INVERNO.f1, fotoAnt);
+  campione("pross-moto", "MotoGP", "moto", INVERNO.moto, FM["nome:" + INVERNO.moto.chiave]);
+  document.getElementById("pross").setAttribute("aria-label", "Campioni del mondo 2026");
+} else {
+  riquadro("pross-f1", "F1", "", eventi && prossimaSessione(eventi), (g) => `gara.html?id=${g.id}${tema}`, (favF1 && favF1.foto) || (leaderF1 && leaderF1.foto), prono && prono.f1 && prono.f1.favoriti[0].nome, `live.html?serie=f1${tema}`);
+  riquadro("pross-moto", "MotoGP", "moto", cal && prossimaSessione(cal.weekend), (g) => `gara-moto.html?gp=${encodeURIComponent(g.nome)}${tema}`, favMoto || (leaderMoto && FM["nome:" + leaderMoto.nome]), prono && prono.motogp && prono.motogp.favoriti[0].nome, `live.html?serie=moto${tema}`);
+}
 timer.forEach((f) => f());
 
 if (standings) standings.costruttori.forEach((c) => (coloreTeam[c.team] = c.colore));
@@ -182,14 +225,15 @@ async function risultatiMoto() {
   const ok = (w.sessioni || []).filter((x) => ordine.includes(x.codice) && x.risultati && x.risultati.length >= 3);
   const s = ok[ok.length - 1];
   if (!s) return "";
-  if (s.inizio && Date.now() - new Date(s.inizio) > (GIORNI_RIS * 864e5 + 3 * 36e5)) return "";
+  // senza orario della sessione si mostra solo durante il weekend in corso (prima il podio di Valencia restava in cima per settimane)
+  if (s.inizio ? Date.now() - new Date(s.inizio) > (GIORNI_RIS * 864e5 + 3 * 36e5) : w.stato !== "CURRENT") return "";
   const top = s.risultati.filter((r) => r.pos && r.pos <= 3).sort((a, b) => a.pos - b.pos);
   if (top.length < 3) return "";
   const moto = (r) => ((clMoto && (clMoto.categorie || {}).MotoGP) || []).find((p) => p.nome === r.nome);
   return colonnaRisultati("MotoGP", "moto", s.codice, w.nome, "", `gara-moto.html?gp=${encodeURIComponent(w.nome)}${tema}`, top, (r) => FM["nome:" + r.nome],
     (r) => coloreMoto((moto(r) || {}).moto), (r) => stemmaMoto((moto(r) || {}).moto));
 }
-{
+if (!inverno) {   // d'inverno i podi stanno solo in «Le ultime gare del 2026»: niente doppioni in cima
   const [cf, cm] = await Promise.all([risultatiF1().catch(() => ""), risultatiMoto().catch(() => "")]);
   const hero = document.getElementById("ris-hero");
   if (hero && (cf || cm)) {
@@ -217,7 +261,15 @@ const prossimi = [...(eventi || []).filter((g) => new Date(g.fine) > new Date())
   ...((cal && cal.weekend) || []).filter((g) => new Date(g.fine || g.sessioni[g.sessioni.length - 1].fine) > new Date()).map((g) => ({ ...g, serie: "MotoGP", inizio: g.inizio || g.sessioni[0].inizio, fine: g.fine || g.sessioni[g.sessioni.length - 1].fine, link: `motogp.html${tema ? "?" + tema.slice(1) : ""}` }))]
   .sort((a, b) => new Date(a.inizio) - new Date(b.inizio)).slice(0, 5);
 const MAPPE = await mappeMotoMap();
-document.getElementById("prossimi-mini").innerHTML = prossimi.length ? prossimi.map((g) => `
+if (inverno && !prossimi.length) {
+  document.getElementById("prossimi-titolo").textContent = "Si riparte nel 2027";
+  document.getElementById("ultima-titolo").textContent = "Le ultime gare del 2026";
+  document.getElementById("prossimi-mini").innerHTML = INVERNO.calendario.map(([serie, nome, circ, date]) => `
+  <a class="evento-widget-mini" href="calendario.html${tema ? "?" + tema.slice(1) : ""}">
+    <div><div class="evento-widget-mini-nome"><span class="cd-sigla ${serie === "MotoGP" ? "moto" : ""}">${serie}</span> ${esc(nome)}</div>
+    <div class="evento-widget-mini-data">${esc(circ)} · ${esc(date)}</div></div>
+  </a>`).join("");
+} else document.getElementById("prossimi-mini").innerHTML = prossimi.length ? prossimi.map((g) => `
   <a class="evento-widget-mini" href="${g.link}">
     ${g.serie === "F1" ? (g.mappa ? img(g.mappa, "Tracciato di " + g.circuito) : "") : (MAPPE[g.circuito] ? img(MAPPE[g.circuito], "Tracciato di " + g.circuito) : "")}
     <div><div class="evento-widget-mini-nome"><span class="cd-sigla ${g.serie === "MotoGP" ? "moto" : ""}">${g.serie}</span> ${esc(nomeGp(g))}</div>
@@ -225,7 +277,7 @@ document.getElementById("prossimi-mini").innerHTML = prossimi.length ? prossimi.
   </a>`).join("") : `<p class="muted" style="font-size:12px">Nessun weekend in programma.</p>`;
 
 // ---- Pronostico: indice calcolato dai dati (forma, campionato, stesso circuito l'anno scorso) e voto dei visitatori
-if (prono && (prono.f1 || prono.motogp)) {
+if (!inverno && prono && (prono.f1 || prono.motogp)) {   // senza gare il pronostico non ha senso
   montaPronostico(document.getElementById("prono-griglia"), [colonnaF1(prono, roster), colonnaMoto(prono, clMoto, FM)]);
   document.getElementById("prono-nota").textContent = prono.metodo;
   document.getElementById("prono").hidden = false;

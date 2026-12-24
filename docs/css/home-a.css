@@ -12,9 +12,9 @@
 .a .serie button { font: 600 16px Archivo; color: var(--text-secondary); background: none; border: 0; padding: 11px 0; cursor: pointer; border-bottom: 5px solid transparent; }
 .a .serie button[aria-pressed="true"] { color: var(--text); border-color: var(--text); }
 #pista { list-style: none; margin: 10px 0 0; padding: 0; position: relative; }
-#pista li { position: absolute; inset: 0 0 auto; height: 38px; display: grid; grid-template-columns: 24px 96px 1fr 42px; align-items: center; transition: transform .3s cubic-bezier(.3, .8, .3, 1); }
+#pista li { position: absolute; inset: 0 0 auto; height: 38px; display: grid; grid-template-columns: 24px 112px 1fr 42px; align-items: center; transition: transform .3s cubic-bezier(.3, .8, .3, 1); }
 #pista .pos { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--text-secondary); font-size: 15px; }
-#pista .chi { font-stretch: 80%; font-weight: 650; font-size: 17px; white-space: nowrap; }
+#pista .chi { font-stretch: 72%; font-weight: 650; font-size: 17px; white-space: nowrap; }
 #pista .barra { height: 22px; } #pista i { display: block; height: 100%; background: var(--c); transform-origin: 0 50%; transition: transform .3s linear; }
 #pista .pt { text-align: right; font-weight: 750; font-variant-numeric: tabular-nums; font-size: 17px; }
 #pista .sale .pos { color: var(--verde); } #pista .sale .pos::before { content: "▲"; font-size: 9px; position: absolute; transform: translate(14px, 4px); }

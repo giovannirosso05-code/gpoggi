@@ -1,5 +1,5 @@
-// Contenuti comuni alle due proposte della nuova home (dati veri del sito). L'elemento che si ricorda sta in home-a.js e home-b.js.
-import { renderHeader, renderFooter, fetchJSON, esc, credito, mischia, fotoMotoMap, nomeGp, punti } from "./common.js";
+// Contenuti comuni della home. La pista sta in home-pista.js, la classifica animata in home-tabellone.js.
+import { renderHeader, renderFooter, fetchJSON, esc, credito, mischia, fotoMotoMap, nomeGp } from "./common.js";
 renderHeader("home"); renderFooter();
 const q = (s) => document.querySelector(s), no = (p) => p.catch(() => null);
 export const fermo = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -29,11 +29,6 @@ if (q("#ultime")) {
   if (s) h += podio("Formula 1", nomeGp(d), `gara.html?id=${d.id}`, primi(s.risultati));
   if (moto && moto.risultati) h += podio("MotoGP", moto.nome, `gara-moto.html?gp=${encodeURIComponent(moto.nome)}`, primi(moto.risultati));
   q("#ultime").innerHTML = h;
-}
-// classifica semplice (solo dove non c'è quella animata)
-export function classifica(k) {
-  const s = dati[k].stagione, p = s.gare[s.gare.length - 1].punti;
-  q("#classifica").innerHTML = s.piloti.map((x, i) => `<li style="--c:#${x.colore};--p:${p[i] / p[0]}"><span class="n">${i + 1}</span><strong>${esc(x.nome)}</strong><span class="t">${punti(p[i])}</span></li>`).join("");
 }
 if (ras && q("#notizie")) q("#notizie").innerHTML = mischia(ras.articoli, 5).map((a) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener nofollow">${esc(a.titolo)}</a><span>${esc(a.serie || "")}, ${esc(a.fonte)}</span></li>`).join("");
 // interruttore F1 / MotoGP

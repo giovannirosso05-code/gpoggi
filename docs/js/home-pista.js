@@ -1,7 +1,10 @@
-// Proposta B: la prossima pista, grande come la prima schermata. Il nome si allarga o si stringe per riempire la riga, come una scritta sull'asfalto.
-import { dati, fermo, giorni, interruttore, classifica } from "./home-nuova.js";
+// La prossima pista, grande come la prima schermata. Il nome si allarga o si stringe per riempire la riga, come una scritta sull'asfalto.
+import { dati, fermo, giorni, interruttore } from "./home-nuova.js";
+import "./home-tabellone.js";
 const $ = (i) => document.getElementById(i);
-let serie = "f1", n = 0, anim = 0;
+// si apre sulla prima gara non ancora corsa
+const oggi = new Date().toISOString().slice(0, 10), prossima = (k) => Math.max(0, dati[k].calendario.findIndex((g) => g.gara >= oggi));
+let serie = "f1", n = prossima("f1"), anim = 0;
 function adatta() {   // cerca la larghezza del carattere (50-150%) che riempie la riga
   const el = $("nome-gp"), max = el.parentElement.clientWidth;
   let a = 50, b = 150;
@@ -36,7 +39,6 @@ $("avanti").addEventListener("click", () => muovi(1)); $("indietro").addEventLis
 let x0 = null;
 $("tracciato").addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
 $("tracciato").addEventListener("touchend", (e) => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 45) muovi(d < 0 ? 1 : -1); }, { passive: true });
-interruttore("#serie-b", (k) => { serie = k; n = 0; mostra(); });
-interruttore("#serie-c", classifica); classifica("f1");
+interruttore("#serie-b", (k) => { serie = k; n = prossima(k); mostra(); });
 await document.fonts.load('800 60px "Anybody"').catch(() => {});
 mostra(); addEventListener("resize", adatta);

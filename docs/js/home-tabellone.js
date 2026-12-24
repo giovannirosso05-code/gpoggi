@@ -1,5 +1,5 @@
-// Proposta A: il Mondiale 2026 che si riavvolge. Le barre sono i punti veri dopo ogni gara; la classifica si riordina mentre si scorre.
-import { dati, fermo, cognome, giorni, interruttore } from "./home-nuova.js";
+// Classifica animata: il Mondiale 2026 che si riavvolge. Le barre sono i punti veri dopo ogni gara; la classifica si riordina mentre si scorre.
+import { dati, fermo, cognome, interruttore } from "./home-nuova.js";
 const $ = (i) => document.getElementById(i), R = 38;
 let S, serie = "f1", ora = 0, timer = null, righe = [];
 const ordine = (g) => S.gare[g].punti.map((p, i) => [p, i]).sort((a, b) => b[0] - a[0] || a[1] - b[1]).map((x) => x[1]);
@@ -11,7 +11,6 @@ function monta(k) {
   $("pista").innerHTML = S.piloti.map((p) => `<li style="--c:#${p.colore}"><span class="pos"></span><span class="chi">${nomeCorto(p.nome)}</span><span class="barra"><i></i></span><span class="pt"></span></li>`).join("");
   righe = [...$("pista").children];
   $("cursore").max = S.gare.length - 1;
-  $("titolo-a").textContent = k === "f1" ? "Così Antonelli ha vinto il Mondiale" : "Così Márquez ha vinto la MotoGP";
 }
 function vai(g, da) {
   const max = Math.max(...S.gare[S.gare.length - 1].punti), nuovo = ordine(g), prima = da == null ? nuovo : ordine(da);
@@ -37,7 +36,7 @@ function parti() {
 }
 $("cursore").addEventListener("input", (e) => { ferma(); vai(Number(e.target.value), ora); });
 $("via").addEventListener("click", parti);
-interruttore("#serie-a", (k) => { monta(k); vai(S.gare.length - 1); });
+interruttore("#serie-t", (k) => { monta(k); vai(S.gare.length - 1); });
 monta("f1"); vai(S.gare.length - 1);
-if (!fermo) setTimeout(parti, 500);
-$("riparte").innerHTML = [["f1", "Formula 1"], ["moto", "MotoGP"]].map(([k, n]) => { const g = dati[k].calendario[0]; return `<li><svg viewBox="-40 -40 ${g.l + 80} ${g.h + 80}" aria-hidden="true"><path d="${g.d}"/></svg><div><strong>${g.nome}, tra ${giorni(g.gara)} giorni</strong><span>${n}, ${g.date}</span></div></li>`; }).join("");
+// parte da sola una volta, quando la classifica è davvero sullo schermo
+if (!fermo) new IntersectionObserver((v, o) => { if (v[0].isIntersecting) { o.disconnect(); setTimeout(parti, 350); } }, { threshold: 0.6 }).observe($("pista"));

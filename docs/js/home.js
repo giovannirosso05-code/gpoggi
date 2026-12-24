@@ -55,6 +55,8 @@ const INVERNO = {
     link: "pilota-f1-kimi-antonelli.html", via: "2027-03-14T00:00:00+03:00", prossima: "Si riparte: GP del Bahrain, 12-14 marzo · test dal 24 febbraio", breve: "Bahrain, 14 marzo" },
   moto: { nome: "Marc Márquez", chiave: "Marc Marquez", team: "Ducati Lenovo Team", punti: 459, vittorie: 7, nota: "",
     link: "pilota-motogp-marc-marquez.html", via: "2027-03-07T00:00:00+07:00", prossima: "Si riparte: GP di Thailandia, 5-7 marzo", breve: "Thailandia, 7 marzo" },
+  // foto della stagione 2026, libera (Wikimedia Commons), salvata nel sito; per Márquez resta il primo piano della scheda pilota (quella 2026 in griglia lo mostrava troppo piccolo)
+  fotoF1: { file: "img/foto/campione-f1-2026-antonelli.jpg", autore: "Liauzh", licenza: "CC BY 4.0", pagina: "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_Kimi_Antonelli_-_Post_Race_Celebration.jpg" },
   calendario: [
     ["F1", "Test pre-stagione", "Bahrain International Circuit", "24-27 febbraio 2027"],
     ["MotoGP", "GP di Thailandia", "Chang International Circuit, Buriram", "5-7 marzo 2027"],
@@ -145,9 +147,8 @@ const favP = prono && prono.motogp && prono.motogp.favoriti[0];
 const favMoto = favP && (FM[favP.id] || FM["nome:" + favP.nome]);
 const leaderMoto = ((clMoto && (clMoto.categorie || {}).MotoGP) || [])[0];
 if (inverno) {
-  const fotoAnt = ((roster || []).find((p) => p.numero === INVERNO.f1.numero) || {}).foto;
-  campione("pross-f1", "F1", "", INVERNO.f1, fotoAnt);
-  campione("pross-moto", "MotoGP", "moto", INVERNO.moto, FM["nome:" + INVERNO.moto.chiave]);
+  campione("pross-f1", "F1", "", INVERNO.f1, INVERNO.fotoF1 || ((roster || []).find((p) => p.numero === INVERNO.f1.numero) || {}).foto);
+  campione("pross-moto", "MotoGP", "moto", INVERNO.moto, INVERNO.fotoMoto || FM["nome:" + INVERNO.moto.chiave]);
   document.getElementById("pross").setAttribute("aria-label", "Campioni del mondo 2026");
 } else {
   riquadro("pross-f1", "F1", "", eventi && prossimaSessione(eventi), (g) => `gara.html?id=${g.id}${tema}`, (favF1 && favF1.foto) || (leaderF1 && leaderF1.foto), prono && prono.f1 && prono.f1.favoriti[0].nome, `live.html?serie=f1${tema}`);

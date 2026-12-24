@@ -203,7 +203,7 @@ export default {
         if (r.list_complete) break;
         cursor = r.cursor;
       }
-      for (const k of chiavi) chiavi.push(`nick:${k.split(":")[1]}:${cerca}`);
+      for (const k of [...chiavi]) chiavi.push(`nick:${k.split(":")[1]}:${cerca}`);   // copia: la lista si allunga mentre la si scorre
       for (const id of ids) {
         const em = await env.VOTI.get(`mail:${id}`);
         chiavi.push(`mail:${id}`);

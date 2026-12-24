@@ -101,3 +101,7 @@ Decise con il proprietario del canale (TikTok @gp.oggi, sito gpoggi.it). Valgono
 - Lezioni articolate: oltre alla teoria, esempi svolti con i numeri, come si commenta il risultato all'esame, errori tipici (richiesta del 27 novembre 2026).
 - Velocità: voce `+16%` e pause ridotte (20% più veloci della prima versione).
 - Gli appunti non ripetono il parlato della lezione: sono un riassunto che rende l'idea (definizioni, formule, schemi), fondo bianco, stile classico. Le mappe concettuali idem.
+
+## Grafica del sito (dicembre 2026)
+- Rosso per la F1, blu per la MotoGP (mai giallo: al proprietario non piace), fondo bianco, titolo della pagina su una fascia piena del colore della serie. Caratteri Anybody (nomi e titoli) e Archivo (testo). Valori in fondo a `docs/css/style.css`; la home ha `docs/css/home.css`, `js/home-pista.js` (prossima pista), `js/home-tabellone.js` (classifica animata), dati in `docs/data/home2027.json` (`build_home2027.py`).
+- Prima del 5 marzo 2027 vanno rimessi nella home i risultati appena usciti, la diretta e il pronostico.

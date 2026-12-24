@@ -1,3 +1,4 @@
+import { riquadroPista } from "./prossima-pista.js";
 import { intervalloWeekend, iniz, renderHeader, renderFooter, fetchJSON, esc, stemma, stemmaMoto, formattaData, formattaDataOra, punti, erroreCaricamento, img, credito, fotoMotoMap, mappeMotoMap } from "./common.js";
 
 import { montaPronostico, colonnaMoto } from "./prono.js";
@@ -68,7 +69,7 @@ try {
     const t = el.querySelector(".pross-timer");
     const tick = () => { const d = new Date(sess.inizio) - Date.now(); t.textContent = d > 0 ? conto(d) : "In corso"; };
     tick(); setInterval(tick, 1000);
-  }
+  } else await riquadroPista(el, "moto");
   if (prono && prono.motogp) {
     montaPronostico(document.getElementById("prono-griglia"), [colonnaMoto(prono, cl, FM)]);
     document.getElementById("prono-nota").textContent = prono.metodo;

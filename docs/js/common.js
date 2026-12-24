@@ -128,6 +128,16 @@ function fissaTestata() {
   setTimeout(misura, 500);
 }
 
+// Il colore della pagina segue il campionato scelto: rosso per le auto, blu per le moto
+function coloreSerie() {
+  const box = document.querySelector("#serie-pills, #serie-barra, #filtro-serie");
+  // statistiche e pagella: la scelta compare dopo, si ascolta il tocco
+  document.addEventListener("click", (e) => { const b = e.target.closest("#st-serie .pill, #pg-serie .pill"); if (b) document.body.classList.toggle("serie-moto", /^Moto/i.test(b.textContent.trim())); });
+  if (!box) return;
+  const leggi = () => { const b = box.querySelector(".pill.active"); document.body.classList.toggle("serie-moto", !!b && /^Moto/i.test(b.textContent.trim())); };
+  new MutationObserver(leggi).observe(box, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
+  leggi();
+}
 export function renderHeader(paginaAttuale) {
   const voci = [
     ["home", "index.html", "Home"],
@@ -160,7 +170,8 @@ export function renderHeader(paginaAttuale) {
     const tt = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M14 3v11.2a3.4 3.4 0 1 1-3.4-3.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 3c.4 2.6 2.1 4.2 4.8 4.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
     document.getElementById("site-header").insertAdjacentHTML("beforebegin", `<div class="top-social" id="top-social"><span class="ts-testo">Seguici</span><a href="https://www.instagram.com/gp.oggi/" target="_blank" rel="noopener">${ig}<span>Instagram <b>@gp.oggi</b></span></a><a href="https://www.tiktok.com/@gp.oggi" target="_blank" rel="noopener">${tt}<span>TikTok <b>@gp.oggi</b></span></a></div>`);
   }
-  if (/(^|\/)(motogp|gara-moto|pilota-moto|storico-moto|motogp-archivio)\.html$/.test(location.pathname)) document.body.classList.add("serie-moto");
+  if (/(^|\/)([a-z-]*motogp[^/]*|gara-moto|pilota-moto|storico-moto)\.html$/.test(location.pathname)) document.body.classList.add("serie-moto");
+  coloreSerie();
   fissaTestata();
   barraIndietro();
   const selLingua = document.getElementById("lingua");

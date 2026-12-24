@@ -39,6 +39,6 @@ $("avanti").addEventListener("click", () => muovi(1)); $("indietro").addEventLis
 let x0 = null;
 $("tracciato").addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
 $("tracciato").addEventListener("touchend", (e) => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 45) muovi(d < 0 ? 1 : -1); }, { passive: true });
-interruttore("#serie-b", (k) => { serie = k; n = prossima(k); mostra(); });
+interruttore("#serie-b", (k) => { serie = k; n = prossima(k); document.body.classList.toggle("serie-moto", k === "moto"); mostra(); });
 await document.fonts.load('800 60px "Anybody"').catch(() => {});
 mostra(); addEventListener("resize", adatta);

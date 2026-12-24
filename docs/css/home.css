@@ -1,20 +1,18 @@
-/* Home. Bandiera gialla, asfalto, cordoli, blu dei commissari. Caratteri: Anybody (OFL) per i nomi, Archivo (OFL) per il testo. */
-@font-face { font-family: Archivo; src: url(../fonts/archivo-latin.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
-@font-face { font-family: Anybody; src: url(../fonts/anybody-latin.woff2) format("woff2"); font-weight: 100 900; font-stretch: 50% 150%; font-display: swap; }
-:root { --bg: #fff; --text: #25282f; --text-secondary: #5a5f6b; --border: #d5d8de; --border-soft: #e3e5ea; --campo: #ffd000; --su: #25282f; --strada: #25282f; --auto: #1247d6; --blu: #1247d6; --verde: #0b8046; --header-bg: #ffd000; --font-body: Archivo, sans-serif; --font-display: Archivo, sans-serif; --accent: #1247d6; }
-:root[data-theme="dark"] { --bg: #25282f; --text: #f4f5f7; --text-secondary: #b6bac4; --border: #474c58; --border-soft: #383c46; --campo: #33373f; --su: #ffd000; --strada: #ffd000; --auto: #fff; --blu: #2f62ee; --verde: #4fd18b; --header-bg: #33373f; --accent: #ffd000; }
-.b .site-header { border: 0; } .b #top-social { background: var(--campo); }
+/* Home. Rosso per la F1, blu per la MotoGP, asfalto e bianco. Caratteri: Anybody per i nomi, Archivo per il testo (OFL, in fonts.css). */
+.b { --campo: var(--rosso); --su: #fff; --strada: #1d1f26; --verde: #0b8046; }
+.b.serie-moto, .b .moto { --campo: var(--blu-moto); }
+:root[data-theme="dark"] .b { --verde: #4fd18b; }
+ 
 .b main { font-family: Archivo, sans-serif; color: var(--text); }
 .b h1, .b h2, .b h3 { font-family: Archivo, sans-serif; text-transform: none; letter-spacing: 0; margin: 0; }
-.b .pista { background: var(--campo); color: var(--su); padding: 4px 16px 18px; overflow: hidden; } .dentro { max-width: 1120px; margin: 0 auto; }
+.b .pista { background: var(--campo); color: var(--su); transition: background .35s; padding: 16px 16px 18px; overflow: hidden; } .dentro { max-width: 1120px; margin: 0 auto; }
 .b .serie { display: flex; gap: 8px; } .b .serie button { font: 650 16px Archivo; padding: 11px 15px; border: 2px solid currentColor; border-radius: 99px; background: none; color: inherit; cursor: pointer; }
 .pista .serie button[aria-pressed="true"] { background: var(--su); color: var(--campo); border-color: var(--su); } .riga .serie button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
 .b h1 { height: 92px; padding-top: 14px; } #nome-gp { display: inline-block; font: 800 84px/1 Anybody, sans-serif; white-space: nowrap; transform-origin: 0 50%; letter-spacing: -.02em; }
 .tra { display: flex; justify-content: space-between; align-items: baseline; margin: 6px 0 0; font-size: 18px; font-weight: 550; } .tra strong { font-weight: 800; font-size: 26px; font-variant-numeric: tabular-nums; }
 #tracciato { display: block; width: 100%; height: min(90vw, 42vh); min-height: 290px; margin: 12px 0 8px; touch-action: pan-y; overflow: visible; }
-#tracciato path { fill: none; stroke-linejoin: round; stroke-linecap: butt; } .cordolo-b { stroke: #fff; stroke-width: 58; } .cordolo-r { stroke: #dd1f2d; stroke-width: 58; stroke-dasharray: 26 26; } .asfalto { stroke: var(--strada); stroke-width: 42; }
-:root[data-theme="dark"] .cordolo-b, :root[data-theme="dark"] .cordolo-r { display: none; }
-#auto { fill: var(--auto); stroke: #fff; stroke-width: 6; } :root[data-theme="dark"] #auto { stroke: var(--campo); }
+#tracciato path { fill: none; stroke-linejoin: round; stroke-linecap: butt; } .cordolo-b { stroke: #fff; stroke-width: 58; } .cordolo-r { stroke: none; } .asfalto { stroke: var(--strada); stroke-width: 42; }
+#auto { fill: var(--campo); stroke: #fff; stroke-width: 6; } 
 .disegna .asfalto { stroke-dasharray: 1000; animation: traccia .9s cubic-bezier(.5, 0, .2, 1); } .disegna .cordolo-b, .disegna .cordolo-r { animation: appare .25s .8s both; } .disegna #auto { animation: appare .1s .9s both; }
 @keyframes traccia { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } } @keyframes appare { from { opacity: 0; } }
 #dove { margin: 0; font-size: 16px; font-weight: 550; } #passi { display: flex; justify-content: space-between; margin: 12px -8px 0; } #passi[hidden] { display: none; }
@@ -23,25 +21,23 @@
 .b .altro { display: inline-block; padding: 14px 0; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; }
 #campioni { display: grid; gap: 30px; } #campioni figure { margin: 0; } #campioni a { text-decoration: none; } #campioni img { display: block; width: calc(100% + 32px); max-width: none; margin: 0 -16px; height: 390px; object-fit: cover; object-position: 50% 15%; } .c-f1 { margin-top: -38px !important; }
 #campioni h3 { font: 800 33px/1.05 Anybody, sans-serif; font-stretch: 78%; padding-top: 16px; } #campioni p { margin: 8px 0 0; font-size: 17px; line-height: 1.45; max-width: 52ch; } #campioni figcaption { font-size: 11px; color: var(--text-secondary); padding-top: 8px; } #campioni figcaption a { text-decoration: underline; }
-.b .sfida { background: var(--blu); color: #fff; margin-top: 40px; padding: 30px 16px; display: grid; gap: 16px; justify-items: start; } .b .luci { display: none; } .b .sfida h2 { font: 800 33px/1.05 Anybody, sans-serif; font-stretch: 78%; margin: 0; } .b .sfida p { margin: 8px 0 0; font-size: 17px; line-height: 1.4; } .b #sfida-home-link { background: #fff; color: #1247d6; font-weight: 750; font-size: 18px; padding: 15px 22px; border-radius: 99px; text-decoration: none; }
+.b .sfida { background: #1d1f26; color: #fff; margin-top: 40px; padding: 30px 16px; display: grid; gap: 16px; justify-items: start; } .b .luci { display: none; } .b .sfida h2 { font: 800 33px/1.05 Anybody, sans-serif; font-stretch: 78%; margin: 0; } .b .sfida p { margin: 8px 0 0; font-size: 17px; line-height: 1.4; } .b #sfida-home-link { background: #fff; color: #1d1f26; font-weight: 750; font-size: 18px; padding: 15px 22px; border-radius: 99px; text-decoration: none; }
 #pista { list-style: none; margin: 12px 0 0; padding: 0; position: relative; }
 #pista li { position: absolute; inset: 0 0 auto; height: 38px; display: grid; grid-template-columns: 26px 112px 1fr 44px; align-items: center; transition: transform .3s cubic-bezier(.3, .8, .3, 1); }
 #pista .pos { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--text-secondary); font-size: 15px; } #pista .chi { font-stretch: 72%; font-weight: 650; font-size: 17px; white-space: nowrap; }
 #pista .barra { height: 24px; } #pista i { display: block; height: 100%; background: var(--c); transform-origin: 0 50%; transition: transform .3s linear; }
 #pista .pt { text-align: right; font-weight: 750; font-variant-numeric: tabular-nums; font-size: 17px; }
 #pista .sale .pos { color: var(--verde); } #pista .sale .pos::before { content: "▲"; font-size: 9px; position: absolute; transform: translate(14px, 4px); }
-#pista .vince .chi { background: #ffd000; color: #25282f; justify-self: start; padding: 2px 6px; margin-left: -6px; }
+#pista .vince .chi { background: var(--campo); color: #fff; justify-self: start; padding: 2px 6px; margin-left: -6px; }
 .regia { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 16px; } .regia strong { display: block; font: 800 25px/1.1 Anybody, sans-serif; font-stretch: 72%; } .regia span { color: var(--text-secondary); font-size: 15px; }
 #via { font: 700 16px Archivo; background: var(--text); color: var(--bg); border: 0; border-radius: 99px; padding: 14px 18px; flex: none; min-width: 172px; cursor: pointer; }
-#cursore { width: 100%; height: 44px; margin: 6px 0 0; accent-color: var(--blu); cursor: grab; }
-.legenda { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; font-size: 14px; color: var(--text-secondary); } .l-vince { background: #ffd000; color: #25282f; padding: 1px 6px; } .l-sale { color: var(--verde); } .l-sale::before { content: "▲ "; font-size: 10px; }
+#cursore { width: 100%; height: 44px; margin: 6px 0 0; accent-color: var(--accent); cursor: grab; }
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; font-size: 14px; color: var(--text-secondary); } .l-vince { background: var(--campo); color: #fff; padding: 1px 6px; } .l-sale { color: var(--verde); } .l-sale::before { content: "▲ "; font-size: 10px; }
 .b .gara { padding: 0 0 18px; } .gara h3 { font-size: 20px; font-weight: 750; } .gara a { text-decoration: none; } .gara p { margin: 2px 0 6px; color: var(--text-secondary); font-size: 15px; } .gara ol { list-style: none; margin: 0; padding: 0; } .gara li { display: grid; grid-template-columns: 30px 1fr auto; padding: 7px 0; font-size: 17px; } .gara .n { color: var(--text-secondary); } .gara .t { font-variant-numeric: tabular-nums; }
 #notizie { list-style: none; margin: 0; padding: 0; } #notizie li { padding: 0 0 18px; } #notizie a { font-weight: 650; font-size: 18px; line-height: 1.3; text-decoration: none; } #notizie span { display: block; font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
-.b .due { display: grid; gap: 34px; } .b main { padding-bottom: 44px; } .b :focus-visible { outline: 3px solid var(--blu); outline-offset: 3px; }
+.b .due { display: grid; gap: 34px; } .b main { padding-bottom: 44px; } .b :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 @media (min-width: 800px) { .b h1 { height: 170px; } #nome-gp { font-size: 156px; } .b .due, #campioni { grid-template-columns: 1fr 1fr; } #campioni img { width: 100%; margin: 0; height: 470px; } .c-f1 { margin-top: 0 !important; } #tracciato { height: 56vh; } .b .sfida { grid-template-columns: 1fr auto; align-items: center; padding: 34px max(16px, calc((100vw - 1088px) / 2)); } }
 @media (prefers-reduced-motion: reduce) { .b * { animation: none !important; transition: none !important; } }
-.b #top-social, .b #top-social a, .b #top-social .ts-testo { color: var(--su); }
-:root[data-theme="dark"] .b .site-header { background: var(--campo); border: 0; }
 .b .site-footer { margin-top: 0; }
 @media (min-width: 800px) { #campioni img { max-width: 100%; } }
 @media (min-width: 800px) { #pista li { grid-template-columns: 34px 150px 1fr 60px; } }

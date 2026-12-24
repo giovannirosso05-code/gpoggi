@@ -34,5 +34,5 @@ if (ras && q("#notizie")) q("#notizie").innerHTML = mischia(ras.articoli, 5).map
 // interruttore F1 / MotoGP
 export function interruttore(sel, fn) {
   const box = q(sel);
-  box.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; box.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); fn(b.dataset.s); });
+  box.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; box.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); box.closest("section").classList.toggle("moto", b.dataset.s === "moto"); fn(b.dataset.s); });
 }

@@ -1568,3 +1568,38 @@ html { scroll-behavior: smooth; }
   /* schede dei campioni affiancate su tablet: righe di altezza fissa, così il conto alla rovescia sta alla stessa quota */
   .hero2-lato.campione .hero2-fav, .hero2-lato.campione .pross-sess { min-height: 2.6em; line-height: 1.3; }
 }
+
+/* ============================================================
+   Grafica 2027 (dicembre 2026): rosso F1, blu MotoGP, fondo bianco, titolo della pagina su una fascia piena.
+   Sta in fondo perché ridefinisce i valori di partenza qui sopra.
+   ============================================================ */
+:root { --card: var(--bg-elevated); --line: var(--border); --muted: var(--text-secondary); --rosso: #d0121b; --blu-moto: #1247d6; --moto-blu: #1247d6; --accent: #d0121b; --accent-hover: #a50d15; --accent-soft: rgba(208, 18, 27, .08);
+  --bg: #fff; --bg-elevated: #fff; --bg-elevated-2: #f0f1f4; --border: #d8dbe2; --border-soft: #e6e8ed; --text: #1d1f26; --text-secondary: #4d515d; --text-muted: #6b707d; --row-hover: #f5f6f8;
+  --radius: 6px; --radius-sm: 4px; --shadow-card: 0 0 0 1px var(--border); --shadow-card-hover: 0 0 0 2px var(--accent); --header-bg: #fff;
+  --font-display: Archivo, "Arial Narrow", sans-serif; --font-body: Archivo, Inter, -apple-system, "Segoe UI", sans-serif; }
+:root[data-theme="dark"] { --rosso: #b50f17; --blu-moto: #0f3cb8; --moto-blu: #3a78e8; --accent: #ff5a60; --accent-hover: #ff8186; --accent-soft: rgba(255, 90, 96, .14);
+  --bg: #1d1f26; --bg-elevated: #262933; --bg-elevated-2: #30343f; --border: #3d424f; --border-soft: #323642; --text: #f3f4f6; --text-secondary: #c0c4ce; --text-muted: #9ea3b0; --row-hover: #2b2f3a; --header-bg: #1d1f26; }
+body { --fascia: var(--rosso); }
+body.serie-moto { --fascia: var(--blu-moto); --accent: #1247d6; --accent-hover: #0d36a6; }
+:root[data-theme="dark"] body.serie-moto { --accent: #6d9bff; --accent-hover: #95b6ff; }
+:root[data-theme="dark"] .site-header { background: var(--header-bg); border-bottom: 1px solid var(--border); }
+h1, h2, h3, h4, .section-title { text-transform: none; letter-spacing: 0; font-weight: 750; }
+.top-social { background: var(--fascia); transition: background .35s; } .top-social .ts-testo { color: #fff; text-transform: none; letter-spacing: 0; } .top-social a:hover { color: #fff; text-decoration: underline; }
+.section-title { font-size: 25px; } .section-title::before { display: none; }
+/* fascia con il titolo della pagina: esce dal contenitore fino ai bordi dello schermo */
+.container > .section-title:first-child, .container > div:first-child > .section-title:first-child, .container > main:first-child > h1:first-child, .container > main:first-child > .kicker:first-child, .container > main:first-child > .kicker:first-child + h1, .container > .prosa:first-child > h1:first-child, #titolo-redazione[hidden] + #redazione + .section-title, #stat-box > .kicker:first-child + h1, #pagella-box > .kicker:first-child + h1, .container > div:first-child > .kicker:first-child + .section-title {
+  background: var(--fascia); color: #fff; box-shadow: 0 0 0 100vmax var(--fascia); clip-path: inset(-1px -100vmax); margin: 0 0 24px !important; padding: 20px 0 24px; border-radius: 0;
+  font: 800 clamp(36px, 10vw, 68px)/1.02 Anybody, Archivo, sans-serif; font-stretch: 82%; letter-spacing: -.01em; max-width: none; overflow-wrap: break-word; }
+.container > main:first-child > h1, .container > main:first-child > .kicker:first-child + h1, .container > .prosa:first-child > h1:first-child { font-size: clamp(30px, 8vw, 54px); }
+.container > main:first-child > .kicker:first-child, .container > div:first-child > .kicker:first-child:has(+ h1), .container > div:first-child > .kicker:first-child:has(+ .section-title) { display: block; background: var(--fascia); color: #fff; box-shadow: 0 0 0 100vmax var(--fascia); clip-path: inset(-1px -100vmax); border-radius: 0; font: 600 16px/1.3 Archivo, sans-serif; text-transform: none; letter-spacing: 0; margin: 0 !important; padding: 20px 0 0; }
+.container > main:first-child > .kicker:first-child + h1 { padding-top: 6px; }
+.section-title .count { color: inherit; opacity: .8; font-weight: 500; }
+/* prossima gara con il tracciato (pagine Formula 1 e MotoGP d'inverno) */
+.hero2-lato.con-pista { background: #1d1f26; border: 0; } .hero2-lato.con-pista svg { position: absolute; inset: 14px 14px 84px; width: calc(100% - 28px); height: calc(100% - 98px); }
+.hero2-lato.con-pista .pross-gp { text-transform: none !important; font: 800 30px/1.1 Anybody, Archivo, sans-serif !important; font-stretch: 82%; height: auto !important; } .hero2-lato.con-pista .pross-sess { font-size: 16px !important; height: auto !important; }
+.hero2-lato.con-pista path { fill: none; stroke: var(--fascia); stroke-width: 34; stroke-linejoin: round; } .hero2-lato.con-pista .bordo { stroke: #fff; stroke-width: 52; }
+.pilot-card .name, .card-pilota .nome, .driver-card h3, .driver-card .name, .event-name, .gare-sottotitolo { text-transform: none !important; letter-spacing: 0 !important; }
+.gioco-card b, .moto-home-gp, .pe-card h3, .soc-nome, .cons-titolo, .quiz-pilota b, .agenda-dettaglio h3, .dlg-sessioni h3, .social-dopo h3 { text-transform: none !important; letter-spacing: 0 !important; }
+.prosa { margin: 0 auto 36px; padding: 0; background: none; box-shadow: none; border-radius: 0; max-width: none; } .prosa > :not(h1) { max-width: 68ch; }
+.pos-badge { color: #1d1f26; background: #fff; }
+.section-title .live-dot { background: #fff; }

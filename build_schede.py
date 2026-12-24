@@ -174,9 +174,12 @@ def main():
                 if r.get("nome"):
                     vecchi[r["nome"]] = 1
     nomi += list(vecchi)
+    # i totali di carriera cambiano a ogni gara: la chiave contiene quante ne sono state corse, così non restano fermi a metà stagione
+    corse = len(list((DATA / "gare").glob("*.json")))
+    prima = json.loads((DATA / "schede.json").read_text()) if (DATA / "schede.json").exists() else {}
     for p in roster:
         if p.get("nome"):
-            f1 = passo(f"f1:{p['numero']}", jolpica_pilota, p)
+            f1 = passo(f"f1:{p['numero']}:{anno}:{corse}", jolpica_pilota, p) or prima.get(f"f1:{p['numero']}")
             if f1:
                 out[f"f1:{p['numero']}"] = f1
     for i, p in moto.items():

@@ -1,3 +1,4 @@
+import { riquadroPista } from "./prossima-pista.js";
 import { renderHeader, renderFooter, fetchJSON, esc, img, credito, intervalloWeekend, formattaDataOra, punti, stemma, mischia, erroreCaricamento, nomeGp } from "./common.js";
 import { montaPronostico, colonnaF1 } from "./prono.js";
 
@@ -43,7 +44,7 @@ try {
     const t = el.querySelector(".pross-timer");
     const tick = () => { const d = new Date(s.inizio) - Date.now(); t.textContent = d > 0 ? conto(d) : "In corso"; };
     tick(); setInterval(tick, 1000);
-  } else el.innerHTML = `<span class="cd-sigla">F1</span><span class="hero2-kicker">Stagione conclusa</span>`;
+  } else await riquadroPista(el, "f1");
 
   if (prono && prono.f1) {
     montaPronostico(document.getElementById("prono-griglia"), [colonnaF1(prono, roster)]);

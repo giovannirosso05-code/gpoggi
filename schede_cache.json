@@ -11698,5 +11698,255 @@
   ]
  },
  "wikistat:3aee0e36-f53b-476f-ac70-b6eab2eabf30": null,
- "nome:Beñat Fernandez": null
+ "nome:Beñat Fernandez": null,
+ "f1:12:2026:23": {
+  "nascita": "2006-08-25",
+  "nazionalita": "Italian",
+  "titoli": null,
+  "gare": 47,
+  "vittorie": 10,
+  "podi": 21,
+  "pole": 11,
+  "giri_veloci": 12
+ },
+ "f1:3:2026:23": {
+  "nascita": "1997-09-30",
+  "nazionalita": "Dutch",
+  "titoli": 4,
+  "gare": 256,
+  "vittorie": 76,
+  "podi": 141,
+  "pole": 68,
+  "giri_veloci": 39
+ },
+ "f1:63:2026:23": {
+  "nascita": "1998-02-15",
+  "nazionalita": "British",
+  "titoli": 0,
+  "gare": 175,
+  "vittorie": 8,
+  "podi": 33,
+  "pole": 21,
+  "giri_veloci": 13
+ },
+ "f1:1:2026:23": {
+  "nascita": "1999-11-13",
+  "nazionalita": "British",
+  "titoli": 1,
+  "gare": 175,
+  "vittorie": 14,
+  "podi": 51,
+  "pole": 36,
+  "giri_veloci": 20
+ },
+ "f1:44:2026:23": {
+  "nascita": "1985-01-07",
+  "nazionalita": "British",
+  "titoli": 7,
+  "gare": 403,
+  "vittorie": 106,
+  "podi": 209,
+  "pole": 120,
+  "giri_veloci": 70
+ },
+ "f1:16:2026:23": {
+  "nascita": "1997-10-16",
+  "nazionalita": "Monegasque",
+  "titoli": 0,
+  "gare": 196,
+  "vittorie": 9,
+  "podi": 56,
+  "pole": 35,
+  "giri_veloci": 15
+ },
+ "f1:81:2026:23": {
+  "nascita": "2001-04-06",
+  "nazionalita": "Australian",
+  "titoli": 0,
+  "gare": 93,
+  "vittorie": 9,
+  "podi": 31,
+  "pole": 15,
+  "giri_veloci": 9
+ },
+ "f1:6:2026:23": {
+  "nascita": "2004-09-28",
+  "nazionalita": "French",
+  "titoli": 0,
+  "gare": 44,
+  "vittorie": 0,
+  "podi": 4,
+  "pole": 4,
+  "giri_veloci": 0
+ },
+ "f1:30:2026:23": {
+  "nascita": "2002-02-11",
+  "nazionalita": "New Zealander",
+  "titoli": 0,
+  "gare": 58,
+  "vittorie": 0,
+  "podi": 0,
+  "pole": 0,
+  "giri_veloci": 1
+ },
+ "f1:10:2026:23": {
+  "nascita": "1996-02-07",
+  "nazionalita": "French",
+  "titoli": 0,
+  "gare": 201,
+  "vittorie": 1,
+  "podi": 5,
+  "pole": 1,
+  "giri_veloci": 3
+ },
+ "f1:41:2026:23": {
+  "nascita": "2007-08-08",
+  "nazionalita": "British",
+  "titoli": null,
+  "gare": 23,
+  "vittorie": 0,
+  "podi": 0,
+  "pole": 0,
+  "giri_veloci": 0
+ },
+ "f1:43:2026:23": {
+  "nascita": "2003-05-27",
+  "nazionalita": "Argentine",
+  "titoli": 0,
+  "gare": 50,
+  "vittorie": 0,
+  "podi": 0,
+  "pole": 0,
+  "giri_veloci": 0
+ },
+ "f1:87:2026:23": {
+  "nascita": "2005-05-08",
+  "nazionalita": "British",
+  "titoli": 0,
+  "gare": 50,
+  "vittorie": 0,
+  "podi": 0,
+  "pole": 0,
+  "giri_veloci": 0
+ },
+ "f1:5:2026:23": {
+  "nascita": "2004-10-14",
+  "nazionalita": "Brazilian",
+  "titoli": 0,
+  "gare": 47,
+  "vittorie": 0,
+  "podi": 0,
+  "pole": 0,
+  "giri_veloci": 0
+ },
+ "f1:27:2026:23": {
+  "nascita": "1987-08-19",
+  "nazionalita": "German",
+  "titoli": 0,
+  "gare": 277,
+  "vittorie": 0,
+  "podi": 1,
+  "pole": 1,
+  "giri_veloci": 2
+ },
+ "f1:55:2026:23": {
+  "nascita": "1994-09-01",
+  "nazionalita": "Spanish",
+  "titoli": 0,
+  "gare": 255,
+  "vittorie": 4,
+  "podi": 29,
+  "pole": 11,
+  "giri_veloci": 4
+ },
+ "f1:31:2026:23": {
+  "nascita": "1996-09-17",
+  "nazionalita": "French",
+  "titoli": 0,
+  "gare": 198,
+  "vittorie": 1,
+  "podi": 4,
+  "pole": 0,
+  "giri_veloci": 1
+ },
+ "f1:14:2026:23": {
+  "nascita": "1981-07-29",
+  "nazionalita": "Spanish",
+  "titoli": 2,
+  "gare": 451,
+  "vittorie": 32,
+  "podi": 106,
+  "pole": 23,
+  "giri_veloci": 25
+ },
+ "f1:23:2026:23": {
+  "nascita": "1996-03-23",
+  "nazionalita": "Thai",
+  "titoli": 0,
+  "gare": 152,
+  "vittorie": 0,
+  "podi": 2,
+  "pole": 1,
+  "giri_veloci": 1
+ },
+ "f1:22:2026:23": {
+  "nascita": "2000-05-11",
+  "nazionalita": "Japanese",
+  "titoli": 0,
+  "gare": 117,
+  "vittorie": 0,
+  "podi": 0,
+  "pole": 1,
+  "giri_veloci": 1
+ },
+ "f1:50:2026:23": {
+  "nascita": "1994-03-07",
+  "nazionalita": "Japanese",
+  "titoli": null,
+  "gare": 1,
+  "vittorie": 0,
+  "podi": 0,
+  "pole": 0,
+  "giri_veloci": 0
+ },
+ "f1:18:2026:23": {
+  "nascita": "1998-10-29",
+  "nazionalita": "Canadian",
+  "titoli": 0,
+  "gare": 214,
+  "vittorie": 0,
+  "podi": 3,
+  "pole": 1,
+  "giri_veloci": 0
+ },
+ "f1:77:2026:23": {
+  "nascita": "1989-08-28",
+  "nazionalita": "Finnish",
+  "titoli": 0,
+  "gare": 270,
+  "vittorie": 10,
+  "podi": 67,
+  "pole": 19,
+  "giri_veloci": 19
+ },
+ "f1:11:2026:23": {
+  "nascita": "1990-01-26",
+  "nazionalita": "Mexican",
+  "titoli": 0,
+  "gare": 306,
+  "vittorie": 6,
+  "podi": 39,
+  "pole": 4,
+  "giri_veloci": 12
+ },
+ "f1:51:2026:23": {
+  "nascita": "2005-05-05",
+  "nazionalita": "Brazilian",
+  "titoli": null,
+  "gare": 4,
+  "vittorie": 0,
+  "podi": 0,
+  "pole": 0,
+  "giri_veloci": 0
+ }
 }

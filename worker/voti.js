@@ -1,4 +1,4 @@
-// Votazioni del pronostico: Cloudflare Worker + KV (gratuito). Non è ancora attivo: finché non lo pubblichi i voti restano nel browser.
+// Votazioni, pronostico, stelle e consigli del sito: Cloudflare Worker + KV (gratuito). Dopo ogni modifica va ripubblicato a mano su Cloudflare (Edit code → incolla → Deploy).
 //
 // Come attivarlo:
 //   1. Cloudflare → Workers & Pages → Create → Worker, incolla questo file.
@@ -8,8 +8,10 @@
 // GET  ?gp=<chiave>              -> { voti: { "Nome Pilota": 12, ... } }
 // POST { gp, scelta }            -> registra il voto e restituisce lo stesso conteggio.
 // Un voto per indirizzo IP (conservato solo come impronta, per 7 giorni) e per gara: limite contro i voti ripetuti, non una garanzia.
-const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type" };
-const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { "Content-Type": "application/json", ...CORS } });
+// Solo il sito può leggere le risposte dal browser (prima: qualunque sito). Le chiamate dirette senza browser non hanno Origin e restano possibili.
+const ORIGINI = ["https://gpoggi.it", "https://www.gpoggi.it"];
+let CORS = { "Access-Control-Allow-Origin": ORIGINI[0], "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Vary": "Origin" };
+const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { "Content-Type": "application/json", "X-Content-Type-Options": "nosniff", "Cache-Control": "no-store", ...CORS } });
 const impronta = async (t) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)))].slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
 
 // Ora di partenza delle gare (file del sito, aggiornato a ogni giro dei dati): serve a chiudere i voti e a tenere nascosto il podio scelto fino al via.
@@ -45,7 +47,11 @@ async function idDa(nick, codice) {
 
 export default {
   async fetch(req, env) {
+    const origine = req.headers.get("Origin") || "";
+    CORS = { ...CORS, "Access-Control-Allow-Origin": ORIGINI.includes(origine) ? origine : ORIGINI[0] };
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
+    // da un altro sito niente scritture (i browser mandano sempre Origin con i POST)
+    if (req.method === "POST" && origine && !ORIGINI.includes(origine)) return json({ errore: "origine non consentita" }, 403);
     const url = new URL(req.url);
     // dice solo se la chiave admin è impostata (mai il valore): serve a capire perché il pannello non entra
     if (req.method === "GET" && url.pathname === "/admin-stato") return json({ chiave_impostata: !!String(env.ADMIN_KEY || "").trim() });
@@ -183,6 +189,31 @@ export default {
       await env.VOTI.delete(`mailacc:${await impronta(em)}`);
       return json({ ok: true, email: em });
     }
+    if (req.method === "GET" && url.pathname === "/cancella") {
+      // Solo per chi gestisce il sito: cancella TUTTI i dati di un giocatore del pronostico (pronostici, nickname, email), per le richieste di cancellazione arrivate per email.
+      // Uso: /cancella?k=CHIAVE&nick=NICKNAME&conferma=si  (senza conferma=si mostra soltanto cosa verrebbe cancellato)
+      if (!chiaveOk(url, env)) return new Response("non trovato", { status: 404 });
+      const cerca = (url.searchParams.get("nick") || "").trim().toLowerCase();
+      if (!cerca) return json({ errore: "manca il nickname" }, 400);
+      const ids = new Set(), chiavi = [];
+      let cursor;
+      for (let i = 0; i < 10; i++) {
+        const r = await env.VOTI.list({ prefix: "pron:", cursor, limit: 1000 });
+        for (const k of r.keys) if (k.metadata && String(k.metadata.nick).toLowerCase() === cerca) { chiavi.push(k.name); ids.add(k.name.split(":")[2]); }
+        if (r.list_complete) break;
+        cursor = r.cursor;
+      }
+      for (const k of chiavi) chiavi.push(`nick:${k.split(":")[1]}:${cerca}`);
+      for (const id of ids) {
+        const em = await env.VOTI.get(`mail:${id}`);
+        chiavi.push(`mail:${id}`);
+        if (em) chiavi.push(`mailacc:${await impronta(em)}`);
+      }
+      const uniche = [...new Set(chiavi)];
+      if (url.searchParams.get("conferma") !== "si") return json({ nickname: cerca, da_cancellare: uniche.length, nota: "aggiungi &conferma=si per cancellare" });
+      for (const k of uniche) await env.VOTI.delete(k);
+      return json({ nickname: cerca, cancellate: uniche.length });
+    }
     if (req.method === "GET" && url.pathname === "/valutazione") {
       // Voto medio del sito (da 1 a 5 stelle): { media, voti }
       const a = JSON.parse((await env.VOTI.get("valutazione:totale")) || "{}");
@@ -205,6 +236,8 @@ export default {
     // Callback di Telegram: vota_<url_encoded>
     const body = await req.json().catch(() => ({}));
     if (body.callback_query && body.callback_query.data && body.callback_query.data.startsWith("vota_")) {
+      // se è impostato il segreto del webhook, i voti delle notizie si accettano solo da Telegram
+      if (env.WEBHOOK_SECRET && req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return json({ errore: "non autorizzato" }, 401);
       const voti_url = decodeURIComponent(body.callback_query.data.slice(5));
       const chiave = `voti:${voti_url}`;
       let count = parseInt(await env.VOTI.get(chiave) || "0") + 1;
@@ -294,7 +327,7 @@ export default {
       return json({ ok: true });
     }
     const { gp, scelta } = body;
-    if (typeof gp !== "string" || typeof scelta !== "string" || !gp || !scelta || gp.length > 80 || scelta.length > 60) return json({ errore: "dati non validi" }, 400);
+    if (typeof gp !== "string" || typeof scelta !== "string" || !gp || !scelta || gp.length > 80 || scelta.length > 60 || !/^[\p{L}\p{N} .'_:-]+$/u.test(gp + scelta)) return json({ errore: "dati non validi" }, 400);
     const chiaveIp = `ip:${gp}:${await impronta(req.headers.get("CF-Connecting-IP") || "")}`;
     const conteggio = JSON.parse((await env.VOTI.get("conteggio:" + gp)) || "{}");
     if (!(await env.VOTI.get(chiaveIp))) {

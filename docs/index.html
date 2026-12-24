@@ -26,69 +26,41 @@
 <!-- Statistiche senza cookie, Plausible -->
 <script async src="https://plausible.io/js/pa-ZWqatc_5BB5FuQLCJYeLj.js"></script>
 <script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init()</script>
+<link rel="stylesheet" href="css/home.css?v=1">
 </head>
-<body>
-
+<body class="b">
 <header id="site-header" class="site-header"></header>
-
-<div class="container">
-  <section class="ris-hero" id="ris-hero" hidden aria-label="Ultimi risultati"></section>
-
-  <section class="hero2" id="pross" aria-label="Prossimo Gran Premio">
-    <a class="hero2-lato f1" id="pross-f1" href="gare.html"><span class="cd-sigla">F1</span><span class="muted">Caricamento…</span></a>
-    <a class="hero2-lato moto" id="pross-moto" href="motogp.html"><span class="cd-sigla moto">MotoGP</span><span class="muted">Caricamento…</span></a>
-  </section>
-
-  <section class="blocco sfida-home" id="sfida-home" aria-label="Sfida del giorno">
-    <span class="sfida-bandiera" aria-hidden="true"></span>
-    <div class="sfida-home-testo">
-      <div class="sfida-home-riga"><span class="kicker" id="sfida-home-kicker">Sfida del giorno</span><span class="sfida-nuova" id="sfida-home-nuova">Nuova oggi</span></div>
-      <div class="sfida-home-titolo">Quante risposte giuste fai?</div>
-      <p id="sfida-home-nota">5 domande ogni giorno per vedere il tuo livello. Gratis, poi sfida un amico su WhatsApp.</p>
-    </div>
-    <a class="quiz-avanti" id="sfida-home-link" href="giochi.html?sfida=1">Gioca ora →</a>
-  </section>
-
-  <section class="prono blocco" id="prono" hidden>
-    <div class="section-title">Chi vince? Il pronostico</div>
-    <div class="prono-griglia" id="prono-griglia"></div>
-    <p class="muted prono-nota" id="prono-nota"></p>
-  </section>
-
-  <div class="home-layout">
-    <div class="home-sezioni">
-      <section class="blocco">
-        <div class="section-title" id="ultima-titolo" style="margin-top:0">Ultima gara</div>
-        <div class="ultime-gare" id="ultime-gare"></div>
-      </section>
-      <section class="blocco">
-        <div class="section-title">Classifica piloti</div>
-        <div class="category-pills" id="home-serie" style="margin-bottom:10px"><button class="pill active" data-s="f1">Formula 1</button><button class="pill" data-s="motogp">MotoGP</button></div>
-        <p id="riassunto-nota" class="muted" style="font-size:13px;margin:0 0 12px"></p>
-        <div id="top-classifica"></div>
-        <a class="evento-widget-tutti" id="home-tutte" href="classifiche.html" style="display:block;margin-top:10px">Classifiche complete →</a>
-      </section>
-      <a class="vai-piloti" href="piloti.html"><div>Tutti i piloti<br><span>F1, MotoGP, Moto2, Moto3, F2 e F3: foto, team e punti</span></div><b>Vedi i piloti →</b></a>
-    </div>
-
-    <aside class="home-aside">
-      <div class="evento-widget">
-        <div class="evento-widget-titolo" id="prossimi-titolo">Prossimi weekend</div>
-        <div id="prossimi-mini"></div>
-        <a class="evento-widget-tutti" href="calendario.html">Tutto il calendario →</a>
-      </div>
-      <div class="evento-widget">
-        <div class="evento-widget-titolo">Ultime notizie</div>
-        <div id="ultime-notizie"></div>
-        <a class="evento-widget-tutti" href="notizie.html">Tutte le notizie →</a>
-      </div>
-    </aside>
+<main>
+<section class="pista">
+  <div class="dentro">
+  <div class="serie" id="serie-b"><button type="button" data-s="f1" aria-pressed="true">Formula 1</button><button type="button" data-s="moto" aria-pressed="false">MotoGP</button></div>
+  <h1><span id="nome-gp">Bahrain</span></h1>
+  <p class="tra"><strong><span id="tra"></span> giorni</strong><span id="quando">12-14 marzo</span></p>
+  <svg id="tracciato" role="img" viewBox="0 0 1000 1000"><path class="cordolo-b"/><path class="cordolo-r"/><path id="asfalto" class="asfalto" pathLength="1000"/><circle id="auto" r="17"/></svg>
+  <p id="dove"></p>
+  <div id="passi"><button type="button" id="indietro" aria-label="Gara precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg><span id="indietro-nome"></span></button><button type="button" id="avanti" aria-label="Gara successiva"><span id="avanti-nome"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div>
   </div>
-</div>
-
+</section>
+<section class="riga"><div id="campioni"></div></section>
+<section class="sfida">
+  <div class="luci" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div><h2 id="sfida-home-kicker">Sfida del giorno</h2><p id="sfida-home-nota">Cinque domande nuove ogni giorno. Poi sfida un amico su WhatsApp.</p></div>
+  <a id="sfida-home-link" href="giochi.html?sfida=1">Gioca le 5 domande</a>
+</section>
+<section class="riga"><h2>Rivedi il Mondiale 2026</h2>
+  <div class="serie" id="serie-t"><button type="button" data-s="f1" aria-pressed="true">Formula 1</button><button type="button" data-s="moto" aria-pressed="false">MotoGP</button></div>
+  <ol id="pista"></ol>
+  <div class="regia"><div><strong id="gara-nome">Abu Dhabi</strong><span id="gara-vince"></span></div><button type="button" id="via">Rivedi la stagione</button></div>
+  <input type="range" id="cursore" min="0" max="22" value="22" aria-label="Scegli la gara del 2026">
+  <p class="legenda"><span class="l-vince">Ha vinto la gara</span><span class="l-sale">Ha guadagnato posizioni</span></p>
+  <a class="altro" href="classifiche.html">Apri la classifica completa</a></section>
+<section class="riga due"><div><h2>Le ultime gare del 2026</h2><div id="ultime"></div></div>
+<div><h2>Notizie</h2><ul id="notizie"></ul><a class="altro" href="notizie.html">Leggi tutte le notizie</a></div></section>
+<section class="riga"><h2><a href="piloti.html">Trova un pilota</a></h2><p>F1, MotoGP, Moto2, Moto3, F2 e F3: foto, team e punti di ognuno.</p></section>
+<p class="crediti-piste">Tracciati F1: <a href="https://github.com/bacinger/f1-circuits" target="_blank" rel="noopener">f1-circuits</a> di Tomislav Bacinger, licenza MIT. Buriram: ricalcato dalla <a href="https://commons.wikimedia.org/wiki/File:Buriram_circuit_map.svg" target="_blank" rel="noopener">mappa di Gpmat</a>, CC BY-SA 3.0.</p>
+</main>
 <footer id="site-footer" class="site-footer"></footer>
-
-<script type="module" src="js/home.js?v=83"></script>
+<script type="module" src="js/home-pista.js?v=1"></script>
 <script type="module" src="js/sfida-home.js?v=3"></script>
 </body>
 </html>

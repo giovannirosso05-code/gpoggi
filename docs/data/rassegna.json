@@ -1,6 +1,90 @@
 {
- "generato_il": "2026-12-25T04:12:34+00:00",
+ "generato_il": "2026-12-25T12:04:59+00:00",
  "articoli": [
+  {
+   "titolo": "F1 | Racing Bulls: Lindblad spiega in cosa Lawson lo abbia aiutato a migliorare",
+   "estratto": "Racing Bulls ha ottenuto quest'anno il miglior risultato della sua storia nel Mondiale Costruttori di Formula 1. Il quinto posto non è arrivato per caso, ma grazie a una precisa strategia tecnica…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/f1-racing-bulls-lindblad-spiega-in-cosa-lawson-lo-abbia-aiutato-a-migliorare/10882042/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-25T11:00:03+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 18.7,
+   "testate": 2
+  },
+  {
+   "titolo": "Lawson e il 5° posto della Racing Bulls: “Ciò che mi ha colpito di più del team è stata la costanza”",
+   "estratto": "Il neozelandese ha rimarcato il punto di forza del team faentino, che in questa stagione ha chiuso con un risultato record nel mondiale Costruttori",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/lawson-5-posto-racing-bulls-cio-che-mi-ha-colpito-di-piu-e-stata-costanza",
+   "pubblicato": "2026-12-25T11:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 18.7,
+   "testate": 2
+  },
+  {
+   "titolo": "MotoGP | 13 Campioni e 24 titoli Mondiali: ecco tutti gli iridati della griglia definitiva per il 2027",
+   "estratto": "Confermato l’ingaggio di Manu González da parte del Trackhouse Racing, sono 22 i piloti che comporranno la griglia di partenza della stagione 2027 di MotoGP, totalizzando ad oggi 24 titoli mondiali…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-13-campioni-e-24-titoli-mondiali-ecco-tutti-gli-iridati-della-griglia-definitiva-per-il-2027/10884876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-25T09:30:03+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.4,
+   "testate": 1
+  },
+  {
+   "titolo": "Oscar 2026, Federica Brignone e Kimi Antonelli sono gli sportivi dell’anno per OA Sport! La classifica completa e l’albo d’oro",
+   "estratto": "Il 2026 è stato un anno ricco di successi per lo sport italiano, caratterizzato da eccellenti risultati e da momenti di rilevante impatto agonistico. Nel corso degli ultimi dodici mesi non sono…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2026/12/oscar-2026-federica-brignone-e-kimi-antonelli-sono-gli-sportivi-dellanno-per-oa-sport-la-classifica-completa-e-lalbo-doro/",
+   "pubblicato": "2026-12-25T07:55:23+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 9.0,
+   "testate": 2
+  },
+  {
+   "titolo": "Ferrari: le tappe dello sviluppo 2026",
+   "estratto": "Dai test in Bahrain fino ad Abu Dhabi, la Ferrari SF-26 è cambiata non poco durante l’anno: ecco i principali aggiornamenti realizzati a Maranello",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/ferrari-tappe-sviluppo-2026",
+   "pubblicato": "2026-12-25T07:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 10.7,
+   "testate": 1
+  },
+  {
+   "titolo": "Retroscena Verstappen: “Ad Abu Dhabi 2021 ebbi un crampo fortissimo all’ultimo giro”",
+   "estratto": "L'olandese ha rivelato i problemi che dovette affrontare durante l'epica ultima tornata di gara nella quale conquistò il suo primo titolo",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/retroscena-verstappen-ad-abu-dhabi-2021-ebbi-un-crampo-fortissimo-allultimo-giro",
+   "pubblicato": "2026-12-25T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.7,
+   "testate": 1
+  },
+  {
+   "titolo": "Rosberg: “Hamilton il più grande, ma non è più quello di 10 anni fa. E questo regolamento lo ha aiutato”",
+   "estratto": "Lo storico ex rivale dell'inglese ai tempi della Mercedes ha analizzato la stagione del sette volte iridato e il suo confronto con Charles Leclerc",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/rosberg-hamilton-il-piu-grande-ma-non-e-piu-quello-di-10-anni-fa-e-questo-regolamento-lo-ha-aiutato",
+   "pubblicato": "2026-12-25T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.7,
+   "testate": 1
+  },
   {
    "titolo": "F1, la prossima sfida di Kimi Antonelli: dimostrare di poter battere Verstappen in uno spalla a spalla di lungo periodo",
    "estratto": "Quando si archivia un Mondiale vinto con oltre cento punti di vantaggio, la tentazione più naturale è quella di derubricare l’intera stagione a un monologo privo di reali insidie. In realtà, chi…",
@@ -10,7 +94,7 @@
    "pubblicato": "2026-12-24T17:49:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.4,
+   "punteggio": 3.4,
    "testate": 1
   },
   {
@@ -22,7 +106,7 @@
    "pubblicato": "2026-12-24T17:48:32+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.4,
+   "punteggio": 3.4,
    "testate": 1
   },
   {
@@ -34,7 +118,7 @@
    "pubblicato": "2026-12-24T17:28:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.7,
+   "punteggio": -4.7,
    "testate": 1
   },
   {
@@ -46,7 +130,7 @@
    "pubblicato": "2026-12-24T16:37:36+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 20.1,
+   "punteggio": 18.1,
    "testate": 2
   },
   {
@@ -58,7 +142,7 @@
    "pubblicato": "2026-12-24T16:19:42+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.0,
+   "punteggio": 0.1,
    "testate": 1
   },
   {
@@ -70,7 +154,7 @@
    "pubblicato": "2026-12-24T15:02:37+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 6.7,
+   "punteggio": 4.7,
    "testate": 2
   },
   {
@@ -82,7 +166,7 @@
    "pubblicato": "2026-12-24T13:41:31+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 19.4,
+   "punteggio": 17.4,
    "testate": 2
   },
   {
@@ -94,7 +178,7 @@
    "pubblicato": "2026-12-24T13:00:09+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.2,
+   "punteggio": 2.2,
    "testate": 1
   },
   {
@@ -106,7 +190,7 @@
    "pubblicato": "2026-12-24T11:42:24+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.9,
+   "punteggio": -1.1,
    "testate": 1
   },
   {
@@ -118,7 +202,7 @@
    "pubblicato": "2026-12-24T10:48:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.4,
+   "punteggio": -6.3,
    "testate": 1
   },
   {
@@ -130,31 +214,7 @@
    "pubblicato": "2026-12-24T08:20:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.0,
-   "testate": 1
-  },
-  {
-   "titolo": "Steiner: “Vasseur pentito di aver portato Hamilton a Maranello. Pensava fosse il suo Schumacher, invece…”",
-   "estratto": "Secondo l'ex team principal della Haas il manager francese non avrebbe ottenuto da Lewis quello che si aspettava",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/steiner-vasseur-pentito-di-aver-portato-hamilton-a-maranello-pensava-fosse-il-suo-schumacher-invece",
-   "pubblicato": "2026-12-24T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 9.7,
-   "testate": 2
-  },
-  {
-   "titolo": "Antonelli campione grazie ai primi sei GP: da Barcellona in poi nessuno ha fatto meglio di Verstappen",
-   "estratto": "Dal settimo round in poi l'olandese ha raccolto 12 punti in più del vincitore del Mondiale; il filotto di successi a inizio anno è stato decisivo",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/antonelli-campione-grazie-ai-primi-sei-gp-da-barcellona-in-poi-nessuno-ha-fatto-meglio-di-verstappen",
-   "pubblicato": "2026-12-24T07:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 2.7,
+   "punteggio": 6.1,
    "testate": 1
   },
   {
@@ -166,8 +226,32 @@
    "pubblicato": "2026-12-24T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 17.7,
+   "punteggio": 15.7,
    "testate": 2
+  },
+  {
+   "titolo": "Steiner: “Vasseur pentito di aver portato Hamilton a Maranello. Pensava fosse il suo Schumacher, invece…”",
+   "estratto": "Secondo l'ex team principal della Haas il manager francese non avrebbe ottenuto da Lewis quello che si aspettava",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/steiner-vasseur-pentito-di-aver-portato-hamilton-a-maranello-pensava-fosse-il-suo-schumacher-invece",
+   "pubblicato": "2026-12-24T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.7,
+   "testate": 2
+  },
+  {
+   "titolo": "Antonelli campione grazie ai primi sei GP: da Barcellona in poi nessuno ha fatto meglio di Verstappen",
+   "estratto": "Dal settimo round in poi l'olandese ha raccolto 12 punti in più del vincitore del Mondiale; il filotto di successi a inizio anno è stato decisivo",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/antonelli-campione-grazie-ai-primi-sei-gp-da-barcellona-in-poi-nessuno-ha-fatto-meglio-di-verstappen",
+   "pubblicato": "2026-12-24T07:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 0.7,
+   "testate": 1
   },
   {
    "titolo": "Scheckter non ha dubbi sul caos Ferrari: “Licenzierei Leclerc per quanto fatto in pista”",
@@ -178,7 +262,7 @@
    "pubblicato": "2026-12-23T22:01:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 15.5,
+   "punteggio": 13.5,
    "testate": 2
   },
   {
@@ -190,7 +274,7 @@
    "pubblicato": "2026-12-23T20:18:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 12.0,
+   "punteggio": 10.1,
    "testate": 3
   },
   {
@@ -202,7 +286,7 @@
    "pubblicato": "2026-12-23T17:32:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 14.3,
+   "punteggio": 12.4,
    "testate": 2
   },
   {
@@ -214,7 +298,7 @@
    "pubblicato": "2026-12-23T17:29:46+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.3,
+   "punteggio": 2.4,
    "testate": 1
   },
   {
@@ -226,7 +310,7 @@
    "pubblicato": "2026-12-23T17:00:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.8,
+   "punteggio": -10.8,
    "testate": 1
   },
   {
@@ -238,7 +322,7 @@
    "pubblicato": "2026-12-23T16:33:37+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.9,
+   "punteggio": -10.9,
    "testate": 1
   },
   {
@@ -250,7 +334,7 @@
    "pubblicato": "2026-12-23T16:10:07+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.0,
+   "punteggio": 4.0,
    "testate": 2
   },
   {
@@ -262,7 +346,7 @@
    "pubblicato": "2026-12-23T16:07:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 19.0,
+   "punteggio": 17.0,
    "testate": 3
   },
   {
@@ -274,7 +358,7 @@
    "pubblicato": "2026-12-23T16:00:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.9,
+   "punteggio": 7.0,
    "testate": 2
   },
   {
@@ -286,7 +370,7 @@
    "pubblicato": "2026-12-23T15:36:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 10.8,
+   "punteggio": 8.9,
    "testate": 3
   },
   {
@@ -298,7 +382,7 @@
    "pubblicato": "2026-12-23T14:00:37+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.5,
+   "punteggio": -6.5,
    "testate": 1
   },
   {
@@ -310,7 +394,7 @@
    "pubblicato": "2026-12-23T13:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 23.3,
+   "punteggio": 21.4,
    "testate": 3
   },
   {
@@ -322,7 +406,7 @@
    "pubblicato": "2026-12-23T12:01:52+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.0,
+   "punteggio": 3.0,
    "testate": 2
   },
   {
@@ -334,7 +418,7 @@
    "pubblicato": "2026-12-23T10:23:34+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.5,
+   "punteggio": 0.6,
    "testate": 1
   },
   {
@@ -346,7 +430,7 @@
    "pubblicato": "2026-12-23T10:15:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.5,
+   "punteggio": 0.5,
    "testate": 1
   },
   {
@@ -358,7 +442,7 @@
    "pubblicato": "2026-12-23T10:06:16+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -14.5,
+   "punteggio": -16.5,
    "testate": 1
   },
   {
@@ -370,8 +454,8 @@
    "pubblicato": "2026-12-23T09:29:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 17.3,
-   "testate": 3
+   "punteggio": 5.4,
+   "testate": 2
   },
   {
    "titolo": "Ferrari, torna in voga Horner: la situazione e quali sono gli altri nomi",
@@ -382,7 +466,7 @@
    "pubblicato": "2026-12-23T09:18:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.7,
+   "punteggio": -4.7,
    "testate": 1
   },
   {
@@ -394,7 +478,7 @@
    "pubblicato": "2026-12-23T09:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.2,
+   "punteggio": 2.2,
    "testate": 2
   },
   {
@@ -406,7 +490,7 @@
    "pubblicato": "2026-12-23T08:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.1,
+   "punteggio": 0.1,
    "testate": 1
   },
   {
@@ -418,7 +502,7 @@
    "pubblicato": "2026-12-23T08:20:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.0,
+   "punteggio": -4.9,
    "testate": 1
   },
   {
@@ -430,7 +514,7 @@
    "pubblicato": "2026-12-23T07:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.2,
+   "punteggio": -5.1,
    "testate": 1
   },
   {
@@ -442,7 +526,7 @@
    "pubblicato": "2026-12-23T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.3,
+   "punteggio": -8.3,
    "testate": 1
   },
   {
@@ -454,7 +538,7 @@
    "pubblicato": "2026-12-23T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.3,
+   "punteggio": -8.3,
    "testate": 1
   },
   {
@@ -466,7 +550,7 @@
    "pubblicato": "2026-12-23T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 1.7,
+   "punteggio": -0.3,
    "testate": 1
   },
   {
@@ -478,7 +562,7 @@
    "pubblicato": "2026-12-23T06:21:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 11.5,
+   "punteggio": 9.6,
    "testate": 2
   },
   {
@@ -490,7 +574,7 @@
    "pubblicato": "2026-12-22T17:40:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.6,
+   "punteggio": -8.6,
    "testate": 1
   },
   {
@@ -502,7 +586,7 @@
    "pubblicato": "2026-12-22T17:02:39+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.8,
+   "punteggio": -6.8,
    "testate": 2
   },
   {
@@ -514,7 +598,7 @@
    "pubblicato": "2026-12-22T16:00:58+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.0,
+   "punteggio": -17.0,
    "testate": 1
   },
   {
@@ -526,7 +610,7 @@
    "pubblicato": "2026-12-22T14:57:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.3,
+   "punteggio": -7.3,
    "testate": 2
   },
   {
@@ -538,7 +622,7 @@
    "pubblicato": "2026-12-22T14:47:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.4,
+   "punteggio": -7.3,
    "testate": 2
   },
   {
@@ -550,7 +634,7 @@
    "pubblicato": "2026-12-22T14:45:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.4,
+   "punteggio": -9.3,
    "testate": 1
   },
   {
@@ -562,7 +646,7 @@
    "pubblicato": "2026-12-22T14:30:45+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 7.6,
+   "punteggio": 5.6,
    "testate": 2
   },
   {
@@ -574,7 +658,7 @@
    "pubblicato": "2026-12-22T14:23:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.5,
+   "punteggio": -7.4,
    "testate": 2
   },
   {
@@ -586,7 +670,7 @@
    "pubblicato": "2026-12-22T13:34:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.7,
+   "punteggio": -9.6,
    "testate": 1
   },
   {
@@ -598,7 +682,7 @@
    "pubblicato": "2026-12-22T13:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.7,
+   "punteggio": -4.6,
    "testate": 1
   },
   {
@@ -610,7 +694,7 @@
    "pubblicato": "2026-12-22T13:10:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.8,
+   "punteggio": -9.7,
    "testate": 1
   },
   {
@@ -622,7 +706,7 @@
    "pubblicato": "2026-12-22T13:02:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.8,
+   "punteggio": -17.8,
    "testate": 1
   },
   {
@@ -634,7 +718,7 @@
    "pubblicato": "2026-12-22T12:30:00+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 0.1,
+   "punteggio": -1.9,
    "testate": 1
   },
   {
@@ -646,7 +730,7 @@
    "pubblicato": "2026-12-22T12:15:48+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.0,
+   "punteggio": -10.0,
    "testate": 1
   },
   {
@@ -658,7 +742,7 @@
    "pubblicato": "2026-12-22T11:59:33+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.1,
+   "punteggio": -13.0,
    "testate": 1
   },
   {
@@ -670,7 +754,7 @@
    "pubblicato": "2026-12-22T10:00:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.6,
+   "punteggio": -18.5,
    "testate": 1
   },
   {
@@ -682,20 +766,8 @@
    "pubblicato": "2026-12-22T09:55:58+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.6,
+   "punteggio": -10.5,
    "testate": 1
-  },
-  {
-   "titolo": "Andy Cowell lascia definitivamente l’Aston Martin, David George curerà l’integrazione con la Honda",
-   "estratto": "L'ex amministratore delegato e team principal, quest'anno relegato al lavoro con Honda per migliorare la power unit, lascia a fine dicembre",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/andy-cowell-lascia-definitivamente-aston-martin-david-george-integrazione-honda",
-   "pubblicato": "2026-12-22T09:20:19+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -6.7,
-   "testate": 2
   },
   {
    "titolo": "MotoGP | Viaggio all'interno della sala ingegneri di Ducati: ecco come vengono prese le decisioni",
@@ -706,7 +778,7 @@
    "pubblicato": "2026-12-22T09:00:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.8,
+   "punteggio": -10.8,
    "testate": 1
   },
   {
@@ -718,19 +790,7 @@
    "pubblicato": "2026-12-22T08:59:17+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.8,
-   "testate": 1
-  },
-  {
-   "titolo": "Dualismo Hamilton-Leclerc, Irvine avverte la Ferrari: “Si tolgono punti a vicenda e nessuno merita lo status di prima guida”",
-   "estratto": "L'ex pilota del Cavallino ha parlato al sito ufficiale della F1 analizzando la delicata situazione vissuta dal team di Maranello a fine 2026",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/dualismo-hamilton-leclerc-irvine-avverte-la-ferrari-si-tolgono-punti-a-vicenda-e-nessuno-merita-lo-status-di-prima-guida",
-   "pubblicato": "2026-12-22T08:32:17+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -3.9,
+   "punteggio": -13.8,
    "testate": 1
   },
   {
@@ -742,7 +802,7 @@
    "pubblicato": "2026-12-22T08:18:26+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.0,
+   "punteggio": -10.9,
    "testate": 1
   },
   {
@@ -754,32 +814,8 @@
    "pubblicato": "2026-12-22T07:39:38+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.9,
+   "punteggio": -1.1,
    "testate": 2
-  },
-  {
-   "titolo": "Stuprò l’infermiera di Michael Schumacher: condannato a tre anni e mezzo di carcere l’ex pilota Joey Mawson",
-   "estratto": "Oggi 30enne, l'ex amico di Mick Schumacher è stato condannato da un tribunale d'appello in Svizzera per dei fatti risalenti al 2019",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/stupro-infermiera-michael-schumacher-joey-mawson-condannato-3-anni-mezzo-di-carcere",
-   "pubblicato": "2026-12-22T07:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -17.3,
-   "testate": 1
-  },
-  {
-   "titolo": "Montoya: “Io team principal Ferrari? Sfida affascinante, ma la mole di lavoro sarebbe troppa, vedrei bene Nico Rosberg”",
-   "estratto": "Il colombiano non ha nascosto il fatto che sarebbe un'offerta difficile da rifiutare",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/montoya-team-principal-ferrari-troppo-lavoro-vedrei-bene-rosberg-sfida-affascinante",
-   "pubblicato": "2026-12-22T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": 15.7,
-   "testate": 3
   },
   {
    "titolo": "Il calvario di Mir ha una definizione: percezione visiva alterata. Ed è risolvibile",
@@ -790,7 +826,7 @@
    "pubblicato": "2026-12-22T07:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -11.3,
+   "punteggio": -13.3,
    "testate": 1
   },
   {
@@ -802,7 +838,7 @@
    "pubblicato": "2026-12-22T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -12.3,
+   "punteggio": -14.3,
    "testate": 1
   },
   {
@@ -814,7 +850,7 @@
    "pubblicato": "2026-12-21T16:42:50+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.9,
+   "punteggio": -10.8,
    "testate": 1
   },
   {
@@ -826,7 +862,7 @@
    "pubblicato": "2026-12-21T15:00:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.3,
+   "punteggio": -11.3,
    "testate": 1
   },
   {
@@ -838,8 +874,8 @@
    "pubblicato": "2026-12-21T14:25:49+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.4,
-   "testate": 2
+   "punteggio": -19.4,
+   "testate": 1
   },
   {
    "titolo": "MotoGP | Perché Aprilia rischia di pentirsi di non aver puntato su Raúl Fernández",
@@ -850,7 +886,7 @@
    "pubblicato": "2026-12-21T11:16:24+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.2,
+   "punteggio": -12.2,
    "testate": 1
   },
   {
@@ -862,7 +898,7 @@
    "pubblicato": "2026-12-21T10:15:46+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.5,
+   "punteggio": -12.5,
    "testate": 1
   },
   {
@@ -874,7 +910,7 @@
    "pubblicato": "2026-12-21T10:13:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.5,
+   "punteggio": -2.5,
    "testate": 2
   },
   {
@@ -886,7 +922,7 @@
    "pubblicato": "2026-12-21T09:19:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.7,
+   "punteggio": -12.7,
    "testate": 1
   },
   {
@@ -898,7 +934,7 @@
    "pubblicato": "2026-12-21T09:00:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -18.8,
+   "punteggio": -20.8,
    "testate": 1
   },
   {
@@ -910,7 +946,7 @@
    "pubblicato": "2026-12-21T07:57:43+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.9,
+   "punteggio": 7.0,
    "testate": 3
   },
   {
@@ -922,7 +958,7 @@
    "pubblicato": "2026-12-21T07:39:24+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.9,
+   "punteggio": 1.9,
    "testate": 2
   },
   {
@@ -934,7 +970,7 @@
    "pubblicato": "2026-12-21T07:30:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.2,
+   "punteggio": -8.1,
    "testate": 1
   },
   {
@@ -946,7 +982,7 @@
    "pubblicato": "2026-12-21T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -14.3,
+   "punteggio": -16.3,
    "testate": 1
   },
   {
@@ -958,7 +994,7 @@
    "pubblicato": "2026-12-20T17:00:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -22.8,
+   "punteggio": -24.8,
    "testate": 1
   },
   {
@@ -970,7 +1006,7 @@
    "pubblicato": "2026-12-20T14:00:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -10.6,
+   "punteggio": -12.5,
    "testate": 1
   },
   {
@@ -982,7 +1018,7 @@
    "pubblicato": "2026-12-20T11:43:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -1.1,
+   "punteggio": -3,
    "testate": 2
   },
   {
@@ -994,7 +1030,7 @@
    "pubblicato": "2026-12-20T10:01:06+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.5,
+   "punteggio": -13,
    "testate": 1
   },
   {
@@ -1006,7 +1042,7 @@
    "pubblicato": "2026-12-20T10:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -24.6,
+   "punteggio": -26,
    "testate": 1
   },
   {
@@ -1018,7 +1054,7 @@
    "pubblicato": "2026-12-20T09:34:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -36.7,
+   "punteggio": -38,
    "testate": 1
   },
   {
@@ -1030,7 +1066,7 @@
    "pubblicato": "2026-12-20T08:36:30+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -19.9,
+   "punteggio": -21,
    "testate": 1
   },
   {
@@ -1042,7 +1078,7 @@
    "pubblicato": "2026-12-20T08:00:02+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -17.1,
+   "punteggio": -18,
    "testate": 1
   },
   {
@@ -1054,7 +1090,7 @@
    "pubblicato": "2026-12-20T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.3,
+   "punteggio": -3,
    "testate": 2
   },
   {
@@ -1282,8 +1318,8 @@
    "pubblicato": "2026-12-18T14:26:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -18,
-   "testate": 1
+   "punteggio": -8,
+   "testate": 2
   },
   {
    "titolo": "Un anno di motori: da Antonelli a Marquez, tutti gli speciali di Sky Sport durante le Feste",
@@ -1294,8 +1330,8 @@
    "pubblicato": "2026-12-18T14:26:01+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -18,
-   "testate": 1
+   "punteggio": -8,
+   "testate": 2
   },
   {
    "titolo": "Marc Marquez si prende i meriti del titolo 2026: “L’unica Ducati che ha vinto è stata la mia”",
@@ -1404,42 +1440,6 @@
    "citazione": false,
    "punteggio": -8,
    "testate": 2
-  },
-  {
-   "titolo": "Marquez: “Avevo avvertito Ducati sull’Aprilia. Il titolo 2025 è loro, nel 2026 sono stato decisivo io”",
-   "estratto": "Marc Marquez ritiene di essere stato il fattore decisivo nella lotta contro l'Aprilia nel 2026",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-avevo-avvertito-ducati-aprilia-il-titolo-2025-e-loro-nel-2026-sono-stato-decisivo-io",
-   "pubblicato": "2026-12-18T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -3,
-   "testate": 2
-  },
-  {
-   "titolo": "Grana per Kimi Antonelli: il papà finisce in tribunale per un episodio risalente al GP di Imola",
-   "estratto": "Il papà di Kimi Antonelli è stato chiamato in udienza per resistenza a pubblico ufficiale e lesioni personali. I fatti risalgono al GP dell’Emilia-Romagna disputato lo scorso anno a Imola, nello…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/grana-per-kimi-antonelli-il-papa-finisce-in-tribunale-per-un-episodio-risalente-al-gp-di-imola/",
-   "pubblicato": "2026-12-17T19:58:21+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -2,
-   "testate": 3
-  },
-  {
-   "titolo": "Sparco si prepara a festeggiare i 50 anni di storia, premiando i dipendenti con i Traguardi Awards",
-   "estratto": "Sparco ha festeggiato mercoledì sera 22 dipendenti con i Traguardi Awards, l’iniziativa nata nel 2024 con la volontà di riconoscere e celebrare il valore delle persone, la loro dedizione e il…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/sparco-si-prepara-a-festeggiare-i-50-anni-di-storia-premiando-i-dipendenti-con-i-traguardi-awards/10883468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-17T17:35:22+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -30,
-   "testate": 1
   }
  ]
 }

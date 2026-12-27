@@ -1,6 +1,78 @@
 {
- "generato_il": "2026-12-27T12:33:34+00:00",
+ "generato_il": "2026-12-27T17:31:52+00:00",
  "articoli": [
+  {
+   "titolo": "MotoGP | Pedrosa racconta com'è stata la sua conversazione con Marquez quando Marc valutava il ritiro",
+   "estratto": "È già passato un mese, sufficiente per assimilare la notizia che ha colto tutti di sorpresa, da quando Marc Marquez ha annunciato il suo ritiro dalla MotoGP. Meno di una settimana dopo aver…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-pedrosa-racconta-come-stata-la-sua-conversazione-con-marquez-quando-marc-valutava-il-ritiro/10885161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-27T17:00:21+00:00",
+   "tipo": "intervista",
+   "citazione": true,
+   "punteggio": 9.9,
+   "testate": 1
+  },
+  {
+   "titolo": "MotoGP | Diogo Moreira si scusa dopo il suo incidente la notte di Natale",
+   "estratto": "Secondo quanto riportato da un'anticipazione del Diario Segre, Diogo Moreira ha avuto un incidente stradale giovedì scorso di notte nel centro di Lleida, scontrandosi con sei veicoli che erano…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-diogo-moreira-si-scusa-dopo-il-suo-incidente-la-notte-di-natale/10885170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-27T15:59:21+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 13.6,
+   "testate": 2
+  },
+  {
+   "titolo": "Moreira: “Ho commesso un errore, sono ingiustificabile. Chiedo scusa a tutti”",
+   "estratto": "Diogo Moreira si è scusato su Instagram per l'incidente stradale che ha causato il giorno di Natale a Lleida. Il brasiliano è risultato positivo all'alcoltest",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/incidente-moreira-ho-commesso-un-errore-sono-ingiustificabile-chiedo-scusa-a-tutti",
+   "pubblicato": "2026-12-27T15:38:06+00:00",
+   "tipo": "social",
+   "citazione": true,
+   "punteggio": 11.5,
+   "testate": 1
+  },
+  {
+   "titolo": "Ecco quanto Max Verstappen è stato davvero vicino al ritiro dalla F1 nel 2026",
+   "estratto": "Quando Max Verstappen ha annunciato il suo rinnovo di contratto a Zandvoort, ha subito rivelato di essere stato più vicino a lasciare la Formula 1 che a cambiare team. L'olandese era stato accostato…",
+   "fonte": "Motorsport.com",
+   "serie": "F1",
+   "url": "https://it.motorsport.com/f1/news/ecco-quanto-max-verstappen-e-stato-davvero-vicino-al-ritiro-dalla-f1-nel-2026/10885158/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-27T15:00:51+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.4,
+   "testate": 1
+  },
+  {
+   "titolo": "\"Ci ho pensato davvero, questo il mio ultimo anno\": Verstappen, il clamoroso retroscena",
+   "estratto": "Il pilota olandese della Red Bull ha rilasciato un'intervista al sito Motorsport.com: le sue parole",
+   "fonte": "Tuttosport",
+   "serie": "F1",
+   "url": "https://www.tuttosport.com/news/formula-1/2026/12/27-153539502/ci_ho_pensato_davvero_questo_il_mio_ultimo_anno_verstappen_il_clamoroso_retroscena/",
+   "pubblicato": "2026-12-27T14:39:59+00:00",
+   "tipo": "intervista",
+   "citazione": true,
+   "punteggio": 19.3,
+   "testate": 2
+  },
+  {
+   "titolo": "MotoGP | Ai Ogura sembra timido, ma la gente fraintende la sua personalità",
+   "estratto": "Il capotecnico di Ai Ogura, Giovanni Mattarollo, ritiene che sia facile scambiare il pilota giapponese per una persona timida, quando in realtà preferisce semplicemente conservare le energie e…",
+   "fonte": "Motorsport.com",
+   "serie": "MotoGP",
+   "url": "https://it.motorsport.com/motogp/news/motogp-ai-ogura-sembra-timido-ma-la-gente-fraintende-la-sua-personalita/10884635/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
+   "pubblicato": "2026-12-27T14:03:38+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 3.1,
+   "testate": 1
+  },
   {
    "titolo": "Antonelli-Verstappen, sodalizio indissolubile: “Max migliore amico in griglia. Nel 2028 saremo insieme al Nürburgring”",
    "estratto": "Il legame tra i due campioni del mondo si conferma estremamente solido e sincero",
@@ -10,7 +82,7 @@
    "pubblicato": "2026-12-27T11:30:09+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.7,
+   "punteggio": 15.5,
    "testate": 1
   },
   {
@@ -22,7 +94,7 @@
    "pubblicato": "2026-12-27T11:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.6,
+   "punteggio": 7.4,
    "testate": 1
   },
   {
@@ -34,8 +106,8 @@
    "pubblicato": "2026-12-27T10:02:57+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.4,
-   "testate": 1
+   "punteggio": 12.1,
+   "testate": 2
   },
   {
    "titolo": "MotoGP | Moreira positivo all'etilometro dopo un incidente in Spagna",
@@ -46,7 +118,7 @@
    "pubblicato": "2026-12-27T10:00:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.4,
+   "punteggio": 2.1,
    "testate": 1
   },
   {
@@ -58,7 +130,7 @@
    "pubblicato": "2026-12-27T09:15:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.2,
+   "punteggio": 6.9,
    "testate": 1
   },
   {
@@ -70,7 +142,7 @@
    "pubblicato": "2026-12-27T09:11:27+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 11.2,
+   "punteggio": 9.9,
    "testate": 1
   },
   {
@@ -82,7 +154,7 @@
    "pubblicato": "2026-12-27T09:05:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.1,
+   "punteggio": 14.9,
    "testate": 1
   },
   {
@@ -94,7 +166,7 @@
    "pubblicato": "2026-12-27T08:49:40+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 16.1,
+   "punteggio": 14.8,
    "testate": 1
   },
   {
@@ -106,7 +178,7 @@
    "pubblicato": "2026-12-27T08:21:55+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 19.0,
+   "punteggio": 17.7,
    "testate": 1
   },
   {
@@ -118,7 +190,7 @@
    "pubblicato": "2026-12-27T07:54:18+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 16.8,
+   "punteggio": 15.6,
    "testate": 1
   },
   {
@@ -130,7 +202,7 @@
    "pubblicato": "2026-12-27T07:43:45+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 26.8,
+   "punteggio": 25.5,
    "testate": 2
   },
   {
@@ -142,7 +214,7 @@
    "pubblicato": "2026-12-27T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 2.6,
+   "punteggio": 1.4,
    "testate": 1
   },
   {
@@ -154,7 +226,7 @@
    "pubblicato": "2026-12-27T07:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 8.6,
+   "punteggio": 7.4,
    "testate": 1
   },
   {
@@ -166,7 +238,7 @@
    "pubblicato": "2026-12-26T15:10:53+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.7,
+   "punteggio": 2.4,
    "testate": 1
   },
   {
@@ -178,7 +250,7 @@
    "pubblicato": "2026-12-26T14:10:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.6,
+   "punteggio": -2.8,
    "testate": 1
   },
   {
@@ -190,7 +262,7 @@
    "pubblicato": "2026-12-26T11:55:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.8,
+   "punteggio": 1.6,
    "testate": 1
   },
   {
@@ -202,7 +274,7 @@
    "pubblicato": "2026-12-26T11:13:31+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 2.7,
+   "punteggio": 1.4,
    "testate": 1
   },
   {
@@ -214,7 +286,7 @@
    "pubblicato": "2026-12-26T11:11:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 25.7,
+   "punteggio": 24.4,
    "testate": 3
   },
   {
@@ -226,7 +298,7 @@
    "pubblicato": "2026-12-26T11:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.4,
+   "punteggio": -3.6,
    "testate": 1
   },
   {
@@ -238,7 +310,7 @@
    "pubblicato": "2026-12-26T10:27:37+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.5,
+   "punteggio": -3.8,
    "testate": 1
   },
   {
@@ -250,7 +322,7 @@
    "pubblicato": "2026-12-26T10:00:55+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 5.4,
+   "punteggio": 4.1,
    "testate": 1
   },
   {
@@ -262,7 +334,7 @@
    "pubblicato": "2026-12-26T09:30:17+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 25.2,
+   "punteggio": 24.0,
    "testate": 3
   },
   {
@@ -274,7 +346,7 @@
    "pubblicato": "2026-12-26T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.6,
+   "punteggio": 3.4,
    "testate": 1
   },
   {
@@ -286,7 +358,7 @@
    "pubblicato": "2026-12-26T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.4,
+   "punteggio": -4.6,
    "testate": 1
   },
   {
@@ -298,7 +370,7 @@
    "pubblicato": "2026-12-26T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 9.6,
+   "punteggio": 8.4,
    "testate": 1
   },
   {
@@ -310,7 +382,7 @@
    "pubblicato": "2026-12-25T17:58:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -6.6,
+   "punteggio": -7.9,
    "testate": 1
   },
   {
@@ -322,7 +394,7 @@
    "pubblicato": "2026-12-25T16:07:34+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.9,
+   "punteggio": 4.6,
    "testate": 1
   },
   {
@@ -334,7 +406,7 @@
    "pubblicato": "2026-12-25T15:52:47+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.8,
+   "punteggio": 4.6,
    "testate": 1
   },
   {
@@ -346,7 +418,7 @@
    "pubblicato": "2026-12-25T14:58:23+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.4,
+   "punteggio": -12.6,
    "testate": 1
   },
   {
@@ -358,7 +430,7 @@
    "pubblicato": "2026-12-25T14:57:48+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.6,
+   "punteggio": 4.4,
    "testate": 1
   },
   {
@@ -370,7 +442,7 @@
    "pubblicato": "2026-12-25T14:55:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.6,
+   "punteggio": 4.4,
    "testate": 1
   },
   {
@@ -382,7 +454,7 @@
    "pubblicato": "2026-12-25T14:34:53+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.5,
+   "punteggio": -8.7,
    "testate": 1
   },
   {
@@ -394,7 +466,7 @@
    "pubblicato": "2026-12-25T11:00:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.6,
+   "punteggio": 5.4,
    "testate": 2
   },
   {
@@ -406,7 +478,7 @@
    "pubblicato": "2026-12-25T11:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.6,
+   "punteggio": 5.4,
    "testate": 2
   },
   {
@@ -418,7 +490,7 @@
    "pubblicato": "2026-12-25T09:30:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.8,
+   "punteggio": -10.0,
    "testate": 1
   },
   {
@@ -430,8 +502,8 @@
    "pubblicato": "2026-12-25T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.4,
-   "testate": 1
+   "punteggio": 4.4,
+   "testate": 2
   },
   {
    "titolo": "Rosberg: “Hamilton il più grande, ma non è più quello di 10 anni fa. E questo regolamento lo ha aiutato”",
@@ -442,7 +514,7 @@
    "pubblicato": "2026-12-25T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.4,
+   "punteggio": -5.6,
    "testate": 1
   },
   {
@@ -454,7 +526,7 @@
    "pubblicato": "2026-12-25T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.4,
+   "punteggio": -2.6,
    "testate": 1
   },
   {
@@ -466,7 +538,7 @@
    "pubblicato": "2026-12-24T17:49:11+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.7,
+   "punteggio": -9.9,
    "testate": 1
   },
   {
@@ -478,7 +550,7 @@
    "pubblicato": "2026-12-24T17:48:32+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -8.7,
+   "punteggio": -9.9,
    "testate": 1
   },
   {
@@ -490,7 +562,7 @@
    "pubblicato": "2026-12-24T17:28:04+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.8,
+   "punteggio": -18.0,
    "testate": 1
   },
   {
@@ -502,7 +574,7 @@
    "pubblicato": "2026-12-24T16:37:36+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 6.0,
+   "punteggio": 4.8,
    "testate": 2
   },
   {
@@ -514,7 +586,7 @@
    "pubblicato": "2026-12-24T16:19:42+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -12.1,
+   "punteggio": -13.3,
    "testate": 1
   },
   {
@@ -526,7 +598,7 @@
    "pubblicato": "2026-12-24T15:02:37+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.4,
+   "punteggio": -8.6,
    "testate": 2
   },
   {
@@ -538,7 +610,7 @@
    "pubblicato": "2026-12-24T13:41:31+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.3,
+   "punteggio": 4.0,
    "testate": 2
   },
   {
@@ -550,7 +622,7 @@
    "pubblicato": "2026-12-24T13:00:09+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.9,
+   "punteggio": -11.1,
    "testate": 1
   },
   {
@@ -562,7 +634,7 @@
    "pubblicato": "2026-12-24T11:42:24+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -13.2,
+   "punteggio": -14.5,
    "testate": 1
   },
   {
@@ -574,7 +646,7 @@
    "pubblicato": "2026-12-24T10:48:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -18.4,
+   "punteggio": -19.7,
    "testate": 1
   },
   {
@@ -586,7 +658,7 @@
    "pubblicato": "2026-12-24T08:20:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.1,
+   "punteggio": -7.3,
    "testate": 1
   },
   {
@@ -598,7 +670,7 @@
    "pubblicato": "2026-12-24T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 3.6,
+   "punteggio": 2.4,
    "testate": 2
   },
   {
@@ -610,7 +682,7 @@
    "pubblicato": "2026-12-24T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.4,
+   "punteggio": -12.6,
    "testate": 1
   },
   {
@@ -622,7 +694,7 @@
    "pubblicato": "2026-12-24T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.4,
+   "punteggio": -5.6,
    "testate": 2
   },
   {
@@ -634,7 +706,7 @@
    "pubblicato": "2026-12-23T22:01:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.6,
+   "punteggio": -9.9,
    "testate": 1
   },
   {
@@ -646,7 +718,7 @@
    "pubblicato": "2026-12-23T20:18:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.1,
+   "punteggio": -3.3,
    "testate": 3
   },
   {
@@ -658,7 +730,7 @@
    "pubblicato": "2026-12-23T17:32:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.2,
+   "punteggio": -1.0,
    "testate": 2
   },
   {
@@ -670,7 +742,7 @@
    "pubblicato": "2026-12-23T17:29:46+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -9.8,
+   "punteggio": -11.0,
    "testate": 1
   },
   {
@@ -682,7 +754,7 @@
    "pubblicato": "2026-12-23T17:00:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -22.9,
+   "punteggio": -24.1,
    "testate": 1
   },
   {
@@ -694,7 +766,7 @@
    "pubblicato": "2026-12-23T16:33:37+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -23.0,
+   "punteggio": -24.2,
    "testate": 1
   },
   {
@@ -706,7 +778,7 @@
    "pubblicato": "2026-12-23T16:10:07+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -8.1,
+   "punteggio": -9.3,
    "testate": 2
   },
   {
@@ -718,7 +790,7 @@
    "pubblicato": "2026-12-23T16:07:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.9,
+   "punteggio": 3.6,
    "testate": 3
   },
   {
@@ -730,8 +802,8 @@
    "pubblicato": "2026-12-23T16:00:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -5.1,
-   "testate": 2
+   "punteggio": -16.4,
+   "testate": 1
   },
   {
    "titolo": "MotoGP | Manu Gonzalez ha la sua chance: è ufficiale la firma con Trackhouse per il 2027",
@@ -742,7 +814,7 @@
    "pubblicato": "2026-12-23T15:36:03+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.2,
+   "punteggio": -4.5,
    "testate": 3
   },
   {
@@ -754,7 +826,7 @@
    "pubblicato": "2026-12-23T14:00:37+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -18.6,
+   "punteggio": -19.9,
    "testate": 1
   },
   {
@@ -766,7 +838,7 @@
    "pubblicato": "2026-12-23T13:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -0.8,
+   "punteggio": -2.0,
    "testate": 2
   },
   {
@@ -778,7 +850,7 @@
    "pubblicato": "2026-12-23T12:01:52+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -9.1,
+   "punteggio": -10.4,
    "testate": 2
   },
   {
@@ -790,7 +862,7 @@
    "pubblicato": "2026-12-23T10:15:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.6,
+   "punteggio": -12.8,
    "testate": 1
   },
   {
@@ -802,7 +874,7 @@
    "pubblicato": "2026-12-23T10:06:16+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -28.6,
+   "punteggio": -29.9,
    "testate": 1
   },
   {
@@ -814,7 +886,7 @@
    "pubblicato": "2026-12-23T09:29:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.2,
+   "punteggio": 2.0,
    "testate": 3
   },
   {
@@ -826,7 +898,7 @@
    "pubblicato": "2026-12-23T09:18:14+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.8,
+   "punteggio": -18.1,
    "testate": 1
   },
   {
@@ -838,7 +910,7 @@
    "pubblicato": "2026-12-23T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -12.4,
+   "punteggio": -13.6,
    "testate": 1
   },
   {
@@ -850,7 +922,7 @@
    "pubblicato": "2026-12-23T06:21:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.6,
+   "punteggio": -3.8,
    "testate": 2
   },
   {
@@ -862,7 +934,7 @@
    "pubblicato": "2026-12-22T17:40:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -20.7,
+   "punteggio": -22.0,
    "testate": 1
   },
   {
@@ -874,7 +946,7 @@
    "pubblicato": "2026-12-22T17:02:39+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -18.9,
+   "punteggio": -20,
    "testate": 2
   },
   {
@@ -886,7 +958,7 @@
    "pubblicato": "2026-12-22T16:00:58+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -29.1,
+   "punteggio": -30,
    "testate": 1
   },
   {
@@ -898,7 +970,7 @@
    "pubblicato": "2026-12-22T14:57:25+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -29.4,
+   "punteggio": -30,
    "testate": 1
   },
   {
@@ -910,7 +982,7 @@
    "pubblicato": "2026-12-22T14:45:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -11.4,
+   "punteggio": -12,
    "testate": 2
   },
   {
@@ -922,7 +994,7 @@
    "pubblicato": "2026-12-22T14:30:45+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -6.5,
+   "punteggio": -7,
    "testate": 2
   },
   {
@@ -934,7 +1006,7 @@
    "pubblicato": "2026-12-22T14:23:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -19.5,
+   "punteggio": -20,
    "testate": 2
   },
   {
@@ -946,7 +1018,7 @@
    "pubblicato": "2026-12-22T13:34:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -21.7,
+   "punteggio": -22,
    "testate": 1
   },
   {
@@ -958,7 +1030,7 @@
    "pubblicato": "2026-12-22T13:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -16.8,
+   "punteggio": -17,
    "testate": 1
   },
   {
@@ -970,7 +1042,7 @@
    "pubblicato": "2026-12-22T13:02:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -29.9,
+   "punteggio": -30,
    "testate": 1
   },
   {
@@ -1364,78 +1436,6 @@
    "serie": "F1",
    "url": "https://www.oasport.it/2026/12/ralf-schumacher-senza-filtri-sulla-crisi-ferrari-vasseur-sconfitto-da-hamilton-parlava-solo-con-elkann/",
    "pubblicato": "2026-12-19T21:15:18+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -3,
-   "testate": 2
-  },
-  {
-   "titolo": "MotoGP | Alex Rins rivela: \"Gli anni in Yamaha sono stati più duri mentalmente che fisicamente\"",
-   "estratto": "Alex Rins ha ammesso che le sue ultime tre stagioni in MotoGP hanno avuto un significativo impatto mentale, nelle quali si è dovuto confrontare con una moto poco competitiva che gli impediva di…",
-   "fonte": "Motorsport.com",
-   "serie": "MotoGP",
-   "url": "https://it.motorsport.com/motogp/news/motogp-alex-rins-rivela-gli-anni-in-yamaha-sono-stati-piu-duri-mentalmente-che-fisicamente/10883764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-19T17:28:26+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -21,
-   "testate": 1
-  },
-  {
-   "titolo": "Sinner presente virtualmente alla festa di Kimi Antonelli: il messaggio toccante",
-   "estratto": "Jannik Sinner, pur non potendo essere presente fisicamente a Imola, ha voluto comunque prendere parte almeno virtualmente alla festa odierna per celebrare il titolo mondiale di Formula Uno vinto da…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/sinner-presente-virtualmente-alla-festa-di-kimi-antonelli-il-messaggio-toccante/",
-   "pubblicato": "2026-12-19T16:06:49+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -18,
-   "testate": 1
-  },
-  {
-   "titolo": "Aci celebra Kimi Antonelli a Imola con il trofeo del kart che lo laureò campione d'Europa",
-   "estratto": "A consegnare il premio, insieme al presidente Geronimo La Russa, anche il direttore della Scuola Federale ACI Sport Raffaele Gianmaria e Filippo Sala, Cristian Blandino, Gioele Girardello, Ludovico…",
-   "fonte": "Tuttosport",
-   "serie": "F1",
-   "url": "https://www.tuttosport.com/news/formula-1/2026/12/19-153406313/aci_celebra_kimi_antonelli_a_imola_con_il_trofeo_del_kart_che_lo_laure_campione_d_europa/",
-   "pubblicato": "2026-12-19T15:47:10+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -8,
-   "testate": 2
-  },
-  {
-   "titolo": "F1 | Antonelli commenta l'emozione di Imola: \"Una figata pazzesca. Mi è scesa una lacrima al primo giro\"",
-   "estratto": "\"E' stata una figata pazzesca\". Andrea Kimi Antonelli non avrebbe potuto definire in modo migliore l'affetto e l'amore che oggi i suoi tifosi gli hanno fatto sentire a \"From Here\", la festa per…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-antonelli-commenta-lemozione-di-imola-una-figata-pazzesca-mi-e-scesa-una-lacrima-al-primo-giro/10883943/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-19T15:01:25+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -13,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Il fenomeno Kimi si consolida all'Enzo e Dino Ferrari, la Mercedes espugna il fortino del Cavallino?",
-   "estratto": "Un sole pallido ogni tanto bucava il banco di nebbia che ha avvolto l'Autodromo Enzo e Dino Ferrari. Il popolo di kimi Antonelli non si è fatto condizionare dal maltempo e ha affollato il paddock, di…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-il-fenomeno-kimi-si-consolida-allenzo-e-dino-ferrari-la-mercedes-espugna-il-fortino-del-cavallino/10883939/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-19T14:07:10+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -18,
-   "testate": 1
-  },
-  {
-   "titolo": "F1, scatta la festa per Kimi Antonelli ad Imola: “Siamo campioni del mondo, grazie a tutti”",
-   "estratto": "E’ iniziato l’evento in onore di Kimi Antonelli che si svolgerà in due parti, tra Imola e San Marino, per celebrare il successo nella classifica piloti del Mondiale di F1 2026, denominato “From Here…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/f1-scatta-la-festa-per-kimi-antonelli-ad-imola-siamo-campioni-del-mondo-grazie-a-tutti/",
-   "pubblicato": "2026-12-19T14:05:14+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
    "punteggio": -3,

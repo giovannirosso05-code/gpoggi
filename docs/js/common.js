@@ -1,5 +1,9 @@
+import { montaTestata } from "./testata.js";
+export { serieAttuale, suSerie } from "./testata.js";
 // Utility condivise tra le pagine del sito.
 
+// la stagione mostrata: fino a febbraio quella appena conclusa (stessa regola di stagione.py)
+export const annoStagione = () => { const o = new Date(); return o.getFullYear() - (o.getMonth() < 2 ? 1 : 0); };
 export async function fetchJSON(path) {
   const res = await fetch(path, { cache: "no-cache" });
   if (!res.ok) throw new Error(`Errore caricando ${path}: ${res.status}`);
@@ -98,23 +102,6 @@ async function renderCountdown() {
   setInterval(tick, 1000);
 }
 
-// Sbarretta sotto le schede del menu (solo telefono): la parte colorata mostra quanto si vede e dove ci si trova
-function sbarrettaSchede() {
-  const lista = document.querySelector("#site-header .nav-links"), barra = document.getElementById("nav-scrollbar");
-  if (!lista || !barra) return;
-  const thumb = barra.querySelector("i");
-  const aggiorna = () => {
-    const tot = lista.scrollWidth, vis = lista.clientWidth;
-    barra.classList.toggle("tutto", tot <= vis + 2);
-    thumb.style.width = Math.max(12, (vis / tot) * 100) + "%";
-    thumb.style.left = (lista.scrollLeft / tot) * 100 + "%";
-  };
-  lista.addEventListener("scroll", aggiorna, { passive: true });
-  addEventListener("resize", aggiorna);
-  aggiorna();
-  setTimeout(aggiorna, 400);
-}
-
 // Telefono: la testata (Home, Formula 1, Calendario, Giochi…) e' sempre fissa in alto. Si usa position: fixed, che funziona
 // ovunque (sticky su alcuni iPhone non regge), e il corpo della pagina viene spostato giu' di quanto e' alta.
 function fissaTestata() {
@@ -128,50 +115,8 @@ function fissaTestata() {
   setTimeout(misura, 500);
 }
 
-// Il colore della pagina segue il campionato scelto: rosso per le auto, blu per le moto
-function coloreSerie() {
-  const box = document.querySelector("#serie-pills, #serie-barra, #filtro-serie");
-  // statistiche e pagella: la scelta compare dopo, si ascolta il tocco
-  document.addEventListener("click", (e) => { const b = e.target.closest("#st-serie .pill, #pg-serie .pill"); if (b) document.body.classList.toggle("serie-moto", /^Moto/i.test(b.textContent.trim())); });
-  if (!box) return;
-  const leggi = () => { const b = box.querySelector(".pill.active"); document.body.classList.toggle("serie-moto", !!b && /^Moto/i.test(b.textContent.trim())); };
-  new MutationObserver(leggi).observe(box, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
-  leggi();
-}
 export function renderHeader(paginaAttuale) {
-  const voci = [
-    ["home", "index.html", "Home"],
-    ["live", "live.html", '<i class="live-dot"></i>Live'],
-    ["f1", "f1.html", "Formula 1"],
-    ["motogp", "motogp.html", "MotoGP"],
-    ["piloti", "piloti.html", "Piloti"],
-    ["classifiche", "classifiche.html", "Classifiche"],
-    ["statistiche", "statistiche.html", "Statistiche"],
-    ["pagella", "pagella.html", "Pagella"],
-    ["gare", "calendario.html", "Calendario"],
-    ["notizie", "notizie.html", "Notizie"],
-    ["giochi", "giochi.html", "Giochi"],
-    ["consigli", "consigli.html", "Consigli"],
-    ["social", "social.html", "Social"],
-  ];
-  document.getElementById("site-header").innerHTML = `
-    <nav class="nav container">
-      <a href="index.html" class="brand" aria-label="GP Oggi, home"><img src="img/logo-wide.png" alt="" class="brand-logo chiaro" width="98" height="54"><img src="img/logo-wide-scuro.png" alt="" class="brand-logo scuro" width="98" height="54"><span class="brand-nome">GP <span class="brand-oggi">Oggi</span></span></a>
-      <div class="nav-destra">
-        <div class="nav-links">
-          ${voci.map(([id, href, label]) => `<a href="${href}" class="${id === "giochi" ? "nav-giochi " : ""}${id === paginaAttuale ? "active" : ""}">${label}</a>`).join("")}
-        </div>
-        ${selettoreLingua()}
-        <button type="button" class="tema-btn" id="tema-btn" aria-label="Cambia tema chiaro o scuro">${ICONA_LUNA}${ICONA_SOLE}</button>
-      </div>
-    </nav>`;
-  if (!document.getElementById("top-social")) {
-    const ig = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>';
-    const tt = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M14 3v11.2a3.4 3.4 0 1 1-3.4-3.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 3c.4 2.6 2.1 4.2 4.8 4.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
-    document.getElementById("site-header").insertAdjacentHTML("beforebegin", `<div class="top-social" id="top-social"><span class="ts-testo">Seguici</span><a href="https://www.instagram.com/gp.oggi/" target="_blank" rel="noopener">${ig}<span>Instagram <b>@gp.oggi</b></span></a><a href="https://www.tiktok.com/@gp.oggi" target="_blank" rel="noopener">${tt}<span>TikTok <b>@gp.oggi</b></span></a></div>`);
-  }
-  if (/(^|\/)([a-z-]*motogp[^/]*|gara-moto|pilota-moto|storico-moto)\.html$/.test(location.pathname)) document.body.classList.add("serie-moto");
-  coloreSerie();
+  montaTestata(paginaAttuale, { lingua: selettoreLingua(), tema: `<button type="button" class="tema-btn" id="tema-btn" aria-label="Cambia tema chiaro o scuro">${ICONA_LUNA}${ICONA_SOLE}</button>` });
   fissaTestata();
   barraIndietro();
   const selLingua = document.getElementById("lingua");

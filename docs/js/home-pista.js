@@ -1,5 +1,5 @@
 // La prossima pista, grande come la prima schermata. Il nome si allarga o si stringe per riempire la riga, come una scritta sull'asfalto.
-import { dati, fermo, giorni, interruttore } from "./home-nuova.js";
+import { dati, fermo, giorni, segui } from "./home-nuova.js";
 import "./home-tabellone.js";
 const $ = (i) => document.getElementById(i);
 // si apre sulla prima gara non ancora corsa
@@ -39,6 +39,5 @@ $("avanti").addEventListener("click", () => muovi(1)); $("indietro").addEventLis
 let x0 = null;
 $("tracciato").addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
 $("tracciato").addEventListener("touchend", (e) => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 45) muovi(d < 0 ? 1 : -1); }, { passive: true });
-interruttore("#serie-b", (k) => { serie = k; n = prossima(k); document.body.classList.toggle("serie-moto", k === "moto"); mostra(); });
 await document.fonts.load('800 60px "Anybody"').catch(() => {});
-mostra(); addEventListener("resize", adatta);
+segui((k) => { serie = k; n = prossima(k); mostra(); }); addEventListener("resize", adatta);

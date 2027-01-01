@@ -1603,3 +1603,31 @@ h1, h2, h3, h4, .section-title { text-transform: none; letter-spacing: 0; font-w
 .prosa { margin: 0 auto 36px; padding: 0; background: none; box-shadow: none; border-radius: 0; max-width: none; } .prosa > :not(h1) { max-width: 68ch; }
 .pos-badge { color: #1d1f26; background: #fff; }
 .section-title .live-dot { background: #fff; }
+
+/* ---------- Testata (gennaio 2027): una riga sola, uguale su telefono e computer ---------- */
+.site-header { background: var(--header-bg) !important; border-bottom: 1px solid var(--border) !important; backdrop-filter: none; }
+.tst { display: flex; align-items: center; gap: 4px; max-width: 1200px; margin: 0 auto; padding: 0 10px 0 12px; height: 58px; font-family: Archivo, Inter, sans-serif; }
+.tst-logo { flex: none; gap: 0; } .tst-logo .brand-logo { height: 36px; width: auto; }
+.tst-serie { display: flex; flex: none; margin: 0 auto 0 8px; border: 2px solid var(--text); border-radius: 6px; overflow: hidden; }
+.tst-serie button { font: 750 14px/1 Archivo, sans-serif; height: 34px; padding: 0 10px; border: 0; background: none; color: var(--text); cursor: pointer; }
+.tst-serie button[aria-pressed="true"] { background: var(--fascia); color: #fff; }
+.tst-ico { display: grid; place-items: center; width: 40px; height: 44px; flex: none; border: 0; background: none; color: var(--text); cursor: pointer; padding: 0; }
+.tst-social { display: flex; flex: none; } .tst-social a { display: grid; place-items: center; width: 32px; height: 44px; color: var(--text); } .tst-social svg { width: 20px; height: 20px; }
+.tst-voci { display: none; }
+@media (min-width: 601px) { .site-header { position: sticky; top: 0; z-index: 60; } }
+.tst-pannello { border: 0; padding: 0 20px 32px; margin: 0 0 0 auto; width: min(100vw, 440px); max-width: none; height: 100dvh; max-height: none; background: var(--bg); color: var(--text); font-family: Archivo, Inter, sans-serif; overflow-y: auto; overscroll-behavior: contain; }
+.tst-pannello::backdrop { background: rgba(20, 22, 28, .55); }
+.tst-pannello[open] { animation: tst-entra .2s ease-out; } @keyframes tst-entra { from { transform: translateX(40px); opacity: 0; } }
+.tst-capo { display: flex; align-items: center; justify-content: space-between; gap: 8px; height: 58px; margin-right: -10px; position: sticky; top: 0; background: var(--bg); } .tst-capo strong { font-size: 17px; }
+.tst-grandi { display: grid; } .tst-grandi a { font: 800 31px/1.1 Anybody, Archivo, sans-serif; font-stretch: 82%; padding: 9px 0; } .tst-pannello a { color: inherit; text-decoration: none; } .tst-pannello a[aria-current], .tst-voci a[aria-current] { color: var(--accent); }
+.tst-altre { display: grid; grid-template-columns: 1fr 1fr; margin: 14px 0; padding: 8px 0; border-block: 1px solid var(--border); } .tst-altre a { font-size: 16px; font-weight: 550; padding: 11px 0; }
+.tst-imposta > div { display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-size: 16px; } .tst-imposta .lingua select { width: auto !important; max-width: none !important; font-size: 16px !important; padding: 9px 8px !important; } .tst-imposta .lingua svg { display: none; }
+.tst-social.grande { align-items: center; margin: 8px 0 0 -6px; } .tst-social.grande a { width: 44px; } .tst-social.grande svg { width: 25px; height: 25px; } .tst-social.grande span { margin-left: 8px; font-size: 16px; }
+#cerca-testo { flex: 1; min-width: 0; height: 44px; font: 600 18px Archivo, sans-serif; color: var(--text); background: var(--bg); border: 2px solid var(--text); border-radius: 6px; padding: 0 12px; } #cerca-testo:focus { outline: 3px solid var(--accent); outline-offset: 0; }
+#cerca-esiti { list-style: none; margin: 8px 0 0; padding: 0; } #cerca-esiti a { display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--border-soft); } #cerca-esiti i { width: 5px; border-radius: 2px; flex: none; background: var(--rosso); } #cerca-esiti i.moto { background: var(--blu-moto); }
+#cerca-esiti strong { display: block; font-size: 18px; } #cerca-esiti small { display: block; font-size: 14.5px; line-height: 1.35; color: var(--text-secondary); margin-top: 2px; } #cerca-esiti .vuoto { padding: 18px 0; line-height: 1.5; }
+.tst :focus-visible, .tst-pannello a:focus-visible, .tst-pannello button:focus-visible { outline: 3px solid var(--accent); outline-offset: -2px; }
+#st-serie, #pg-serie, .live-tab { display: none !important; }   /* lo fa l'interruttore in testata */
+@media (max-width: 374px) { .tst { padding: 0 4px 0 8px; gap: 1px; } .tst-logo .brand-logo { height: 32px; } .tst-serie { margin-left: 5px; } .tst-serie button { padding: 0 7px; font-size: 13px; } .tst-social a { width: 29px; } .tst-ico { width: 36px; } }
+@media (min-width: 900px) { .tst { height: 66px; gap: 10px; padding: 0 28px; } .tst-serie { margin: 0 18px 0 12px; } .tst-serie button { padding: 0 14px; font-size: 15px; } .tst-logo .brand-logo { height: 44px; } .tst-voci { display: flex; gap: 22px; margin-right: auto; } .tst-voci a { font-size: 15.5px; font-weight: 600; color: var(--text); text-decoration: none; padding: 12px 0; } .tst-voci a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; } }
+@media (prefers-reduced-motion: reduce) { .tst-pannello[open] { animation: none; } }

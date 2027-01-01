@@ -6,11 +6,9 @@ let chiave = "";
 try { chiave = sessionStorage.getItem("adm-k") || ""; } catch (e) {}
 
 async function api(percorso, params = {}) {
-  const u = new URL(base + percorso);
-  u.searchParams.set("k", chiave);
-  for (const [k, v] of Object.entries(params)) u.searchParams.set(k, v);
+  // chiave nell'intestazione e dati nel corpo: negli indirizzi finirebbero nei registri
   let r;
-  try { r = await fetch(u); } catch (e) { throw new Error("Chiave non valida, oppure il Worker non è ancora aggiornato."); }
+  try { r = await fetch(base + percorso, { method: "POST", headers: { "Content-Type": "application/json", Authorization: "Bearer " + chiave }, body: JSON.stringify(params) }); } catch (e) { throw new Error("Chiave non valida, oppure il Worker non è ancora aggiornato."); }
   if (!r.ok) {
     // il Worker risponde 404 anche quando il nickname non esiste: in quel caso c'è il motivo nel testo
     const j = await r.json().catch(() => null);
@@ -173,5 +171,16 @@ $("b-svin").addEventListener("click", async () => {
   const em = $("q-svin").value.trim();
   if (!em || !confirm(`Liberare l'email ${em} dal giocatore a cui è collegata?`)) return;
   try { const j = await api("/svincola", { email: em }); scrivi("o-svin", `Fatto: ${j.email} non è più collegata a nessun giocatore.`); } catch (e) { scrivi("o-svin", e.message); }
+});
+$("b-canc").addEventListener("click", async () => {
+  const nick = $("q-canc").value.trim();
+  if (!nick) return;
+  try {
+    const prova = await api("/cancella", { nick });
+    if (!prova.da_cancellare) { scrivi("o-canc", `Nessun giocatore con il nickname «${nick}».`); return; }
+    if (!confirm(`Cancellare per sempre «${nick}» con pronostici, punti ed email? Non si può annullare.`)) return;
+    const j = await api("/cancella", { nick, conferma: "si" });
+    scrivi("o-canc", `Fatto: cancellati tutti i dati di «${j.nickname}» (${j.cancellate} voci).`);
+  } catch (e) { scrivi("o-canc", e.message); }
 });
 if (chiave) entra();

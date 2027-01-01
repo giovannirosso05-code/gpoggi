@@ -10,16 +10,35 @@
 // Un voto per indirizzo IP (conservato solo come impronta, per 7 giorni) e per gara: limite contro i voti ripetuti, non una garanzia.
 // Solo il sito può leggere le risposte dal browser (prima: qualunque sito). Le chiamate dirette senza browser non hanno Origin e restano possibili.
 const ORIGINI = ["https://gpoggi.it", "https://www.gpoggi.it"];
-let CORS = { "Access-Control-Allow-Origin": ORIGINI[0], "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Vary": "Origin" };
+let CORS = { "Access-Control-Allow-Origin": ORIGINI[0], "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type, Authorization", "Vary": "Origin" };
 const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { "Content-Type": "application/json", "X-Content-Type-Options": "nosniff", "Cache-Control": "no-store", ...CORS } });
 const impronta = async (t) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)))].slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
 
 // Ora di partenza delle gare (file del sito, aggiornato a ogni giro dei dati): serve a chiudere i voti e a tenere nascosto il podio scelto fino al via.
 let orariCache = { t: 0, v: null };
-// Chiave di chi gestisce il sito: spazi e "a capo" all'inizio o alla fine non contano (capita incollandola in Cloudflare)
-function chiaveOk(url, env) {
+// Comandi di chi gestisce il sito (pannello admin-gp-oggi.html). Sempre POST, con la chiave nell'intestazione "Authorization: Bearer ..." e i dati nel corpo:
+// così chiave ed email non finiscono negli indirizzi e quindi nei registri.
+const COMANDI_ADMIN = ["/sospetti", "/vincitore", "/voti-admin", "/consigli-admin", "/ripristina", "/svincola", "/cancella"];
+const MAX_ERRORI = 5, BLOCCO = 3600;   // chiavi sbagliate ammesse per connessione, poi un'ora di blocco
+// Si confrontano le impronte, sempre tutte intere: il tempo di risposta non dice quanto la chiave provata somiglia a quella vera.
+async function stessaChiave(a, b) {
+  const [x, y] = await Promise.all([a, b].map(async (t) => new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)))));
+  let diverse = 0;
+  for (let i = 0; i < x.length; i++) diverse |= x[i] ^ y[i];
+  return diverse === 0;
+}
+// null se la chiave è giusta, altrimenti la risposta da dare. Spazi e "a capo" all'inizio o alla fine non contano (capita incollandola in Cloudflare).
+// KV si aggiorna con qualche secondo di ritardo: il blocco frena i tentativi, ma la difesa vera è una chiave lunga e casuale.
+async function rifiutoAdmin(req, env) {
   const vera = String(env.ADMIN_KEY || "").trim();
-  return !!vera && (url.searchParams.get("k") || "").trim() === vera;
+  const data = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "").trim();
+  if (!vera || !data) return new Response("non trovato", { status: 404, headers: CORS });
+  const conto = `limite:admin:${await impronta((req.headers.get("CF-Connecting-IP") || "") + "|admin")}`;
+  const errori = Number((await env.VOTI.get(conto)) || 0);
+  if (errori >= MAX_ERRORI) return json({ errore: "troppi tentativi sbagliati, riprova tra un'ora" }, 429);
+  if (await stessaChiave(data, vera)) return null;
+  await env.VOTI.put(conto, String(errori + 1), { expirationTtl: BLOCCO });
+  return new Response("non trovato", { status: 404, headers: CORS });
 }
 
 async function orariGara() {
@@ -53,6 +72,14 @@ export default {
     // da un altro sito niente scritture (i browser mandano sempre Origin con i POST)
     if (req.method === "POST" && origine && !ORIGINI.includes(origine)) return json({ errore: "origine non consentita" }, 403);
     const url = new URL(req.url);
+    const comando = COMANDI_ADMIN.includes(url.pathname);
+    let dati = {};
+    if (comando) {
+      if (req.method !== "POST") return json({ errore: "metodo non consentito" }, 405);
+      const rifiuto = await rifiutoAdmin(req, env);
+      if (rifiuto) return rifiuto;
+      dati = (await req.json().catch(() => null)) || {};
+    }
     // dice solo se la chiave admin è impostata (mai il valore): serve a capire perché il pannello non entra
     if (req.method === "GET" && url.pathname === "/admin-stato") return json({ chiave_impostata: !!String(env.ADMIN_KEY || "").trim() });
     if (req.method === "GET" && url.pathname === "/pronostici") {
@@ -76,9 +103,8 @@ export default {
       }
       return json({ pronostici: out });
     }
-    if (req.method === "GET" && url.pathname === "/sospetti") {
+    if (url.pathname === "/sospetti") {
       // Solo per chi gestisce il sito: nickname collegati tra loro (stessa connessione o stesso dispositivo). Serve il segreto ADMIN_KEY impostato in Cloudflare.
-      if (!chiaveOk(url, env)) return new Response("non trovato", { status: 404 });
       const perConn = {}, perDisp = {};
       let cursor;
       for (let i = 0; i < 10; i++) {
@@ -95,11 +121,10 @@ export default {
       const raggruppa = (m, tipo) => Object.entries(m).filter(([, n]) => Object.keys(n).length >= 2).map(([chiave, n]) => ({ tipo, chiave, nickname: Object.entries(n).map(([nick, g]) => ({ nick, gare: g.size })) }));
       return json({ sospetti: [...raggruppa(perDisp, "stesso dispositivo"), ...raggruppa(perConn, "stessa connessione")] });
     }
-    if (req.method === "GET" && url.pathname === "/vincitore") {
-      // Solo per chi gestisce il sito: email salvata per un nickname (serve ADMIN_KEY). Uso: /vincitore?k=CHIAVE&nick=NICKNAME
-      if (!chiaveOk(url, env)) return new Response("non trovato", { status: 404 });
-      let cerca = (url.searchParams.get("nick") || "").trim().toLowerCase();
-      const emailCerca = normalizzaEmail(url.searchParams.get("email"));
+    if (url.pathname === "/vincitore") {
+      // Solo per chi gestisce il sito: email salvata per un nickname (serve ADMIN_KEY). Dati: nick oppure email
+      let cerca = String(dati.nick || "").trim().toLowerCase();
+      const emailCerca = normalizzaEmail(dati.email);
       const idDaEmail = emailCerca ? await env.VOTI.get(`mailacc:${await impronta(emailCerca)}`) : null;
       if (emailCerca && !idDaEmail) return json({ email: emailCerca, nickname: null, nota: "nessun giocatore collegato a questa email" });
       const trovati = {};
@@ -118,9 +143,8 @@ export default {
       }
       return json({ nickname: cerca, email: Object.entries(trovati).map(([id, email]) => ({ id, email })) });
     }
-    if (req.method === "GET" && url.pathname === "/voti-admin") {
+    if (url.pathname === "/voti-admin") {
       // Solo per chi gestisce il sito: tutti i pronostici con il podio scelto (anche prima del via). Serve ADMIN_KEY.
-      if (!chiaveOk(url, env)) return new Response("non trovato", { status: 404 });
       const voti = [];
       let cursor;
       for (let i = 0; i < 10; i++) {
@@ -131,9 +155,8 @@ export default {
       }
       return json({ voti });
     }
-    if (req.method === "GET" && url.pathname === "/consigli-admin") {
+    if (url.pathname === "/consigli-admin") {
       // Solo per chi gestisce il sito: gli ultimi consigli dei visitatori (i più recenti per primi). Serve ADMIN_KEY.
-      if (!chiaveOk(url, env)) return new Response("non trovato", { status: 404 });
       const chiavi = [];
       let cursor;
       for (let i = 0; i < 5; i++) {
@@ -146,11 +169,10 @@ export default {
       const consigli = await Promise.all(ultimi.map(async (k) => ({ quando: k.split(":").slice(1, -1).join(":"), ...JSON.parse((await env.VOTI.get(k)) || "{}") })));
       return json({ consigli, totale: chiavi.length });
     }
-    if (req.method === "GET" && url.pathname === "/ripristina") {
+    if (url.pathname === "/ripristina") {
       // Solo per chi gestisce il sito: "password dimenticata". Dà al giocatore un NUOVO codice di recupero e sposta lì i suoi punti.
-      // Prima controlla che chi scrive sia davvero il titolare (la mail deve essere quella salvata: vedi /vincitore). Uso: /ripristina?k=CHIAVE&nick=NICKNAME
-      if (!chiaveOk(url, env)) return new Response("non trovato", { status: 404 });
-      const cerca = (url.searchParams.get("nick") || "").trim().toLowerCase();
+      // Prima controlla che chi scrive sia davvero il titolare (la mail deve essere quella salvata: vedi /vincitore). Dati: nick
+      const cerca = String(dati.nick || "").trim().toLowerCase();
       if (!cerca) return json({ errore: "manca il nickname" }, 400);
       const voci = [];
       let cursor;
@@ -181,19 +203,17 @@ export default {
       }
       return json({ nickname: nickVero, codice, nota: "Manda questo codice all'email salvata. Il giocatore lo inserisce in 'Riprendi il tuo nickname' con il nickname." });
     }
-    if (req.method === "GET" && url.pathname === "/svincola") {
-      // Solo per chi gestisce il sito: libera un'email dal giocatore a cui è collegata (per chi ha perso il codice). Uso: /svincola?k=CHIAVE&email=INDIRIZZO
-      if (!chiaveOk(url, env)) return new Response("non trovato", { status: 404 });
-      const em = normalizzaEmail(url.searchParams.get("email"));
+    if (url.pathname === "/svincola") {
+      // Solo per chi gestisce il sito: libera un'email dal giocatore a cui è collegata (per chi ha perso il codice). Dati: email
+      const em = normalizzaEmail(dati.email);
       if (!em) return json({ errore: "email non valida" }, 400);
       await env.VOTI.delete(`mailacc:${await impronta(em)}`);
       return json({ ok: true, email: em });
     }
-    if (req.method === "GET" && url.pathname === "/cancella") {
+    if (url.pathname === "/cancella") {
       // Solo per chi gestisce il sito: cancella TUTTI i dati di un giocatore del pronostico (pronostici, nickname, email), per le richieste di cancellazione arrivate per email.
-      // Uso: /cancella?k=CHIAVE&nick=NICKNAME&conferma=si  (senza conferma=si mostra soltanto cosa verrebbe cancellato)
-      if (!chiaveOk(url, env)) return new Response("non trovato", { status: 404 });
-      const cerca = (url.searchParams.get("nick") || "").trim().toLowerCase();
+      // Dati: nick, conferma: "si" (senza conferma mostra soltanto quante voci verrebbero cancellate)
+      const cerca = String(dati.nick || "").trim().toLowerCase();
       if (!cerca) return json({ errore: "manca il nickname" }, 400);
       const ids = new Set(), chiavi = [];
       let cursor;
@@ -210,7 +230,7 @@ export default {
         if (em) chiavi.push(`mailacc:${await impronta(em)}`);
       }
       const uniche = [...new Set(chiavi)];
-      if (url.searchParams.get("conferma") !== "si") return json({ nickname: cerca, da_cancellare: uniche.length, nota: "aggiungi &conferma=si per cancellare" });
+      if (dati.conferma !== "si") return json({ nickname: cerca, da_cancellare: uniche.length, nota: "manda conferma: si per cancellare" });
       for (const k of uniche) await env.VOTI.delete(k);
       return json({ nickname: cerca, cancellate: uniche.length });
     }

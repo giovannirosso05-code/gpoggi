@@ -1,6 +1,126 @@
 {
- "generato_il": "2027-01-01T01:36:55+00:00",
+ "generato_il": "2027-01-01T13:32:23+00:00",
  "articoli": [
+  {
+   "titolo": "Quanto guadagnano i piloti di MotoGP? La classifica degli stipendi: sarà rivoluzione senza Marc Marquez",
+   "estratto": "Il Mondiale MotoGP 2027 prenderà il via nel weekend del 5-7 marzo col GP della Thailandia. Sarà il circuito di Buriram a tenere a battesimo questa lunghissima stagione, che potrebbe riservare…",
+   "fonte": "OA Sport",
+   "serie": "MotoGP",
+   "url": "https://www.oasport.it/2027/01/quanto-guadagnano-i-piloti-di-motogp-la-classifica-degli-stipendi-sara-rivoluzione-senza-marc-marquez/",
+   "pubblicato": "2027-01-01T10:00:07+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 1.1,
+   "testate": 2
+  },
+  {
+   "titolo": "Kimi-Jannik, che match!",
+   "estratto": "Antonelli batte Sinner nella corsa al titolo di Sportivo dell’Anno in una indagine condotta tra gli italiani dall’Osservatorio Excellera",
+   "fonte": "Tuttosport",
+   "serie": "F1",
+   "url": "https://www.tuttosport.com/news/formula-1/2027/01/01-153606217/kimi-jannik_che_match_/",
+   "pubblicato": "2027-01-01T09:30:30+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 11.0,
+   "testate": 1
+  },
+  {
+   "titolo": "Quanto guadagnano i piloti di F1? La classifica degli stipendi: Antonelli solo sesto! Verstappen il Paperone",
+   "estratto": "Il Mondiale F1 2027 incomincerà nel weekend del 24-27 febbraio con il GP del Bahrain e durerà ben nove mesi, tra l’altro alcuni ritocchi nel regolamento potrebbero rimescolare le carte in tavola e…",
+   "fonte": "OA Sport",
+   "serie": "F1",
+   "url": "https://www.oasport.it/2027/01/quanto-guadagnano-i-piloti-di-f1-la-classifica-degli-stipendi-antonelli-solo-sesto-verstappen-il-paperone/",
+   "pubblicato": "2027-01-01T07:00:11+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 18.4,
+   "testate": 3
+  },
+  {
+   "titolo": "Scheckter contro Verstappen: “Bullizza tutti, fossi stato in Hamilton avrei fatto la stessa cosa a Copse”",
+   "estratto": "Jody Scheckter si è scagliato contro Max Verstappen, reo di essere troppo aggressivo",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/scheckter-contro-verstappen-bullizza-tutti-fossi-stato-in-hamilton-avrei-fatto-la-stessa-cosa-a-copse",
+   "pubblicato": "2027-01-01T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.4,
+   "testate": 1
+  },
+  {
+   "titolo": "Montoya: “Inverno a Maranello per Leclerc? Doveva andarci 4 mesi fa quando veniva progettata la Ferrari SF-27”",
+   "estratto": "Il pilota della Rossa ha deciso di spostare temporaneamente la famiglia vicino alla sede della Scuderia",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/ferrari-montoya-leclerc-inverno-maranello-bianca-sf27-doveva-pensarci-4-mesi-fa",
+   "pubblicato": "2027-01-01T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 25.4,
+   "testate": 2
+  },
+  {
+   "titolo": "Zak Brown ai tifosi Papaya: “Puntiamo alla Tripla Corona”",
+   "estratto": "Con una lettera aperta, il CEO della McLaren non ha nascosto il grande, principale obiettivo per la prossima stagione",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/zak-brown-tifosi-papaya-puntiamo-alla-tripla-corona-monaco-lemans-indianapolis",
+   "pubblicato": "2027-01-01T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 7.4,
+   "testate": 1
+  },
+  {
+   "titolo": "Il motorsport in TV nel 2027: dove vederlo",
+   "estratto": "Tutti i canali televisivi e streaming che trasmetterranno gli appuntamenti di ogni campionato, a due o quattro ruote, nella prossima stagione",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-orari/motorsport-tv-2027-dove-vederlo-f1-motogp-sky-tv8-eurosport-discovery-hbomax-programmazione-dazn",
+   "pubblicato": "2027-01-01T07:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": -9.6,
+   "testate": 1
+  },
+  {
+   "titolo": "Quanto guadagnerà Kimi Antonelli nel 2027: da Toto Wolff arriva un aumento da capogiro",
+   "estratto": "Il compenso si moltiplicherà di 5 o 6 volte, ma potrebbe non essere lui comunque il più pagato nel box Mercedes",
+   "fonte": "FormulaPassion",
+   "serie": "F1",
+   "url": "https://www.formulapassion.it/f1/f1-news/quanto-guadagna-kimi-antonelli-2027-aumento-stipendio-capogiro-mercedes-toto-wolff",
+   "pubblicato": "2027-01-01T07:00:00+00:00",
+   "tipo": null,
+   "citazione": false,
+   "punteggio": 20.4,
+   "testate": 2
+  },
+  {
+   "titolo": "La MotoGP 2027 secondo Rossi: “Bezzecchi e Bagnaia partiranno per vincere il titolo, ma c’è anche Acosta”",
+   "estratto": "Il 'Dottore' ha indicato i maggiori candidati alla conquista del prossimo mondiale, commentando anche il nuovo format della MotoGP",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/rossi-guarda-al-2027-bezzecchi-bagnaia-partiranno-per-vincere-il-titolo-ma-anche-acosta",
+   "pubblicato": "2027-01-01T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 25.4,
+   "testate": 2
+  },
+  {
+   "titolo": "Agostini approva la rivoluzione 2027: “Emergerà di nuovo il talento del pilota. E Bagnaia…”",
+   "estratto": "Il 15 volte campione del mondo è convinto che il nuovo regolamento della MotoGP regalerà spettacolo e aiuterà la rinascita di Pecco",
+   "fonte": "FormulaPassion",
+   "serie": "MotoGP",
+   "url": "https://www.formulapassion.it/motogp/motogp-news/agostini-approva-la-rivoluzione-2027-emergera-di-nuovo-il-talento-del-pilota-e-bagnaia",
+   "pubblicato": "2027-01-01T07:00:00+00:00",
+   "tipo": "dichiarazione",
+   "citazione": true,
+   "punteggio": 15.4,
+   "testate": 1
+  },
   {
    "titolo": "F1 | Ecco come Red Bull ha fatto grandi progressi con il suo motore nel 2026 senza aggiornamenti ADUO",
    "estratto": "C'è stata notevole sorpresa quando l'esito del primo periodo ADUO (Additional Development and Upgrade Opportunities) è filtrato nel paddock della Formula 1 a Monaco. Era stata Red Bull, e non…",
@@ -10,7 +130,7 @@
    "pubblicato": "2026-12-31T16:01:33+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.4,
+   "punteggio": -5.4,
    "testate": 1
   },
   {
@@ -22,8 +142,8 @@
    "pubblicato": "2026-12-31T14:02:19+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.9,
-   "testate": 1
+   "punteggio": 4.1,
+   "testate": 2
   },
   {
    "titolo": "Acosta e Fernandez, la 16° formazione diversa Ducati dal suo debutto in MotoGP",
@@ -34,7 +154,7 @@
    "pubblicato": "2026-12-31T11:30:24+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 4.5,
+   "punteggio": 1.5,
    "testate": 1
   },
   {
@@ -46,7 +166,7 @@
    "pubblicato": "2026-12-31T10:01:04+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": 12.1,
+   "punteggio": 9.1,
    "testate": 1
   },
   {
@@ -58,7 +178,7 @@
    "pubblicato": "2026-12-31T09:30:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 9.0,
+   "punteggio": 6.0,
    "testate": 1
   },
   {
@@ -70,7 +190,7 @@
    "pubblicato": "2026-12-31T09:15:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.1,
+   "punteggio": -7.1,
    "testate": 1
   },
   {
@@ -82,7 +202,7 @@
    "pubblicato": "2026-12-31T09:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.8,
+   "punteggio": -2.1,
    "testate": 1
   },
   {
@@ -94,7 +214,7 @@
    "pubblicato": "2026-12-31T08:45:54+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.8,
+   "punteggio": 0.8,
    "testate": 1
   },
   {
@@ -106,7 +226,7 @@
    "pubblicato": "2026-12-31T08:44:10+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.8,
+   "punteggio": 0.8,
    "testate": 1
   },
   {
@@ -118,7 +238,7 @@
    "pubblicato": "2026-12-31T08:15:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 0.7,
+   "punteggio": -2.3,
    "testate": 1
   },
   {
@@ -130,19 +250,19 @@
    "pubblicato": "2026-12-31T08:08:02+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 18.6,
+   "punteggio": 15.6,
    "testate": 2
   },
   {
-   "titolo": "Da Ferrari ad Aston Martin: le migliori trovate tecniche del 2026",
-   "estratto": "La Ferrari ha fatto scuola con tre soluzioni, ma non è l’unica: ecco gli oscar per le migliori trovate tecniche del 2026",
+   "titolo": "I record personali positivi e negativi dei piloti dopo la stagione 2026",
+   "estratto": "Le statistiche di buona parte dei piloti che hanno preso parte all'ultimo mondiale, tra numeri record e curiosità negative",
    "fonte": "FormulaPassion",
    "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/ferrari-aston-martin-migliori-trovate-tecniche-2026",
+   "url": "https://www.formulapassion.it/f1/f1-news/record-personali-positivi-negativi-dei-piloti-dopo-stagione-2026-antonelli-leclerc-hamilton-ferrari",
    "pubblicato": "2026-12-31T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 3.3,
+   "punteggio": -7.6,
    "testate": 1
   },
   {
@@ -154,19 +274,19 @@
    "pubblicato": "2026-12-31T07:00:00+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 8.3,
+   "punteggio": 5.4,
    "testate": 1
   },
   {
-   "titolo": "I record personali positivi e negativi dei piloti dopo la stagione 2026",
-   "estratto": "Le statistiche di buona parte dei piloti che hanno preso parte all'ultimo mondiale, tra numeri record e curiosità negative",
+   "titolo": "Da Ferrari ad Aston Martin: le migliori trovate tecniche del 2026",
+   "estratto": "La Ferrari ha fatto scuola con tre soluzioni, ma non è l’unica: ecco gli oscar per le migliori trovate tecniche del 2026",
    "fonte": "FormulaPassion",
    "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/record-personali-positivi-negativi-dei-piloti-dopo-stagione-2026-antonelli-leclerc-hamilton-ferrari",
+   "url": "https://www.formulapassion.it/f1/f1-analisi-tecnica/ferrari-aston-martin-migliori-trovate-tecniche-2026",
    "pubblicato": "2026-12-31T07:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.7,
+   "punteggio": 0.4,
    "testate": 1
   },
   {
@@ -178,7 +298,7 @@
    "pubblicato": "2026-12-31T07:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 9.3,
+   "punteggio": 6.4,
    "testate": 1
   },
   {
@@ -190,7 +310,7 @@
    "pubblicato": "2026-12-30T18:45:09+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.7,
+   "punteggio": -5.7,
    "testate": 1
   },
   {
@@ -202,8 +322,8 @@
    "pubblicato": "2026-12-30T16:15:18+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.3,
-   "testate": 1
+   "punteggio": 6.7,
+   "testate": 2
   },
   {
    "titolo": "MotoGP | Jarvis: \"Rossi ha cambiato la mentalità e la dinamica in Yamaha, ci ha dato una nuova motivazione\"",
@@ -214,7 +334,7 @@
    "pubblicato": "2026-12-30T14:14:49+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.2,
+   "punteggio": 1.2,
    "testate": 1
   },
   {
@@ -226,7 +346,7 @@
    "pubblicato": "2026-12-30T14:03:02+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.1,
+   "punteggio": 1.1,
    "testate": 1
   },
   {
@@ -238,7 +358,7 @@
    "pubblicato": "2026-12-30T13:53:12+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -0.9,
+   "punteggio": -3.9,
    "testate": 1
   },
   {
@@ -250,7 +370,7 @@
    "pubblicato": "2026-12-30T12:54:57+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 13.8,
+   "punteggio": 10.8,
    "testate": 2
   },
   {
@@ -262,7 +382,7 @@
    "pubblicato": "2026-12-30T12:11:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 0.6,
+   "punteggio": -2.3,
    "testate": 2
   },
   {
@@ -274,8 +394,8 @@
    "pubblicato": "2026-12-30T11:46:42+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.5,
-   "testate": 1
+   "punteggio": 2.6,
+   "testate": 2
   },
   {
    "titolo": "Antonelli campione ma per la F1 il top è Verstappen",
@@ -286,7 +406,7 @@
    "pubblicato": "2026-12-30T11:02:34+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.6,
+   "punteggio": -4.6,
    "testate": 1
   },
   {
@@ -298,7 +418,7 @@
    "pubblicato": "2026-12-30T11:00:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.7,
+   "punteggio": -12.6,
    "testate": 1
   },
   {
@@ -310,7 +430,7 @@
    "pubblicato": "2026-12-30T10:43:45+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 18.3,
+   "punteggio": 15.3,
    "testate": 3
   },
   {
@@ -322,8 +442,8 @@
    "pubblicato": "2026-12-30T10:30:00+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 8.2,
-   "testate": 2
+   "punteggio": -4.8,
+   "testate": 1
   },
   {
    "titolo": "F1 | Ben Sulayem: \"Correte in Medio Oriente, o vi sospendo la Superlicenza\"",
@@ -334,7 +454,7 @@
    "pubblicato": "2026-12-30T09:32:42+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 5.0,
+   "punteggio": 2.0,
    "testate": 2
   },
   {
@@ -346,7 +466,7 @@
    "pubblicato": "2026-12-30T09:14:01+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.1,
+   "punteggio": -8.1,
    "testate": 1
   },
   {
@@ -358,7 +478,7 @@
    "pubblicato": "2026-12-30T08:44:04+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 12.8,
+   "punteggio": 9.8,
    "testate": 2
   },
   {
@@ -370,7 +490,7 @@
    "pubblicato": "2026-12-30T08:34:04+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.3,
+   "punteggio": -8.2,
    "testate": 1
   },
   {
@@ -382,8 +502,8 @@
    "pubblicato": "2026-12-30T08:20:41+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -5.3,
-   "testate": 1
+   "punteggio": 1.7,
+   "testate": 2
   },
   {
    "titolo": "Sport più seguiti in Italia: F1 al 2° posto tra gli under 35, Antonelli lo sportivo dell’anno",
@@ -394,7 +514,7 @@
    "pubblicato": "2026-12-30T07:54:12+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 7.6,
+   "punteggio": 4.6,
    "testate": 2
   },
   {
@@ -406,7 +526,7 @@
    "pubblicato": "2026-12-30T07:39:49+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -10.5,
+   "punteggio": -13.5,
    "testate": 1
   },
   {
@@ -418,44 +538,8 @@
    "pubblicato": "2026-12-30T07:00:06+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": 4.3,
+   "punteggio": 1.4,
    "testate": 2
-  },
-  {
-   "titolo": "Affidabilità, Aston Martin umiliata: percorsi oltre 3000 km in meno dei rivali. Ferrari è seconda dietro Mercedes",
-   "estratto": "Il nuovo regolamento tecnico ha prodotto risultati molto diversi tra i vari team riguardo l'affidabilità delle monoposto",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/affidabilita-aston-martin-umiliata-percorsi-oltre-3000-km-in-meno-dei-rivali-ferrari-e-seconda-dietro-mercedes",
-   "pubblicato": "2026-12-30T07:00:00+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": 7.3,
-   "testate": 2
-  },
-  {
-   "titolo": "Verstappen, la sentenza che chiude il 2026: “Le nuove regole non sono piaciute a nessuno”",
-   "estratto": "Il quattro volte campione del mondo non fa retromarcia nel valutare la \"nuova\" F1. E infatti elegge il weekend della 24 Ore del Nurburgring come il suo migliore del 2026",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/verstappen-sentenza-chiude-2026-nuove-regole-non-sono-piaciute-a-nessuno",
-   "pubblicato": "2026-12-30T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -5.7,
-   "testate": 1
-  },
-  {
-   "titolo": "Mekies: “Il finale di 2026 non ci dà un vantaggio sul ’27. Dobbiamo prenderci rischi enormi, e sarà lotta a 4”",
-   "estratto": "Laurent Mekies non crede in un duello Red Bull-Mercedes per il 2027 ma prevede grande equilibrio al vertice",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/red-bull-mekies-finale-di-2026-non-ci-da-un-vantaggio-sul-27-dobbiamo-prenderci-rischi-enormi-sara-lotta-a-4",
-   "pubblicato": "2026-12-30T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -5.7,
-   "testate": 1
   },
   {
    "titolo": "F1, Verstappen preferito ad Antonelli dai team principal come miglior pilota del 2026",
@@ -466,7 +550,7 @@
    "pubblicato": "2026-12-29T21:12:17+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 14.9,
+   "punteggio": 11.9,
    "testate": 3
   },
   {
@@ -478,7 +562,7 @@
    "pubblicato": "2026-12-29T17:31:21+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -9.0,
+   "punteggio": -12.0,
    "testate": 1
   },
   {
@@ -490,7 +574,7 @@
    "pubblicato": "2026-12-29T16:29:19+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -9.3,
+   "punteggio": -12.3,
    "testate": 1
   },
   {
@@ -502,8 +586,8 @@
    "pubblicato": "2026-12-29T16:15:16+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -14.3,
-   "testate": 1
+   "punteggio": -7.3,
+   "testate": 2
   },
   {
    "titolo": "MotoGP | Chi è caduto di più durante la stagione 2026?",
@@ -514,20 +598,8 @@
    "pubblicato": "2026-12-29T15:14:52+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -4.6,
+   "punteggio": -7.6,
    "testate": 2
-  },
-  {
-   "titolo": "Wolff: “Traiettoria preoccupante per il 2027. Nel finale di Mondiale forti solo in Qatar”",
-   "estratto": "La Mercedes ha vinto \"solo\" un GP degli ultimi cinque nel 2026, e Toto Wolff ha lanciato l'allarme a Brackley",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/wolff-traiettoria-preoccupante-per-il-2027-nel-finale-di-mondiale-forti-solo-in-qatar-mercedes-antonelli-russell",
-   "pubblicato": "2026-12-29T15:06:20+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -9.6,
-   "testate": 1
   },
   {
    "titolo": "F1 | Verstappen davanti ad Antonelli: per i team principal è l'olandese il miglior pilota del 2026",
@@ -538,20 +610,8 @@
    "pubblicato": "2026-12-29T14:21:56+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": 13.2,
+   "punteggio": 10.2,
    "testate": 3
-  },
-  {
-   "titolo": "Ben Sulayem sfida i paperoni della F1: “Alcuni guadagnano 110 milioni…se dico che serve un tetto agli ingaggi si arrabbiano”",
-   "estratto": "Il presidente FIA Ben Sulayem è favorevole a un tetto massimo degli stipendi in F1",
-   "fonte": "FormulaPassion",
-   "serie": "F1",
-   "url": "https://www.formulapassion.it/f1/f1-news/ben-sulayem-sfida-i-paperoni-hamilton-verstappen-alcuni-guadagnano-110-milioni-se-dico-che-serve-un-tetto-agli-ingaggi-si-arrabbiano",
-   "pubblicato": "2026-12-29T14:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -9.9,
-   "testate": 1
   },
   {
    "titolo": "Antonelli fa il pieno di bonus. Il Paperone? Verstappen",
@@ -562,8 +622,8 @@
    "pubblicato": "2026-12-29T10:28:24+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -7.8,
-   "testate": 1
+   "punteggio": -0.8,
+   "testate": 2
   },
   {
    "titolo": "Agostini-Rossi, nessun chiarimento: “La sua replica è stata volgare ma per me la vicenda è chiusa”",
@@ -574,7 +634,7 @@
    "pubblicato": "2026-12-29T09:49:01+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.9,
+   "punteggio": -5.9,
    "testate": 1
   },
   {
@@ -586,7 +646,7 @@
    "pubblicato": "2026-12-29T09:15:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.1,
+   "punteggio": -14.1,
    "testate": 1
   },
   {
@@ -598,7 +658,7 @@
    "pubblicato": "2026-12-29T09:03:43+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": 7.9,
+   "punteggio": 4.9,
    "testate": 2
   },
   {
@@ -610,7 +670,7 @@
    "pubblicato": "2026-12-29T08:00:04+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -10.4,
+   "punteggio": -13.4,
    "testate": 1
   },
   {
@@ -622,7 +682,7 @@
    "pubblicato": "2026-12-28T20:12:38+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -15.4,
+   "punteggio": -18.3,
    "testate": 1
   },
   {
@@ -634,7 +694,7 @@
    "pubblicato": "2026-12-28T16:14:07+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.3,
+   "punteggio": -19.3,
    "testate": 1
   },
   {
@@ -646,7 +706,7 @@
    "pubblicato": "2026-12-28T15:06:53+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.6,
+   "punteggio": -19.6,
    "testate": 1
   },
   {
@@ -658,7 +718,7 @@
    "pubblicato": "2026-12-28T14:06:35+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -16.9,
+   "punteggio": -19.9,
    "testate": 1
   },
   {
@@ -670,7 +730,7 @@
    "pubblicato": "2026-12-28T12:30:25+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -2.3,
+   "punteggio": -5.3,
    "testate": 2
   },
   {
@@ -682,7 +742,7 @@
    "pubblicato": "2026-12-28T11:00:11+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -4.7,
+   "punteggio": -7.6,
    "testate": 1
   },
   {
@@ -694,7 +754,7 @@
    "pubblicato": "2026-12-28T10:34:30+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -12.8,
+   "punteggio": -15.7,
    "testate": 1
   },
   {
@@ -706,7 +766,7 @@
    "pubblicato": "2026-12-28T10:12:05+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -9.9,
+   "punteggio": -12.8,
    "testate": 1
   },
   {
@@ -718,7 +778,7 @@
    "pubblicato": "2026-12-28T09:17:31+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -4.1,
+   "punteggio": -7.1,
    "testate": 1
   },
   {
@@ -730,7 +790,7 @@
    "pubblicato": "2026-12-28T08:26:16+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -13.3,
+   "punteggio": -16.3,
    "testate": 1
   },
   {
@@ -742,7 +802,7 @@
    "pubblicato": "2026-12-27T18:14:08+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -1.8,
+   "punteggio": -4.8,
    "testate": 3
   },
   {
@@ -754,8 +814,8 @@
    "pubblicato": "2026-12-27T17:44:29+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -9.0,
-   "testate": 1
+   "punteggio": -1.9,
+   "testate": 2
   },
   {
    "titolo": "MotoGP | Pedrosa racconta com'è stata la sua conversazione con Marquez quando Marc valutava il ritiro",
@@ -766,8 +826,8 @@
    "pubblicato": "2026-12-27T17:00:21+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -16.2,
-   "testate": 1
+   "punteggio": -9.1,
+   "testate": 2
   },
   {
    "titolo": "MotoGP | Diogo Moreira si scusa dopo il suo incidente la notte di Natale",
@@ -778,7 +838,7 @@
    "pubblicato": "2026-12-27T15:59:21+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -2.4,
+   "punteggio": -5.4,
    "testate": 3
   },
   {
@@ -790,7 +850,7 @@
    "pubblicato": "2026-12-27T15:38:06+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": -14.5,
+   "punteggio": -17.5,
    "testate": 1
   },
   {
@@ -802,7 +862,7 @@
    "pubblicato": "2026-12-27T15:00:51+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -12.7,
+   "punteggio": -15.6,
    "testate": 2
   },
   {
@@ -814,7 +874,7 @@
    "pubblicato": "2026-12-27T14:39:59+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -16.7,
+   "punteggio": -19.7,
    "testate": 1
   },
   {
@@ -826,7 +886,7 @@
    "pubblicato": "2026-12-27T14:03:38+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -22.9,
+   "punteggio": -25.9,
    "testate": 1
   },
   {
@@ -838,7 +898,7 @@
    "pubblicato": "2026-12-27T10:02:57+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -3.9,
+   "punteggio": -6,
    "testate": 3
   },
   {
@@ -850,7 +910,7 @@
    "pubblicato": "2026-12-27T10:00:15+00:00",
    "tipo": null,
    "citazione": false,
-   "punteggio": -13.9,
+   "punteggio": -16,
    "testate": 2
   },
   {
@@ -862,7 +922,7 @@
    "pubblicato": "2026-12-27T09:15:03+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -19.1,
+   "punteggio": -21,
    "testate": 1
   },
   {
@@ -874,7 +934,7 @@
    "pubblicato": "2026-12-27T08:49:40+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -11.2,
+   "punteggio": -13,
    "testate": 1
   },
   {
@@ -886,7 +946,7 @@
    "pubblicato": "2026-12-27T08:21:55+00:00",
    "tipo": "social",
    "citazione": true,
-   "punteggio": -8.3,
+   "punteggio": -10,
    "testate": 1
   },
   {
@@ -898,7 +958,7 @@
    "pubblicato": "2026-12-27T07:54:18+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -10.4,
+   "punteggio": -12,
    "testate": 1
   },
   {
@@ -910,8 +970,8 @@
    "pubblicato": "2026-12-27T07:43:45+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -10.5,
-   "testate": 1
+   "punteggio": -2,
+   "testate": 2
   },
   {
    "titolo": "Sfida Acosta-Fernandez, il manager di Raúl lo sprona: “Pedro straordinario, averlo al fianco sarà una motivazione”",
@@ -922,7 +982,7 @@
    "pubblicato": "2026-12-27T07:00:00+00:00",
    "tipo": "intervista",
    "citazione": true,
-   "punteggio": -18.7,
+   "punteggio": -20,
    "testate": 1
   },
   {
@@ -1078,8 +1138,8 @@
    "pubblicato": "2026-12-25T14:55:56+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -3,
-   "testate": 2
+   "punteggio": -13,
+   "testate": 1
   },
   {
    "titolo": "MotoGP | Gli 8 anni di Quartararo in Yamaha: dalla rapida ascesa alla dolorosa separazione",
@@ -1378,68 +1438,8 @@
    "pubblicato": "2026-12-23T10:15:58+00:00",
    "tipo": "dichiarazione",
    "citazione": true,
-   "punteggio": -17,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Haas, il carattere di chi sa reagire: perché il 7° posto vale molto più di quanto dica la classifica",
-   "estratto": "Per comprendere e raccontare la stagione 2026 della Haas, il punto di partenza più significativo è forse proprio la sua conclusione, quel decimo posto conquistato da Oliver Bearman ad Abu Dhabi che…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-haas-la-forza-di-saper-reagire-perche-il-7-posto-vale-molto-piu-della-classifica/10884557/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-23T10:06:16+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -34,
-   "testate": 1
-  },
-  {
-   "titolo": "F1 | Ferrari: Elkann e Vigna si danno tempo sul team principal, la scelta di gennaio sarà condivisa",
-   "estratto": "Jonh Elkann tenta Christian Horner, Benedetto Vigna che ha assunto l’interim da team principal dopo le dimissioni di Fred Vasseur, ha nella sua lista Massimo Rivola oltre ad aver avviato un “casting”…",
-   "fonte": "Motorsport.com",
-   "serie": "F1",
-   "url": "https://it.motorsport.com/f1/news/f1-ferrari-elkann-e-vigna-sono-in-rotta-sul-team-principal-o-stanno-facendo-una-manovra-a-tenaglia/10884559/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=it",
-   "pubblicato": "2026-12-23T09:29:19+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -12,
+   "punteggio": -7,
    "testate": 2
-  },
-  {
-   "titolo": "Ferrari, torna in voga Horner: la situazione e quali sono gli altri nomi",
-   "estratto": "A Maranello non smentiscono: si parla di nuovi contatti con l’inglese che tre mesi fa ha posto in modo forte la sua candidatura",
-   "fonte": "Tuttosport",
-   "serie": "F1",
-   "url": "https://www.tuttosport.com/news/formula-1/ferrari/2026/12/23-153494876/ferrari_torna_in_voga_horner_la_situazione_e_quali_sono_gli_altri_nomi/",
-   "pubblicato": "2026-12-23T09:18:14+00:00",
-   "tipo": null,
-   "citazione": false,
-   "punteggio": -22,
-   "testate": 1
-  },
-  {
-   "titolo": "Tardozzi: “Aprilia nazionale italiana? Negli ultimi 12 anni noi 18 italiani, loro solo 4”",
-   "estratto": "Il team manager Ducati non ha gradito l'autoproclamazione di Aprilia a \"nazionale italiana\"",
-   "fonte": "FormulaPassion",
-   "serie": "MotoGP",
-   "url": "https://www.formulapassion.it/motogp/motogp-news/tardozzi-aprilia-nazionale-italiana-negli-ultimi-12-anni-noi-18-italiani-loro-solo-4",
-   "pubblicato": "2026-12-23T07:00:00+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -17,
-   "testate": 1
-  },
-  {
-   "titolo": "Eddie Irvine: “Russell deve rendere la vita impossibile ad Antonelli. Alzi la cornetta e chiami Rosberg”",
-   "estratto": "Kimi Antonelli ha dettato legge nell’ultima stagione e ha conquistato in maniera perentoria il Mondiale F1, trionfando con un vantaggio superiore ai cento punti nei confronti del secondo…",
-   "fonte": "OA Sport",
-   "serie": "F1",
-   "url": "https://www.oasport.it/2026/12/eddie-irvine-russell-deve-rendere-la-vita-impossibile-ad-antonelli-alzi-la-cornetta-e-chiami-rosberg/",
-   "pubblicato": "2026-12-23T06:21:29+00:00",
-   "tipo": "dichiarazione",
-   "citazione": true,
-   "punteggio": -17,
-   "testate": 1
   }
  ]
 }

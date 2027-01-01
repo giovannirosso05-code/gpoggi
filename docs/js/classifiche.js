@@ -1,4 +1,4 @@
-import { iniz, renderHeader, renderFooter, fetchJSON, esc, img, punti, stemma, stemmaMoto, erroreCaricamento, fotoMotoMap } from "./common.js";
+import { annoStagione, iniz, renderHeader, renderFooter, fetchJSON, esc, img, punti, stemma, stemmaMoto, erroreCaricamento, fotoMotoMap } from "./common.js";
 
 renderHeader("classifiche");
 renderFooter();
@@ -23,7 +23,7 @@ async function f1() {
   const foto = Object.fromEntries(roster.filter((p) => p.foto).map((p) => [p.numero, p.foto]));
   if (!s.piloti.length) return { html: `<p class="muted center">Classifiche non ancora disponibili: nessuna gara disputata.</p>` };
   return {
-    sotto: s.dopo ? `Stagione ${new Date().getFullYear() - (new Date().getMonth() < 2 ? 1 : 0)} · aggiornate dopo il ${s.dopo}` : "",
+    sotto: s.dopo ? `Stagione ${annoStagione()} · aggiornate dopo il ${s.dopo}` : "",
     fonte: `Dati: <a href="https://openf1.org/" target="_blank" rel="noopener">OpenF1</a> (uso non commerciale). Foto: Wikimedia Commons, vedi i <a href="crediti.html">crediti</a>.`,
     html: colonne(
       { titolo: "Piloti", html: tab(["Pos", "Pilota", "Team", "Punti"], s.piloti.map((p) => `<tr class="${p.posizione <= 3 ? "podio" : ""}"><td>${p.posizione}</td>
@@ -43,7 +43,7 @@ async function moto(cat) {
   const squadre = Object.values(team).sort((a, b) => b.punti - a.punti);
   const tema = document.documentElement.dataset.theme ? "&tema=" + document.documentElement.dataset.theme : "";
   return {
-    sotto: `Stagione ${new Date().getFullYear() - (new Date().getMonth() < 2 ? 1 : 0)} · dati aggiornati al ${new Date(cal.generato_il).toLocaleString("it-IT", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Rome" })}`,
+    sotto: `Stagione ${annoStagione()} · dati aggiornati al ${new Date(cal.generato_il).toLocaleString("it-IT", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Rome" })}`,
     fonte: `Dati dal servizio pubblico del campionato, per uso non commerciale. Sito non ufficiale, non affiliato a MotoGP o Dorna. Schede dei piloti nella <a href="motogp.html">pagina MotoGP</a>.`,
     html: colonne(
       { titolo: "Piloti", html: tab(["Pos", "Pilota", "Team", "Punti"], piloti.map((p) => `<tr class="${p.pos <= 3 ? "podio" : ""}"><td>${p.pos}</td>

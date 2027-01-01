@@ -42,3 +42,7 @@
 @media (min-width: 800px) { #campioni img { max-width: 100%; } }
 @media (min-width: 800px) { #pista li { grid-template-columns: 34px 150px 1fr 60px; } }
 .crediti-piste { max-width: 1120px; margin: 34px auto 0; padding: 0 16px; font-size: 12px; line-height: 1.5; color: var(--text-secondary); }
+/* si vede solo la serie scelta in testata */
+body:not(.serie-moto) .c-moto, body:not(.serie-moto) .di-moto, .serie-moto .c-f1, .serie-moto .di-f1 { display: none; }
+.serie-moto .c-moto { margin-top: -38px !important; } .b h1 { padding-top: 0; height: 84px; }
+@media (min-width: 800px) { #campioni { grid-template-columns: 1fr !important; } #campioni a { display: grid; grid-template-columns: 1.3fr 1fr; column-gap: 40px; align-items: center; } #campioni img { grid-row: 1 / 3; } #campioni h3 { align-self: end; font-size: 52px; } #campioni p { align-self: start; } .serie-moto .c-moto { margin-top: 0 !important; } .b h1 { height: 160px; } }

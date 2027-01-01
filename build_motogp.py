@@ -4,6 +4,7 @@ Legge il calendario pubblico del campionato (stesso servizio usato dal sito uffi
 i weekend non ancora conclusi con le sessioni della classe MotoGP, in orario UTC. Nessun risultato, nessuna foto.
 Prova in locale:  python build_motogp.py --prova
 """
+import stagione as st
 import json
 import sys
 import time
@@ -81,7 +82,7 @@ def riga_rider(x):
 
 def classifica_e_ultima():
     """Classifiche piloti di MotoGP, Moto2 e Moto3, ultima gara e risultati di ogni gara per le schede dei piloti."""
-    anno = datetime.now(timezone.utc).year
+    anno = st.corrente()
     stagione = next(x for x in api("results/seasons") if x["year"] == anno)["id"]
     categorie = {x["name"].replace("\u2122", ""): x["id"] for x in api("results/categories", seasonUuid=stagione)}
     eventi = [e for e in api("results/events", seasonUuid=stagione, isFinished="true") if not e.get("test")]

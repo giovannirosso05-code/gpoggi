@@ -1,5 +1,5 @@
 // Classifica animata: il Mondiale 2026 che si riavvolge. Le barre sono i punti veri dopo ogni gara; la classifica si riordina mentre si scorre.
-import { dati, fermo, cognome, interruttore } from "./home-nuova.js";
+import { dati, fermo, cognome, segui } from "./home-nuova.js";
 const $ = (i) => document.getElementById(i), R = 38;
 let S, serie = "f1", ora = 0, timer = null, righe = [];
 const ordine = (g) => S.gare[g].punti.map((p, i) => [p, i]).sort((a, b) => b[0] - a[0] || a[1] - b[1]).map((x) => x[1]);
@@ -36,7 +36,6 @@ function parti() {
 }
 $("cursore").addEventListener("input", (e) => { ferma(); vai(Number(e.target.value), ora); });
 $("via").addEventListener("click", parti);
-interruttore("#serie-t", (k) => { monta(k); vai(S.gare.length - 1); });
-monta("f1"); vai(S.gare.length - 1);
+segui((k) => { monta(k); vai(S.gare.length - 1); });
 // parte da sola una volta, quando la classifica è davvero sullo schermo
 if (!fermo) new IntersectionObserver((v, o) => { if (v[0].isIntersecting) { o.disconnect(); setTimeout(parti, 350); } }, { threshold: 0.6 }).observe($("pista"));

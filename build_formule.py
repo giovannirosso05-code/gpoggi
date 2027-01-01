@@ -4,6 +4,7 @@ Non esiste una fonte gratuita con licenza per F2/F3: Wikipedia ha le tabelle di 
 Si legge solo la tabella "Drivers' Championship standings", quella dei team e l'elenco iscritti (per abbinare pilota e team).
 Scrive docs/data/f2.json e docs/data/f3.json. Prova in locale:  python build_formule.py --prova
 """
+import stagione as st
 import json
 import re
 import sys
@@ -93,7 +94,7 @@ def classifica_team(soup):
 
 
 def main():
-    anno = datetime.now(timezone.utc).year
+    anno = st.corrente()
     for chiave, (nome_pagina, nome) in SERIE.items():
         titolo = f"{anno}_{nome_pagina}"
         soup = BeautifulSoup(pagina(titolo), "lxml")

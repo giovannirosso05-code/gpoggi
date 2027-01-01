@@ -1,5 +1,5 @@
 // Contenuti comuni della home. La pista sta in home-pista.js, la classifica animata in home-tabellone.js.
-import { renderHeader, renderFooter, fetchJSON, esc, credito, mischia, fotoMotoMap, nomeGp } from "./common.js";
+import { serieAttuale, suSerie, renderHeader, renderFooter, fetchJSON, esc, credito, mischia, fotoMotoMap, nomeGp } from "./common.js";
 renderHeader("home"); renderFooter();
 const q = (s) => document.querySelector(s), no = (p) => p.catch(() => null);
 export const fermo = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -11,14 +11,14 @@ const [eventi, roster, moto, ras, FM] = await Promise.all([no(fetchJSON("data/ev
 const src = (f) => f && (f.file_grande || f.file || f.grande || f.url);
 
 // campioni
-const ant = { file: "img/foto/campione-f1-2026-antonelli.jpg", autore: "Liauzh", licenza: "CC BY 4.0", pagina: "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_Kimi_Antonelli_-_Post_Race_Celebration.jpg" };
+const ant = { file: "img/campioni/f1-2026-antonelli.jpg", autore: "Liauzh", licenza: "CC BY 4.0", pagina: "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_Kimi_Antonelli_-_Post_Race_Celebration.jpg" };
 const mar = (FM || {})["nome:Marc Marquez"];
 const camp = (cl, f, link, nome, testo) => `<figure class="${cl}"><a href="${link}"><img src="${esc(src(f) || "")}" alt="${esc(nome)}" loading="lazy"><h3>${esc(nome)}</h3><p>${esc(testo)}</p></a><figcaption>${credito(f)}</figcaption></figure>`;
 if (q("#campioni")) q("#campioni").innerHTML = camp("c-f1", ant, "pilota-f1-kimi-antonelli.html", "Kimi Antonelli", "Campione di Formula 1 con 442 punti e 10 vittorie. Un italiano non ci riusciva dal 1953, con Alberto Ascari.")
   + camp("c-moto", mar, "pilota-motogp-marc-marquez.html", "Marc Márquez", "Campione della MotoGP con la Ducati: 459 punti e 7 vittorie.");
 
 // ultime gare
-const podio = (serie, gp, link, r) => `<article class="gara"><h3><a href="${link}">${esc(gp)}</a></h3><p>${serie}</p><ol>${r.map((x) => `<li><span class="n">${x.pos}</span><strong>${esc(x.nome)}</strong><span class="t">${esc(x.pos === 1 ? x.tempo : x.d)}</span></li>`).join("")}</ol></article>`;
+const podio = (serie, gp, link, r) => `<article class="gara di-${serie === "MotoGP" ? "moto" : "f1"}"><h3><a href="${link}">${esc(gp)}</a></h3><p>${serie}</p><ol>${r.map((x) => `<li><span class="n">${x.pos}</span><strong>${esc(x.nome)}</strong><span class="t">${esc(x.pos === 1 ? x.tempo : x.d)}</span></li>`).join("")}</ol></article>`;
 const sec = (t) => t.split(":").reduce((a, b) => a * 60 + Number(b), 0);
 const primi = (l) => { const p = l.filter((r) => r.pos && r.pos <= 3).sort((a, b) => a.pos - b.pos); return p.map((r) => ({ ...r, d: "+" + (sec(r.tempo) - sec(p[0].tempo)).toFixed(3).replace(".", ",") })); };
 if (q("#ultime")) {
@@ -30,9 +30,8 @@ if (q("#ultime")) {
   if (moto && moto.risultati) h += podio("MotoGP", moto.nome, `gara-moto.html?gp=${encodeURIComponent(moto.nome)}`, primi(moto.risultati));
   q("#ultime").innerHTML = h;
 }
-if (ras && q("#notizie")) q("#notizie").innerHTML = mischia(ras.articoli, 5).map((a) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener nofollow">${esc(a.titolo)}</a><span>${esc(a.serie || "")}, ${esc(a.fonte)}</span></li>`).join("");
-// interruttore F1 / MotoGP
-export function interruttore(sel, fn) {
-  const box = q(sel);
-  box.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; box.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); box.closest("section").classList.toggle("moto", b.dataset.s === "moto"); fn(b.dataset.s); });
-}
+// notizie della serie scelta
+const notizie = (k) => { if (ras && q("#notizie")) q("#notizie").innerHTML = mischia(ras.articoli.filter((a) => /^moto/i.test(a.serie || "") === (k === "moto")), 6).map((a) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener nofollow">${esc(a.titolo)}</a><span>${esc(a.fonte)}</span></li>`).join("") || "<li>Nessuna notizia recente.</li>"; };
+// tutta la home segue l'interruttore in testata
+export function segui(fn) { suSerie(fn); fn(serieAttuale()); }
+segui(notizie);

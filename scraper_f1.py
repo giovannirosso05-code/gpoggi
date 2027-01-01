@@ -10,6 +10,7 @@ Niente foto: quelle di OpenF1 puntano a media.formula1.com (materiale protetto).
 Uso: python scraper_f1.py [anno]
 """
 
+import stagione as st
 import hashlib
 import json
 import sys
@@ -207,7 +208,7 @@ def scrivi_schede_piloti(roster, schede):
 
 
 def main():
-    anno = int(sys.argv[1]) if len(sys.argv) > 1 else ORA.year
+    anno = int(sys.argv[1]) if len(sys.argv) > 1 else st.corrente()
     print(f"OpenF1 — stagione {anno}")
 
     sessioni = get("sessions", {"year": anno})

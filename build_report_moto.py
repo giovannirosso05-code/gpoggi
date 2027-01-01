@@ -4,6 +4,7 @@ Per ogni gara disputata del 2026: condizioni della pista, podio e distacco, pole
 sprint del sabato e ritiri con il giro in cui si sono fermati. Non si scrive nessuna causa di caduta o guasto che i dati non riportano.
 Scrive docs/data/motogp-report.json.
 """
+import stagione as st
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -246,7 +247,7 @@ GARE = {}
 
 
 def main():
-    anno = datetime.now(timezone.utc).year
+    anno = st.corrente()
     stagione = next(x for x in bm.api("results/seasons") if x["year"] == anno)["id"]
     cat_ids = {x["name"].replace("™", ""): x["id"] for x in bm.api("results/categories", seasonUuid=stagione)}
     eventi = sorted((e for e in bm.api("results/events", seasonUuid=stagione, isFinished="true") if not e.get("test")), key=lambda e: e["date_start"])

@@ -4,6 +4,7 @@ Serve al bot Telegram (/sessionerisultati): l'altro file dei dati, motogp-gare.j
 Fonte: la stessa API ufficiale usata da build_motogp.py. Scrive docs/data/motogp-sessioni.json.
 Uso: python build_motogp_sessioni.py
 """
+import stagione as st
 import json
 import re
 import time
@@ -34,7 +35,7 @@ def riga(x, gara):
 
 
 def main():
-    anno = datetime.now(timezone.utc).year
+    anno = st.corrente()
     stagione = next(x for x in bm.api("results/seasons") if x["year"] == anno)["id"]
     cat = next(x["id"] for x in bm.api("results/categories", seasonUuid=stagione) if x["name"].replace("™", "") == "MotoGP")
     eventi = sorted((e for e in bm.api("results/events", seasonUuid=stagione) if not e.get("test")), key=lambda e: e["date_start"])

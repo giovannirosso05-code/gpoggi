@@ -6,6 +6,7 @@
   di oggi e per quelli degli ultimi 20 anni di F1 e MotoGP. Se non si trova una voce chiara, la biografia manca: non si inventa niente.
 Scrive docs/data/schede.json (chiavi: "f1:<numero>", "moto:<id>", "nome:<nome>") e usa schede_cache.json per non ripetere le richieste.
 """
+import stagione as st
 import json
 import re
 import sys
@@ -46,7 +47,7 @@ def totale(percorso):
 
 def jolpica_pilota(roster_p):
     """Numeri di carriera in F1. Il pilota si cerca per cognome tra quelli della stagione corrente."""
-    anno = datetime.now(timezone.utc).year
+    anno = st.corrente()
     r = get(f"{JOLPICA}/{anno}/drivers.json", params={"limit": 100})
     r.raise_for_status()
     drivers = r.json()["MRData"]["DriverTable"]["Drivers"]
@@ -149,7 +150,7 @@ def main():
     storici = json.loads((DATA / "storici.json").read_text())["piloti"]
     moto = json.loads((DATA / "motogp-piloti.json").read_text())
     arch = json.loads((DATA / "motogp-archivio.json").read_text())["anni"]
-    anno = datetime.now(timezone.utc).year
+    anno = st.corrente()
 
     def passo(chiave, funzione, *a):
         if chiave in cache or SOLO_CACHE:

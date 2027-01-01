@@ -11,7 +11,7 @@ const [eventi, roster, moto, ras, FM] = await Promise.all([no(fetchJSON("data/ev
 const src = (f) => f && (f.file_grande || f.file || f.grande || f.url);
 
 // campioni
-const ant = { file: "img/foto/campione-f1-2026-antonelli.jpg", autore: "Liauzh", licenza: "CC BY 4.0", pagina: "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_Kimi_Antonelli_-_Post_Race_Celebration.jpg" };
+const ant = { file: "img/campioni/f1-2026-antonelli.jpg", autore: "Liauzh", licenza: "CC BY 4.0", pagina: "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_Kimi_Antonelli_-_Post_Race_Celebration.jpg" };
 const mar = (FM || {})["nome:Marc Marquez"];
 const camp = (cl, f, link, nome, testo) => `<figure class="${cl}"><a href="${link}"><img src="${esc(src(f) || "")}" alt="${esc(nome)}" loading="lazy"><h3>${esc(nome)}</h3><p>${esc(testo)}</p></a><figcaption>${credito(f)}</figcaption></figure>`;
 if (q("#campioni")) q("#campioni").innerHTML = camp("c-f1", ant, "pilota-f1-kimi-antonelli.html", "Kimi Antonelli", "Campione di Formula 1 con 442 punti e 10 vittorie. Un italiano non ci riusciva dal 1953, con Alberto Ascari.")

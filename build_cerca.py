@@ -25,7 +25,8 @@ for g in sorted(j("events.json"), key=lambda g: g["inizio"], reverse=True):
     v = None
     if f.exists():
         v = next((r["nome"] for s in json.loads(f.read_text())["sessioni"] if s["tipo"] == "Race" for r in s.get("risultati") or [] if r.get("pos") == 1), None)
-    out.append(["f1", f"{g['nome']} {g['inizio'][:4]}", f"Ha vinto {v}, {g['circuito']}" if v else g["circuito"], f"gara.html?id={g['id']}", f"{g['circuito']} {g.get('localita') or ''} {g['paese']} gp"])
+    sede = " (in Malesia)" if "Bahrain" in g["nome"] and g.get("paese") == "Malesia" else ""   # nome ufficiale «Bahrain Grand Prix in Malaysia»
+    out.append(["f1", f"{g['nome']}{sede} {g['inizio'][:4]}", f"Ha vinto {v}, {g['circuito']}" if v else g["circuito"], f"gara.html?id={g['id']}", f"{g['circuito']} {g.get('localita') or ''} {g['paese']} gp"])
 for g in sorted(j("motogp-gare.json").values(), key=lambda g: g["data"], reverse=True):
     v = next((r["nome"] for r in g["classifiche"].get("MotoGP") or [] if r.get("pos") == 1), None)
     out.append(["moto", f"{g['nome']} {g['data'][:4]}", f"Ha vinto {v}, {g['circuito']}" if v else g["circuito"], f"gara-moto.html?gp={quote(g['nome'])}", f"{g['circuito']} motogp"])

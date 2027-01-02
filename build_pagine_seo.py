@@ -69,7 +69,7 @@ def testa_pilota(foto, serie, nome, colore, punti, compagno, mostra):
     c = f' data-compagno="{esc(compagno[1])}" data-compagno-nome="{esc(compagno[0])}"' if compagno else ""
     return (f'    <div class="pil-testa{"" if foto else " senza-foto"}">' + (f'<div class="pil-foto">{foto}</div>' if foto else "")
             + f'<section class="pil-stagione" id="pil-stagione" data-serie="{serie}" data-nome="{esc(nome)}" data-colore="{esc(colore or "777777")}" data-punti="{pt(punti)}"{c}></section></div>\n'
-            + '    <script type="module" src="js/pilota-stagione.js?v=1"></script>')
+            + '    <script type="module" src="js/pilota-stagione.js?v=2"></script>')
 
 
 def pagella_di(id_gp, nome_gp, anno, serie):

@@ -68,7 +68,7 @@ if (io.length > 1) {
       try { const r = await fetch(compagno); if (!r.ok) throw 0; lui = leggi(new DOMParser().parseFromString(await r.text(), "text/html")); } catch (x) { lui = null; $("ps-esito").textContent = "Confronto non disponibile, riprova tra poco."; return; }
       const due = io.map((g) => [g.gara, suo(g)?.gara]).filter(([a, d]) => a && d), a = due.filter(([p, q]) => p < q).length;
       b.setAttribute("aria-pressed", "true"); b.textContent = `Togli ${c}`;
-      $("ps-esito").textContent = due.length ? `${cognome(nome)} ${a}, ${c} ${due.length - a}: chi è arrivato davanti nelle gare finite da entrambi.` : "Nessuna gara finita da entrambi."
+      $("ps-esito").textContent = (due.length ? `${cognome(nome)} ${a}, ${c} ${due.length - a}: chi è arrivato davanti nelle gare finite da entrambi.` : "Nessuna gara finita da entrambi.")
         + (!F1 && io.some((g) => g.gp === "Australia" && g.testo === "–") ? " Esclusa l'Australia: ci manca l'ordine d'arrivo." : "");
     }
     $("ps-lui").textContent = c; $("ps-lui").hidden = !lui; box.querySelector(".ps-vuoto").hidden = !!lui;

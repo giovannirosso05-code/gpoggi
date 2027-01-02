@@ -1,5 +1,5 @@
 // Classifica animata: il Mondiale 2026 che si riavvolge. Le barre sono i punti veri dopo ogni gara; la classifica si riordina mentre si scorre.
-import { dati, fermo, cognome, segui } from "./home-nuova.js";
+import { dati, fermo, cognome, segui } from "./home-nuova.js?v=5";
 const $ = (i) => document.getElementById(i), R = 38;
 let S, serie = "f1", ora = 0, timer = null, righe = [];
 const ordine = (g) => S.gare[g].punti.map((p, i) => [p, i]).sort((a, b) => b[0] - a[0] || a[1] - b[1]).map((x) => x[1]);

@@ -1,6 +1,6 @@
 // Conto alla rovescia grande verso la partenza della prossima gara. Gli orari sono quelli ufficiali (campo "inizio" in home2027.json, in UTC).
-import { dati, segui } from "./home-nuova.js";
-import "./home-tabellone.js";
+import { dati, segui } from "./home-nuova.js?v=5";
+import "./home-tabellone.js?v=5";
 const $ = (i) => document.getElementById(i), DURATA = 2.5 * 3600e3;   // dopo il via resta «Si corre adesso», poi si passa alla gara seguente
 const due = (n) => String(n).padStart(2, "0");
 const quando = (d) => new Intl.DateTimeFormat("it-IT", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" }).formatToParts(d).reduce((o, p) => ({ ...o, [p.type]: p.value }), {});

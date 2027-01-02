@@ -107,3 +107,4 @@ Decise con il proprietario del canale (TikTok @gp.oggi, sito gpoggi.it). Valgono
 - Prima del 5 marzo 2027 vanno rimessi nella home i risultati appena usciti, la diretta e il pronostico.
 - Stagione mostrata: `stagione.py` (fino a fine febbraio resta quella conclusa; senza, il 1° gennaio i dati si svuotano). Dal 1° marzo cambia da sola: entro fine febbraio va provato che classifiche, statistiche e pronostici reggano una stagione ancora senza gare.
 - Le foto messe a mano NON vanno in `docs/img/foto/` (`scraper_f1.py` cancella quelle che non conosce): usare `docs/img/campioni/`.
+- Pagine pilota (`build_pagine_seo.py`): accanto alla foto c'è la stagione da scorrere col duello col compagno di squadra (`js/pilota-stagione.js`, chiesto il 2 gennaio 2027). Legge la tabella dei risultati della pagina: se cambiano le colonne va aggiornato. I punti si mostrano solo se tornano con la classifica ufficiale.

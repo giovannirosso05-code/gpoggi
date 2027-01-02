@@ -15,6 +15,8 @@ from build_pagine_gp import DOCS, SITO, GIORNI, MESI, ROMA, data_it, pagina, pae
 
 DATA = DOCS / "data"
 esc = html.escape
+COLORI_MOTO = {"Ducati": "C8102E", "Aprilia": "2B8A3E", "KTM": "F26B1D", "Honda": "1D4FA3", "Yamaha": "0B7FD1"}   # come in build_home2027.py
+STATI = {"OUTSTND": "n.c."}   # sigla dell'API MotoGP per chi non è in classifica
 NAZ = {"Italian": "italiana", "British": "britannica", "Dutch": "olandese", "Monegasque": "monegasca", "Spanish": "spagnola", "French": "francese", "German": "tedesca",
        "Australian": "australiana", "Canadian": "canadese", "Finnish": "finlandese", "Thai": "thailandese", "Mexican": "messicana", "Japanese": "giapponese",
        "Argentine": "argentina", "Brazilian": "brasiliana", "New Zealander": "neozelandese", "Danish": "danese", "Chinese": "cinese", "American": "americana"}
@@ -54,6 +56,20 @@ def foto_img(foto, alt):
         cred = (f'<p class="credito">Foto: {esc(autore)} · '
                 f'<a href="{esc(foto.get("pagina", ""))}" target="_blank" rel="noopener">{esc(foto.get("licenza", ""))}</a>, via Wikimedia Commons</p>')
     return f'<p><img src="{esc(src)}" alt="{esc(alt)}" width="320" loading="lazy" style="max-width:100%;height:auto;border-radius:12px"></p>{cred}'
+
+
+def pl(n, uno, tanti):
+    return f"{n} {uno if n == 1 else tanti}"
+
+
+def testa_pilota(foto, serie, nome, colore, punti, compagno, mostra):
+    """Foto a sinistra, a destra la stagione da scorrere (js/pilota-stagione.js legge la tabella dei risultati già nella pagina, e quella del compagno di squadra)."""
+    if not mostra:
+        return "    " + foto
+    c = f' data-compagno="{esc(compagno[1])}" data-compagno-nome="{esc(compagno[0])}"' if compagno else ""
+    return (f'    <div class="pil-testa{"" if foto else " senza-foto"}">' + (f'<div class="pil-foto">{foto}</div>' if foto else "")
+            + f'<section class="pil-stagione" id="pil-stagione" data-serie="{serie}" data-nome="{esc(nome)}" data-colore="{esc(colore or "777777")}" data-punti="{pt(punti)}"{c}></section></div>\n'
+            + '    <script type="module" src="js/pilota-stagione.js?v=1"></script>')
 
 
 def pagella_di(id_gp, nome_gp, anno, serie):
@@ -167,7 +183,7 @@ def pagina_calendario_moto(anno):
 
 
 # ---------------------------------------------------------------- piloti
-def pagina_pilota_f1(p, schede, anno):
+def pagina_pilota_f1(p, schede, anno, compagno=None):
     nome = p["nome"]
     file = f"pilota-f1-{slug(nome)}.html"
     sc = schede.get(f"f1:{p['numero']}") or {}
@@ -178,9 +194,9 @@ def pagina_pilota_f1(p, schede, anno):
              f"Risultati gara per gara, vittorie, podi e pole.")
     frasi = [f"{esc(nome)} ({esc(p.get('acronimo', ''))}) corre in Formula 1 con il numero <strong>{p['numero']}</strong> per <strong>{esc(p['team'])}</strong>. "
              f"Nel Mondiale {anno} è <strong>{p.get('posizione', '?')}°</strong> con <strong>{pt(p.get('punti', 0))} punti</strong>"
-             f": {p.get('vittorie', 0)} vittorie, {p.get('podi', 0)} podi, {p.get('pole', 0)} pole position"
+             f": {pl(p.get('vittorie', 0), 'vittoria', 'vittorie')}, {pl(p.get('podi', 0), 'podio', 'podi')}, {p.get('pole', 0)} pole position"
              + (f", miglior risultato in gara {p['miglior_arrivo']}°" if p.get("miglior_arrivo") else "")
-             + (f", {p['ritiri']} ritiri" if p.get("ritiri") is not None else "") + "."]
+             + (f", {pl(p['ritiri'], 'ritiro', 'ritiri')}" if p.get("ritiri") is not None else "") + "."]
     if sc:
         bio = []
         if sc.get("nascita"):
@@ -190,10 +206,10 @@ def pagina_pilota_f1(p, schede, anno):
             bio.append(f"di nazionalità {NAZ.get(sc['nazionalita'], sc['nazionalita'])}")
         carr = []
         if sc.get("gare") is not None:
-            carr.append(f"{sc['gare']} Gran Premi disputati")
-        for k, lab in (("vittorie", "vittorie"), ("podi", "podi"), ("pole", "pole position"), ("giri_veloci", "giri veloci")):
+            carr.append(pl(sc["gare"], "Gran Premio disputato", "Gran Premi disputati"))
+        for k, lab in (("vittorie", ("vittoria", "vittorie")), ("podi", ("podio", "podi")), ("pole", ("pole position", "pole position")), ("giri_veloci", ("giro veloce", "giri veloci"))):
             if sc.get(k) is not None:
-                carr.append(f"{sc[k]} {lab}")
+                carr.append(pl(sc[k], *lab))
         if sc.get("titoli") is not None:
             carr.append(f"{sc['titoli']} " + ("titolo mondiale" if sc['titoli'] == 1 else "titoli mondiali"))
         if bio:
@@ -201,7 +217,7 @@ def pagina_pilota_f1(p, schede, anno):
         if carr:
             frasi.append("In carriera in Formula 1: " + ", ".join(carr) + ".")
     corpo = ["\n".join(f"    <p>{f}</p>" for f in frasi)]
-    corpo.insert(0, "    " + foto_img(p.get("foto"), f"{nome}, pilota {p['team']}"))
+    corpo.insert(0, testa_pilota(foto_img(p.get("foto"), f"{nome}, pilota {p['team']}"), "f1", nome, p.get("colore"), p.get("punti", 0), compagno, len(fatte) > 1))
     if gare:
         righe = []
         for w in gare:
@@ -213,10 +229,10 @@ def pagina_pilota_f1(p, schede, anno):
         corpo += [f"    <h2>Risultati {esc(nome)} nel {anno}</h2>", "    " + tabella(["Gran Premio", "Qualifica", "Sprint", "Gara", "Voto GP Oggi"], righe)]
     corpo.append(f'    <p><a class="accent" href="classifica-f1-{anno}.html">Classifica Mondiale F1 →</a> · <a class="accent" href="piloti-{anno}.html">Tutti i piloti →</a> · <a class="accent" href="pilota.html?n={p["numero"]}">Scheda interattiva →</a></p>')
     ld = {"@context": "https://schema.org", "@type": "Person", "name": nome, "jobTitle": "Pilota di Formula 1", "url": f"{SITO}/{file}", "memberOf": {"@type": "SportsTeam", "name": p["team"]}}
-    return file, pagina(titolo, descr, f"{nome}: risultati e statistiche {anno}", f"Formula 1 · {p['team']} · #{p['numero']}", "\n".join(corpo), file, ld)
+    return file, pagina(titolo, descr, f"{nome}: risultati e statistiche {anno}", f"Formula 1 · {p['team']} · #{p['numero']}", "\n".join(corpo), file, ld).replace('renderHeader("gare")', 'renderHeader("piloti")')
 
 
-def pagina_pilota_moto(p, anno, schede, foto_moto):
+def pagina_pilota_moto(p, anno, schede, foto_moto, compagno=None):
     nome = p["nome"]
     file = f"pilota-motogp-{slug(nome)}.html"
     sc = schede.get(f"moto:{p['id']}") or {}
@@ -232,14 +248,14 @@ def pagina_pilota_moto(p, anno, schede, foto_moto):
         if sc.get("debutto"):
             extra += f", ha debuttato nel Motomondiale nel {sc['debutto']}"
         frasi.append(f"{esc(nome)} {extra}.")
-    corpo = ["    " + foto_img(foto_moto.get(f"nome:{nome}") or foto_moto.get(f"id:{p['id']}"), f"{nome}, pilota {p['team']}")]
+    corpo = [testa_pilota(foto_img(foto_moto.get(f"nome:{nome}") or foto_moto.get(f"id:{p['id']}"), f"{nome}, pilota {p['team']}"), "moto", nome, COLORI_MOTO.get(p.get("moto")), p.get("punti", 0), compagno, sum(1 for g in gare if g.get("gara") or g.get("sprint") or g.get("stato_gara")) > 1)]
     corpo += [f"    <p>{f}</p>" for f in frasi]
     if gare:
-        righe = [[esc(g["gp"]), f"{g['sprint']}°" if g.get("sprint") else "–", f"<strong>{g['gara']}°</strong>" if g.get("gara") else esc(g.get("stato_gara") or "–"), pt(g.get("punti", 0))] for g in gare]
+        righe = [[esc(g["gp"]), f"{g['sprint']}°" if g.get("sprint") else "–", f"<strong>{g['gara']}°</strong>" if g.get("gara") else esc(STATI.get(g.get("stato_gara"), g.get("stato_gara")) or "–"), pt(g.get("punti", 0))] for g in gare]
         corpo += [f"    <h2>Risultati {esc(nome)} nel {anno}</h2>", "    " + tabella(["Gran Premio", "Sprint", "Gara", "Punti"], righe)]
     corpo.append(f'    <p><a class="accent" href="classifica-motogp-{anno}.html">Classifica Mondiale MotoGP →</a> · <a class="accent" href="piloti-{anno}.html">Tutti i piloti →</a></p>')
     ld = {"@context": "https://schema.org", "@type": "Person", "name": nome, "jobTitle": f"Pilota di {p.get('categoria', 'MotoGP')}", "url": f"{SITO}/{file}", "memberOf": {"@type": "SportsTeam", "name": p["team"]}}
-    return file, pagina(titolo, descr, f"{nome}: risultati e statistiche MotoGP {anno}", f"{p.get('categoria', 'MotoGP')} · {p['team']} · #{p['numero']}", "\n".join(corpo), file, ld)
+    return file, pagina(titolo, descr, f"{nome}: risultati e statistiche MotoGP {anno}", f"{p.get('categoria', 'MotoGP')} · {p['team']} · #{p['numero']}", "\n".join(corpo), file, ld).replace('renderHeader("gare")', 'renderHeader("piloti")')
 
 
 def main():
@@ -262,17 +278,23 @@ def main():
     if r:
         pagine.append(r)
     f1_piloti, moto_piloti = [], []
-    for f in sorted((DATA / "piloti").glob("*.json")):
-        p = json.load(open(f, encoding="utf-8"))
-        if p.get("nome"):
-            fp = pagina_pilota_f1(p, schede, anno)
-            pagine.append(fp)
-            f1_piloti.append((p, fp[0]))
-    for p in mp.values():
-        if p.get("categoria") == "MotoGP" and p.get("nome"):
-            fp = pagina_pilota_moto(p, anno, schede, foto_moto)
-            pagine.append(fp)
-            moto_piloti.append((p, fp[0]))
+    # compagno di squadra: stesso team, quello con più gare
+    def compagno(p, tutti, corse, prefisso):
+        altri = [x for x in tutti if x is not p and x["team"] == p["team"] and corse(x)]
+        c = max(altri, key=corse, default=None)
+        return (c["nome"], f"{prefisso}{slug(c['nome'])}.html") if c else None
+    tutti_f1 = [p for p in (json.load(open(f, encoding="utf-8")) for f in sorted((DATA / "piloti").glob("*.json"))) if p.get("nome")]
+    tutti_moto = [p for p in mp.values() if p.get("categoria") == "MotoGP" and p.get("nome")]
+    corse_f1 = lambda p: sum(1 for w in p.get("weekend", []) if (w.get("gara") or {}).get("pos") or (w.get("gara") or {}).get("stato"))
+    corse_moto = lambda p: sum(1 for g in p.get("gare") or [] if g.get("gara") or g.get("stato_gara"))
+    for p in tutti_f1:
+        fp = pagina_pilota_f1(p, schede, anno, compagno(p, tutti_f1, corse_f1, "pilota-f1-"))
+        pagine.append(fp)
+        f1_piloti.append((p, fp[0]))
+    for p in tutti_moto:
+        fp = pagina_pilota_moto(p, anno, schede, foto_moto, compagno(p, tutti_moto, corse_moto, "pilota-motogp-"))
+        pagine.append(fp)
+        moto_piloti.append((p, fp[0]))
     for serie, nome_s, cosa in (("f1", "F1", "Formula 1"), ("motogp", "MotoGP", "MotoGP")):
         f = f"giochi-{serie}-online.html"
         quiz = ("indovinare il pilota dalla foto, il circuito dal tracciato, il numero di gara, chi ha vinto il Mondiale o un Gran Premio" if serie == "f1"

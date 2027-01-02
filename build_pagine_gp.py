@@ -99,7 +99,7 @@ def pagina(titolo, descr, h1, kicker, corpo, url, json_ld):
 <meta property="og:description" content="{esc(descr)}">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="css/fonts.css?v=2">
-<link rel="stylesheet" href="css/style.css?v=160">
+<link rel="stylesheet" href="css/style.css?v=161">
 <!-- Statistiche senza cookie, Plausible -->
 <script async src="https://plausible.io/js/pa-ZWqatc_5BB5FuQLCJYeLj.js"></script>
 <script>window.plausible=window.plausible||function(){{(plausible.q=plausible.q||[]).push(arguments)}},plausible.init=plausible.init||function(i){{plausible.o=i||{{}}}};plausible.init()</script>

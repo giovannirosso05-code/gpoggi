@@ -1,4 +1,4 @@
-// Contenuti comuni della home. La pista sta in home-pista.js, la classifica animata in home-tabellone.js.
+// Contenuti comuni della home. Il conto alla rovescia sta in home-timer.js, la classifica animata in home-tabellone.js.
 import { serieAttuale, suSerie, renderHeader, renderFooter, fetchJSON, esc, credito, mischia, fotoMotoMap, nomeGp } from "./common.js";
 renderHeader("home"); renderFooter();
 const q = (s) => document.querySelector(s), no = (p) => p.catch(() => null);
@@ -10,12 +10,17 @@ export const cognome = (n) => (/(?:\b(?:Di|De|Van)\s+)?\S+$/.exec(n) || [n])[0];
 const [eventi, roster, moto, ras, FM] = await Promise.all([no(fetchJSON("data/events.json")), no(fetchJSON("data/roster.json")), no(fetchJSON("data/motogp-ultima.json")), no(fetchJSON("data/rassegna.json")), no(fotoMotoMap())]);
 const src = (f) => f && (f.file_grande || f.file || f.grande || f.url);
 
-// campioni
+// apertura: il campione della serie scelta. Punti, vittorie e distacco si calcolano dai dati della stagione.
 const ant = { file: "img/campioni/f1-2026-antonelli.jpg", autore: "Liauzh", licenza: "CC BY 4.0", pagina: "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_Kimi_Antonelli_-_Post_Race_Celebration.jpg" };
 const mar = (FM || {})["nome:Marc Marquez"];
-const camp = (cl, f, link, nome, testo) => `<figure class="${cl}"><a href="${link}"><img src="${esc(src(f) || "")}" alt="${esc(nome)}" loading="lazy"><h3>${esc(nome)}</h3><p>${esc(testo)}</p></a><figcaption>${credito(f)}</figcaption></figure>`;
-if (q("#campioni")) q("#campioni").innerHTML = camp("c-f1", ant, "pilota-f1-kimi-antonelli.html", "Kimi Antonelli", "Campione di Formula 1 con 442 punti e 10 vittorie. Un italiano non ci riusciva dal 1953, con Alberto Ascari.")
-  + camp("c-moto", mar, "pilota-motogp-marc-marquez.html", "Marc Márquez", "Campione della MotoGP con la Ducati: 459 punti e 7 vittorie.");
+const campione = (cl, k, f, link, titolo, testo) => {
+  const S = dati[k].stagione, fine = S.gare[S.gare.length - 1].punti, [primo, secondo] = S.piloti;
+  const numeri = [[fine[0], "punti"], [S.gare.filter((g) => g.vince === primo.nome).length, "vittorie"], ["+" + (fine[0] - fine[1]), "su " + cognome(secondo.nome)]];
+  return `<div class="camp ${cl}"><div class="camp-testo"><h1><a href="${link}">${esc(titolo)}</a></h1><p>${esc(testo)}</p><dl>${numeri.map(([n, t]) => `<div><dt>${esc(t)}</dt><dd>${n}</dd></div>`).join("")}</dl></div>`
+    + `<figure><img src="${esc(src(f) || "")}" alt="${esc(primo.nome)}"><figcaption>${credito(f)}</figcaption></figure></div>`;
+};
+if (q("#campioni")) q("#campioni").innerHTML = campione("di-f1", "f1", ant, "pilota-f1-kimi-antonelli.html", "Antonelli campione del mondo", "Un italiano non vinceva il Mondiale di Formula 1 dal 1953, con Alberto Ascari.")
+  + campione("di-moto", "moto", mar, "pilota-motogp-marc-marquez.html", "Márquez campione del mondo", "Marc Márquez ha vinto il Mondiale MotoGP 2026 con la Ducati.");
 
 // ultime gare
 const podio = (serie, gp, link, r) => `<article class="gara di-${serie === "MotoGP" ? "moto" : "f1"}"><h3><a href="${link}">${esc(gp)}</a></h3><p>${serie}</p><ol>${r.map((x) => `<li><span class="n">${x.pos}</span><strong>${esc(x.nome)}</strong><span class="t">${esc(x.pos === 1 ? x.tempo : x.d)}</span></li>`).join("")}</ol></article>`;

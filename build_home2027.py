@@ -3,6 +3,8 @@ Tracciati F1: github.com/bacinger/f1-circuits (licenza MIT). Buriram: ricalcato 
 Calendario 2027: formula1.com/en/racing/2027 e motogp.com/en/calendar (letti il 23/12/2026).
 Uso: python3 build_home2027.py f1-circuits.geojson"""
 import glob, json, math, sys
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 GEO = {f["properties"]["id"]: f for f in json.load(open(sys.argv[1]))["features"]}
 CAL = [("Bahrain", "bh-2002", "12-14 marzo", "2027-03-14"), ("Arabia Saudita", "sa-2021", "19-21 marzo", "2027-03-21"), ("Australia", "au-1953", "2-4 aprile", "2027-04-04"),
@@ -13,6 +15,13 @@ CAL = [("Bahrain", "bh-2002", "12-14 marzo", "2027-03-14"), ("Arabia Saudita", "
        ("Azerbaigian", "az-2016", "24-26 settembre", "2027-09-26"), ("Turchia", "tr-2005", "1-3 ottobre", "2027-10-03"), ("Singapore", "sg-2008", "8-10 ottobre", "2027-10-10"),
        ("Stati Uniti", "us-2012", "22-24 ottobre", "2027-10-24"), ("Messico", "mx-1962", "29-31 ottobre", "2027-10-31"), ("San Paolo", "br-1940", "5-7 novembre", "2027-11-07"),
        ("Las Vegas", "us-2023", "18-20 novembre", "2027-11-20"), ("Qatar", "qa-2004", "3-5 dicembre", "2027-12-05"), ("Abu Dhabi", "ae-2009", "10-12 dicembre", "2027-12-12")]
+# Partenza delle gare, ora locale: "Official Grand Prix start times for 2027 F1 season confirmed", formula1.com, 9/12/2026. Thailandia: API MotoGP (08:00 UTC).
+VIA = {"Bahrain": ("18:00", "Asia/Bahrain"), "Arabia Saudita": ("21:00", "Asia/Riyadh"), "Australia": ("15:00", "Australia/Melbourne"), "Giappone": ("15:00", "Asia/Tokyo"), "Cina": ("15:00", "Asia/Shanghai"),
+       "Miami": ("16:00", "America/New_York"), "Canada": ("15:00", "America/Toronto"), "Monaco": ("15:00", "Europe/Monaco"), "Portogallo": ("15:00", "Europe/Lisbon"), "Gran Bretagna": ("15:00", "Europe/London"),
+       "Austria": ("15:00", "Europe/Vienna"), "Belgio": ("15:00", "Europe/Brussels"), "Ungheria": ("15:00", "Europe/Budapest"), "Italia": ("15:00", "Europe/Rome"), "Spagna": ("15:00", "Europe/Madrid"),
+       "Azerbaigian": ("15:00", "Asia/Baku"), "Turchia": ("15:00", "Europe/Istanbul"), "Singapore": ("20:00", "Asia/Singapore"), "Stati Uniti": ("15:00", "America/Chicago"), "Messico": ("14:00", "America/Mexico_City"),
+       "San Paolo": ("14:00", "America/Sao_Paulo"), "Las Vegas": ("20:00", "America/Los_Angeles"), "Qatar": ("19:00", "Asia/Qatar"), "Abu Dhabi": ("17:00", "Asia/Dubai"), "Thailandia": ("15:00", "Asia/Bangkok")}
+inizio = lambda nome, giorno: datetime.fromisoformat(f"{giorno}T{VIA[nome][0]}").replace(tzinfo=ZoneInfo(VIA[nome][1])).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 ANTIORARI = {"sa-2021", "us-2022", "us-2012", "br-1940", "az-2016", "tr-2005", "sg-2008", "ae-2009", "us-2023"}
 VERSO_IGNOTO = {"es-2026", "jp-1962"}   # verso non verificato (o tracciato a otto): niente giro animato
 BURIRAM = [(52, 343), (100, 243), (150, 138), (188, 55), (198, 38), (214, 35), (300, 54), (420, 82), (560, 113), (640, 132), (780, 147), (925, 168), (948, 180), (955, 202), (946, 226), (922, 235),
@@ -53,8 +62,8 @@ def da_geo(i):
 f1 = []
 for nome, i, date, gara in CAL:
     pr = GEO[i]["properties"]
-    f1.append({"nome": nome, "date": date, "gara": gara, "circuito": pr["Name"], "metri": pr["length"], "giro": i not in VERSO_IGNOTO, **da_geo(i)})
-moto = [{"nome": "Thailandia", "date": "5-7 marzo", "gara": "2027-03-07", "circuito": "Chang International Circuit", "metri": None, "giro": True, **traccia([(float(a), float(b)) for a, b in BURIRAM])}]
+    f1.append({"nome": nome, "date": date, "gara": gara, "inizio": inizio(nome, gara), "circuito": pr["Name"], "metri": pr["length"], "giro": i not in VERSO_IGNOTO, **da_geo(i)})
+moto = [{"nome": "Thailandia", "date": "5-7 marzo", "gara": "2027-03-07", "inizio": inizio("Thailandia", "2027-03-07"), "circuito": "Chang International Circuit", "metri": None, "giro": True, **traccia([(float(a), float(b)) for a, b in BURIRAM])}]
 
 # ---- andamento 2026
 PG, PS = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1], [8, 7, 6, 5, 4, 3, 2, 1]
@@ -64,11 +73,14 @@ corto = lambda n: n.replace("Gran Premio ", "").replace("GP ", "").removeprefix(
 def andamento(gare, finale, quanti=10):
     primi = finale[:quanti]
     tot, out = {p["id"]: 0 for p in primi}, []
+    tutti = {}   # tutti i piloti, non solo i primi 10 di fine anno: serve per la posizione vera dopo ogni gara (a pari punti, stessa posizione)
     for g in gare:
         for k, v in g["punti"].items():
+            tutti[k] = tutti.get(k, 0) + v
             if k in tot:
                 tot[k] += v
-        out.append({"nome": g["nome"], "vince": g["vince"], "punti": [round(tot[p["id"]]) for p in primi]})
+        out.append({"nome": g["nome"], "vince": g["vince"], "punti": [round(tot[p["id"]]) for p in primi],
+                    "pos": [1 + sum(v > tot[p["id"]] for v in tutti.values()) for p in primi]})
     for p in primi:
         assert tot[p["id"]] == p["punti"], f"i punti non tornano: {p['nome']} {tot[p['id']]} / {p['punti']}"
     return {"piloti": [{"nome": p["nome"], "colore": p["colore"]} for p in primi], "gare": out}

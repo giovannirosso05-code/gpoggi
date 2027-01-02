@@ -17,12 +17,12 @@ function vai(g, da) {
   righe.forEach((r, i) => {
     const pos = nuovo.indexOf(i);
     r.style.transform = `translateY(${pos * R}px)`;
-    r.querySelector(".pos").textContent = pos + 1;
+    r.querySelector(".pos").textContent = S.gare[g].pos[i];
     r.querySelector(".pt").textContent = S.gare[g].punti[i];
     r.querySelector("i").style.transform = `scaleX(${S.gare[g].punti[i] / max})`;
     r.classList.toggle("vince", S.piloti[i].nome === S.gare[g].vince);
     r.classList.toggle("sale", prima.indexOf(i) > pos);
-    r.setAttribute("aria-label", `${pos + 1}° ${S.piloti[i].nome}, ${S.gare[g].punti[i]} punti`);
+    r.setAttribute("aria-label", `${S.gare[g].pos[i]}° ${S.piloti[i].nome}, ${S.gare[g].punti[i]} punti`);
   });
   ora = g; $("cursore").value = g;
   $("cursore").setAttribute("aria-valuetext", `Dopo ${S.gare[g].nome}`);
